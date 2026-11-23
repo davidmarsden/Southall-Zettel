@@ -2,6 +2,10 @@
 
 ## 2026
 
+- [Lost in Transcription](/../posts/2026/11/22/lost-in-transcription.md) — 2026-11-22T13:24:08+00:00
+- [RISE in Southall: What's the Evidence?](/../posts/2026/11/21/rise-in-southall-whats-the.md) — 2026-11-21T23:29:48+00:00
+- [Scary Monsters, part 1: They Wrote It Down](/../posts/2026/11/21/scary-monsters-part-they-wrote.md) — 2026-11-21T10:27:30+00:00
+- [The Ten Thousand People Ealing Forgot](/../posts/2026/11/20/the-ten-thousand-people-ealing.md) — 2026-11-20T23:18:27+00:00
 - [What the gasworks air monitoring shows: preliminary findings](/../posts/2026/10/17/what-the-gasworks-air-monitoring.md) — 2026-10-17T18:00:43+00:00
 - [RISE at Southall Town Hall: "No Recorded Information Held"](/../posts/2026/10/16/rise-at-southall-town-hall.md) — 2026-10-16T19:36:50+00:00
 - [Bingo! Ealing Tells the Truth About Southall](/../posts/2026/09/26/bingo-ealing-tells-the-truth.md) — 2026-09-26T12:23:49+00:00

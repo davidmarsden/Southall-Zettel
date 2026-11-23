@@ -59,49 +59,54 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [Risks to Health from Remediating Southall Gasworks](../posts/2023/05/01/risks-to-health-from-remediating.md) — 1
 - [So it Goes: AI on the Absurd Logic of Ealing Council](../posts/2025/07/12/so-it-goes-ai-on.md) — 1
 - [Cactuses Never Die](../posts/2026/05/03/cactuses-never-die.md) — 1
+- [Bingo! Ealing Tells the Truth About Southall](../posts/2026/09/26/bingo-ealing-tells-the-truth.md) — 1
+- [RISE at Southall Town Hall: "No Recorded Information Held"](../posts/2026/10/16/rise-at-southall-town-hall.md) — 1
+- [Scary Monsters, part 1: They Wrote It Down](../posts/2026/11/21/scary-monsters-part-they-wrote.md) — 1
 
 ## Most-mentioned entities
 
-- **Southall** — 70
-- **Ealing** — 67
-- **Ealing Council** — 53
-- **Southall Gasworks** — 44
-- **Berkeley Group** — 34
+- **Southall** — 74
+- **Ealing** — 71
+- **Ealing Council** — 57
+- **Southall Gasworks** — 46
+- **Berkeley Group** — 35
+- **Peter Mason** — 32
 - **Ealing Labour** — 31
-- **Peter Mason** — 31
-- **Southall Green** — 25
+- **Southall Green** — 27
 - **Julian Bell** — 15
 - **Labour Party** — 15
+- **Public Health England** — 15
 - **Environment Agency** — 14
-- **Public Health England** — 14
 - **Blair Peach** — 13
 - **Ealing Community Independents** — 13
+- **Southall Broadway** — 12
 - **The Green** — 11
-- **Southall Broadway** — 10
+- **Clean Air for Southall and Hayes** — 10
 - **Blair Peach Primary School** — 9
-- **Clean Air for Southall and Hayes** — 9
+- **Community Powered Reporting** — 9
 - **Liberal Democrats** — 9
-- **Community Powered Reporting** — 8
+- **Southall Community Alliance** — 8
+- **Southall Town Hall** — 8
 - **Tony Pidgley** — 8
 - **Air Quality Scrutiny Panel** — 7
 - **Conservative Party** — 7
-- **Southall Town Hall** — 7
 - **Virendra Sharma** — 7
 - **Your Voice, Your Town** — 7
 - **Dominion Centre** — 6
+- **Greater London Authority** — 6
 - **Jasbir Kaur Anand** — 6
 - **Minni Dogra** — 6
-- **Southall Community Alliance** — 6
+- **Norwood Green** — 6
+- **South Road** — 6
 - **West London** — 6
+- **David Marsden** — 5
 - **Defra** — 5
 - **FM Conway** — 5
-- **Greater London Authority** — 5
 - **Jeremy Corbyn** — 5
-- **Norwood Green** — 5
+- **Metropolitan Police** — 5
 - **Private Eye** — 5
-- **South Road** — 5
 - **Beaconsfield Road** — 4
-- **David Marsden** — 4
+- **Dormers Wells** — 4
 - **Ealing News** — 4
 - **Ealing Southall constituency** — 4
 - **Elizabeth Line** — 4
@@ -111,15 +116,15 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **Joe Bhangu** — 4
 - **Johnson Street** — 4
 - **Local Government Association** — 4
-- **Metropolitan Police** — 4
 - **National Front** — 4
 - **Perceval House** — 4
 - **Scotts Road** — 4
+- **Southall West** — 4
 - **Swaran Singh Padda** — 4
+- **West Ealing** — 4
 - **Angela Fonso** — 3
 - **Bassam Mahfouz** — 3
 - **Damian Leydon** — 3
-- **Dormers Wells** — 3
 - **Dr John Freeman** — 3
 - **Ealing Independent Network** — 3
 - **East Acton** — 3
@@ -130,14 +135,15 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **John Martin** — 3
 - **Kate Crawford** — 3
 - **King Street** — 3
+- **Lady Margaret** — 3
 - **National Grid** — 3
 - **Parkside Yards** — 3
 - **Richard Watler** — 3
 - **Southall Market** — 3
 - **Southall Market Car Park** — 3
 - **Southall Young Adult Centre** — 3
+- **Stop The Towers** — 3
 - **Warren Farm** — 3
-- **West Ealing** — 3
 - **Western Road** — 3
 - **Around Ealing** — 2
 - **Boris Johnson** — 2
@@ -155,7 +161,6 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **International Court of Justice** — 2
 - **Josh Blacker** — 2
 - **Labour Party National Executive Committee** — 2
-- **Lady Margaret** — 2
 - **Lewis Cox** — 2
 - **Local Democracy Reporting Service** — 2
 - **London Assembly** — 2
@@ -171,8 +176,6 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **Socialist Workers Party** — 2
 - **Southall Air Quality Focus Area** — 2
 - **Southall Town Team** — 2
-- **Southall West** — 2
-- **Stop The Towers** — 2
 - **Sukhi Floria** — 2
 - **Tasha Tah** — 2
 - **Tony Blair** — 2
@@ -185,13 +188,13 @@ Generated reverse links between posts plus entity/topic mention counts.
 
 ## Most-mentioned topics
 
-- **Planning and development** — 47
-- **Local democracy** — 44
-- **Council accountability** — 41
-- **Air pollution** — 40
-- **Housing** — 40
-- **Waste and fly-tipping** — 33
-- **Governance** — 32
-- **Public health** — 29
+- **Planning and development** — 51
+- **Local democracy** — 45
+- **Council accountability** — 43
+- **Air pollution** — 42
+- **Housing** — 42
+- **Waste and fly-tipping** — 34
+- **Governance** — 33
+- **Public health** — 30
 - **Children's centres** — 16
 - **Pensions and divestment** — 5

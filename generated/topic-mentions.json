@@ -415,6 +415,24 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-11-20T23:18:27+00:00",
+      "matched_aliases": [
+        "emissions"
+      ],
+      "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "title": "The Ten Thousand People Ealing Forgot"
+    },
+    {
+      "date": "2026-11-21T10:27:30+00:00",
+      "matched_aliases": [
+        "air quality",
+        "naphthalene",
+        "emissions"
+      ],
+      "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "title": "Scary Monsters, part 1: They Wrote It Down"
     }
   ],
   "children-centres": [
@@ -925,6 +943,23 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-11-21T23:29:48+00:00",
+      "matched_aliases": [
+        "freedom of information",
+        "FOI"
+      ],
+      "path": "posts/2026/11/21/rise-in-southall-whats-the.md",
+      "title": "RISE in Southall: What's the Evidence?"
+    },
+    {
+      "date": "2026-11-22T13:24:08+00:00",
+      "matched_aliases": [
+        "freedom of information"
+      ],
+      "path": "posts/2026/11/22/lost-in-transcription.md",
+      "title": "Lost in Transcription"
     }
   ],
   "governance": [
@@ -1216,6 +1251,14 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-11-20T23:18:27+00:00",
+      "matched_aliases": [
+        "council leader"
+      ],
+      "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "title": "The Ten Thousand People Ealing Forgot"
     }
   ],
   "housing": [
@@ -1607,6 +1650,26 @@
       ],
       "path": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
       "title": "Bingo! Ealing Tells the Truth About Southall"
+    },
+    {
+      "date": "2026-11-20T23:18:27+00:00",
+      "matched_aliases": [
+        "Housing",
+        "housing",
+        "new homes",
+        "affordable homes"
+      ],
+      "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "title": "The Ten Thousand People Ealing Forgot"
+    },
+    {
+      "date": "2026-11-21T10:27:30+00:00",
+      "matched_aliases": [
+        "Housing",
+        "housing"
+      ],
+      "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "title": "Scary Monsters, part 1: They Wrote It Down"
     }
   ],
   "local-democracy": [
@@ -2032,6 +2095,15 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-11-20T23:18:27+00:00",
+      "matched_aliases": [
+        "cabinet",
+        "petition"
+      ],
+      "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "title": "The Ten Thousand People Ealing Forgot"
     }
   ],
   "pensions-divestment": [
@@ -2525,6 +2597,44 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-11-20T23:18:27+00:00",
+      "matched_aliases": [
+        "planning",
+        "development",
+        "developer",
+        "regeneration"
+      ],
+      "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "title": "The Ten Thousand People Ealing Forgot"
+    },
+    {
+      "date": "2026-11-21T23:29:48+00:00",
+      "matched_aliases": [
+        "planning"
+      ],
+      "path": "posts/2026/11/21/rise-in-southall-whats-the.md",
+      "title": "RISE in Southall: What's the Evidence?"
+    },
+    {
+      "date": "2026-11-21T10:27:30+00:00",
+      "matched_aliases": [
+        "planning",
+        "development",
+        "developer",
+        "developers"
+      ],
+      "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "title": "Scary Monsters, part 1: They Wrote It Down"
+    },
+    {
+      "date": "2026-11-22T13:24:08+00:00",
+      "matched_aliases": [
+        "planning"
+      ],
+      "path": "posts/2026/11/22/lost-in-transcription.md",
+      "title": "Lost in Transcription"
     }
   ],
   "public-health": [
@@ -2786,6 +2896,16 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-11-21T10:27:30+00:00",
+      "matched_aliases": [
+        "Public health",
+        "public health",
+        "asthma"
+      ],
+      "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "title": "Scary Monsters, part 1: They Wrote It Down"
     }
   ],
   "waste-flytipping": [
@@ -3091,6 +3211,14 @@
       ],
       "path": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
       "title": "Bingo! Ealing Tells the Truth About Southall"
+    },
+    {
+      "date": "2026-11-20T23:18:27+00:00",
+      "matched_aliases": [
+        "fly-tipping"
+      ],
+      "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "title": "The Ten Thousand People Ealing Forgot"
     }
   ]
 }

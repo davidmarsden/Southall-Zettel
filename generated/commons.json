@@ -20,14 +20,10 @@
       "url": "https://davidmarsden.info/2024/10/30/the-southall-gasworks-story.html"
     },
     {
-      "article_label": "studies show",
-      "destination_title": "Client Challenge",
       "domain": "nature.com",
-      "label": "Client Challenge",
+      "label": "studies show",
       "post": "post:5543309",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.nature.com/articles/s41598-024-67210-7",
-      "title_source": "html-title",
       "url": "https://www.nature.com/articles/s41598-024-67210-7"
     },
     {
@@ -561,14 +557,10 @@
       "url": "https://twitter.com/DvdMrsdn/status/1587711673942646785?t=U0luZmPHCxRb9wGAC5Ffkw&s=19"
     },
     {
-      "article_label": "resident",
-      "destination_title": "Wayback Machine",
       "domain": "web.archive.org",
-      "label": "Wayback Machine",
+      "label": "resident",
       "post": "post:5543696",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20040615012717/http://www.southallgasworks.com/Media/ConsultationReport.pdf",
-      "title_source": "html-title",
       "url": "https://web.archive.org/web/20040615012717/http://www.southallgasworks.com/Media/ConsultationReport.pdf"
     },
     {
@@ -1196,10 +1188,14 @@
       "url": "https://web.archive.org/web/20190728165228if_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/522459/Benzene_IM_PHE_050516.pdf"
     },
     {
+      "article_label": "convertunits.com/molarmass/Benz…",
+      "destination_title": "Molecular weight of Benzene",
       "domain": "convertunits.com",
-      "label": "convertunits.com/molarmass/Benz…",
+      "label": "Molecular weight of Benzene",
       "post": "post:5550942",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.convertunits.com/molarmass/Benzene",
+      "title_source": "html-title",
       "url": "https://www.convertunits.com/molarmass/Benzene"
     },
     {
@@ -1921,10 +1917,14 @@
       "url": "https://www.dailymotion.com/video/x7szfhc"
     },
     {
+      "article_label": "Toxic Town",
+      "destination_title": "Watch Toxic Town | Netflix Official Site",
       "domain": "netflix.com",
-      "label": "Toxic Town",
+      "label": "Watch Toxic Town | Netflix Official Site",
       "post": "post:5705705",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.netflix.com/gb/title/81372304?s=a&trkid=13747225&trg=cp&vlang=en&clip=81971836",
+      "title_source": "og:title",
       "url": "https://www.netflix.com/gb/title/81372304?s=a&trkid=13747225&trg=cp&vlang=en&clip=81971836"
     },
     {
@@ -1949,36 +1949,24 @@
       "url": "https://ealingmatters.org.uk/wp-content/uploads/2021/09/210901-EM-newsletter-11-final.pdf"
     },
     {
-      "article_label": "form",
-      "destination_title": "The demolition of Ealing homes is one part of developer's trail of chaos around London",
       "domain": "open.substack.com",
-      "label": "The demolition of Ealing homes is one part of developer's trail of chaos around London",
+      "label": "form",
       "post": "post:5722627",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/demolition-of-ealing-homes-part-of-trail-chaos?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/theviewfromw5/p/demolition-of-ealing-homes-part-of-trail-chaos"
     },
     {
-      "article_label": "Ealing delivers 16 percent of its affordable homes target",
-      "destination_title": "Ealing delivers 16 percent of its affordable homes target",
       "domain": "open.substack.com",
       "label": "Ealing delivers 16 percent of its affordable homes target",
       "post": "post:5722627",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/theviewfromw5/p/ealing-delivers-16-percent-of-its-affordable-homes-target"
     },
     {
-      "article_label": "stunt",
-      "destination_title": "A history of insolvency and a £10 million dividend",
       "domain": "open.substack.com",
-      "label": "A history of insolvency and a £10 million dividend",
+      "label": "stunt",
       "post": "post:5722627",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/history-of-insolvency-and-10-million-dividend?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/theviewfromw5/p/history-of-insolvency-and-10-million-dividend"
     },
     {
@@ -2307,25 +2295,17 @@
       "url": "https://en.wikipedia.org/wiki/Relationship_of_Peter_Mandelson_and_Jeffrey_Epstein"
     },
     {
-      "article_label": "listened to the residents",
-      "destination_title": "Real Change, Not Empty Consultations",
       "domain": "open.substack.com",
-      "label": "Real Change, Not Empty Consultations",
+      "label": "listened to the residents",
       "post": "post:5754191",
       "provenance": "source-post-link",
-      "resolved_url": "https://southall.substack.com/p/real-change-not-empty-consultations?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/southall/p/real-change-not-empty-consultations"
     },
     {
-      "article_label": "deserve better",
-      "destination_title": "Southall Deserves Better",
       "domain": "open.substack.com",
-      "label": "Southall Deserves Better",
+      "label": "deserve better",
       "post": "post:5754191",
       "provenance": "source-post-link",
-      "resolved_url": "https://southall.substack.com/p/southall-deserves-better?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/southall/p/southall-deserves-better"
     },
     {
@@ -2347,14 +2327,10 @@
       "url": "https://vm.tiktok.com/ZNRfJ3fLA/"
     },
     {
-      "article_label": "complained about rubbish and litter",
-      "destination_title": "Wayback Machine",
       "domain": "web.archive.org",
-      "label": "Wayback Machine",
+      "label": "complained about rubbish and litter",
       "post": "post:5754191",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20040615012717/http://www.southallgasworks.com/Media/ConsultationReport.pdf",
-      "title_source": "html-title",
       "url": "https://web.archive.org/web/20040615012717/http://www.southallgasworks.com/Media/ConsultationReport.pdf"
     },
     {
@@ -2747,14 +2723,10 @@
       "url": "https://labour.org.uk/change/"
     },
     {
-      "article_label": "about 16% of the target",
-      "destination_title": "Ealing delivers 16 percent of its affordable homes target",
       "domain": "open.substack.com",
-      "label": "Ealing delivers 16 percent of its affordable homes target",
+      "label": "about 16% of the target",
       "post": "post:5756463",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/theviewfromw5/p/ealing-delivers-16-percent-of-its-affordable-homes-target"
     },
     {
@@ -2998,14 +2970,10 @@
       "url": "https://ealing.u3asite.uk/wp-content/uploads/2024/09/ealingwastemngtandrecyclingpresjune2022.pdf"
     },
     {
-      "article_label": "Campaign of the Year",
-      "destination_title": "LGC Awards 2026",
       "domain": "web.archive.org",
-      "label": "LGC Awards 2026",
+      "label": "Campaign of the Year",
       "post": "post:5772909",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist",
-      "title_source": "og:title",
       "url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist"
     },
     {
@@ -3512,25 +3480,17 @@
       "url": "https://ealingindependents.org/what-we-stand-for/"
     },
     {
-      "article_label": "whose interests they really serve",
-      "destination_title": "A Town Ignored: Southall After 16 Years Under Labour",
       "domain": "open.substack.com",
-      "label": "A Town Ignored: Southall After 16 Years Under Labour",
+      "label": "whose interests they really serve",
       "post": "post:5839992",
       "provenance": "source-post-link",
-      "resolved_url": "https://southall.substack.com/p/a-town-ignored-southall-after-16?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/southall/p/a-town-ignored-southall-after-16"
     },
     {
-      "article_label": "at a public meeting called by disabled adults",
-      "destination_title": "A \"S.A.D.\" Tale - The Ealing Labour Councillor's Contempt For Day Care Centre Users...",
       "domain": "sadealing.blogspot.com",
-      "label": "A \"S.A.D.\" Tale - The Ealing Labour Councillor's Contempt For Day Care Centre Users...",
+      "label": "at a public meeting called by disabled adults",
       "post": "post:5839992",
       "provenance": "source-post-link",
-      "resolved_url": "https://sadealing.blogspot.com/2010/10/sad-tale-ealing-labour-councillors.html",
-      "title_source": "og:title",
       "url": "https://sadealing.blogspot.com/2010/10/sad-tale-ealing-labour-councillors.html"
     },
     {
@@ -3814,14 +3774,10 @@
       "url": "https://lithub.com/on-deadly-policing-and-the-1979-southall-protests/"
     },
     {
-      "article_label": "Average rents rose by 12.4% in a single year",
-      "destination_title": "Ealing sees major increase in homelessness",
       "domain": "theviewfromw5.substack.com",
-      "label": "Ealing sees major increase in homelessness",
+      "label": "Average rents rose by 12.4% in a single year",
       "post": "post:5841154",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-major-increase-homelessness",
-      "title_source": "og:title",
       "url": "https://theviewfromw5.substack.com/p/ealing-major-increase-homelessness"
     },
     {
@@ -3940,25 +3896,17 @@
       "url": "https://aroundealing.com/wp-content/uploads/2015/11/around_ealing_winter_2015-16.pdf"
     },
     {
-      "article_label": "Henry Construction",
-      "destination_title": "Ealing Council still hopes to recoup some money after the demolition of homes",
       "domain": "open.substack.com",
-      "label": "Ealing Council still hopes to recoup some money after the demolition of homes",
+      "label": "Henry Construction",
       "post": "post:5849581",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-council-hopes-to-recoup-money-from-collapse-of-henry-construction?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/theviewfromw5/p/ealing-council-hopes-to-recoup-money-from-collapse-of-henry-construction"
     },
     {
-      "article_label": "Conal Urquhart's investigation",
-      "destination_title": "Ealing delivers 16 percent of its affordable homes target",
       "domain": "open.substack.com",
-      "label": "Ealing delivers 16 percent of its affordable homes target",
+      "label": "Conal Urquhart's investigation",
       "post": "post:5849581",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target?triedRedirect=true",
-      "title_source": "og:title",
       "url": "https://open.substack.com/pub/theviewfromw5/p/ealing-delivers-16-percent-of-its-affordable-homes-target"
     },
     {
@@ -4118,14 +4066,10 @@
       "url": "https://ealing.moderngov.co.uk/documents/s23017/Council%20Plan%20Performance%20Report%20Q2%20202526.pdf"
     },
     {
-      "article_label": "LGC award",
-      "destination_title": "LGC Awards 2026",
       "domain": "web.archive.org",
-      "label": "LGC Awards 2026",
+      "label": "LGC award",
       "post": "post:5850105",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist",
-      "title_source": "og:title",
       "url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist"
     },
     {
@@ -4594,14 +4538,10 @@
       "url": "https://photos.app.goo.gl/4dN7oLJizqrSCZeG6"
     },
     {
-      "article_label": "just 180 had been completed",
-      "destination_title": "Ealing delivers 16 percent of its affordable homes target",
       "domain": "theviewfromw5.substack.com",
-      "label": "Ealing delivers 16 percent of its affordable homes target",
+      "label": "just 180 had been completed",
       "post": "post:5855337",
       "provenance": "source-post-link",
-      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target",
-      "title_source": "og:title",
       "url": "https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target"
     },
     {
@@ -4721,9 +4661,9 @@
     },
     {
       "article_label": "Leicester",
-      "destination_title": "This weekend I headed back to Leicester, to attend the East Midlands Labour Party Gala Dinner, and managed to spend a bit of time revisiting the sights and places of my childhood. I discovered my… | Peter Mason",
+      "destination_title": "Peter Mason | Ealing Council (London Borough of Ealing) | 40 likes · 4 comments | LinkedIn",
       "domain": "linkedin.com",
-      "label": "This weekend I headed back to Leicester, to attend the East Midlands Labour Party Gala Dinner, and managed to spend a bit of time revisiting the sights and places of my childhood. I discovered my… | Peter Mason",
+      "label": "Peter Mason | Ealing Council (London Borough of Ealing) | 40 likes · 4 comments | LinkedIn",
       "post": "post:5855337",
       "provenance": "source-post-link",
       "resolved_url": "https://www.linkedin.com/posts/peter-mason-5a377941_this-weekend-i-headed-back-to-leicester-activity-7301715786824306689-5sFi",
@@ -4882,47 +4822,31 @@
       "url": "https://ealing.moderngov.co.uk/mgIssueHistoryHome.aspx?IId=9740&Opt=0"
     },
     {
-      "article_label": "Hanwell Broadway",
-      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2022 - Ealing",
+      "label": "Hanwell Broadway",
       "post": "post:5858389",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21428",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21428"
     },
     {
-      "article_label": "Southall Broadway",
-      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2022 - Ealing",
+      "label": "Southall Broadway",
       "post": "post:5858389",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21440",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21440"
     },
     {
-      "article_label": "Southall Green",
-      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2022 - Ealing",
+      "label": "Southall Green",
       "post": "post:5858389",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441"
     },
     {
-      "article_label": "Walpole ward",
-      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2022 - Ealing",
+      "label": "Walpole ward",
       "post": "post:5858389",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21444",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21444"
     },
     {
@@ -5052,14 +4976,10 @@
       "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6661"
     },
     {
-      "article_label": "May 2021",
-      "destination_title": "Peter Mason to replace Julian Bell as Ealing Council leader",
       "domain": "ealing.nub.news",
-      "label": "Peter Mason to replace Julian Bell as Ealing Council leader",
+      "label": "May 2021",
       "post": "post:5858871",
       "provenance": "source-post-link",
-      "resolved_url": "https://ealing.nub.news/news/local-news/peter-mason-to-replace-julian-bell-as-ealing-council-leader",
-      "title_source": "og:title",
       "url": "https://ealing.nub.news/news/local-news/peter-mason-to-replace-julian-bell-as-ealing-council-leader"
     },
     {
@@ -5121,25 +5041,17 @@
       "url": "https://socialistworker.co.uk/news/help-respect-do-well-in-southall/"
     },
     {
-      "article_label": "2018",
-      "destination_title": "Local Elections Archive Project - 2018 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2018 - Ealing",
+      "label": "2018",
       "post": "post:5859227",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98"
     },
     {
-      "article_label": "2022",
-      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2022 - Ealing",
+      "label": "2022",
       "post": "post:5859227",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441"
     },
     {
@@ -5382,14 +5294,10 @@
       "url": "https://thegreenquartercommunity.co.uk/wp-content/uploads/2025/12/The-Green-Quarter-Community-Newsletter-December-2025.pdf"
     },
     {
-      "article_label": "hired former Ealing leader Julian Bell and former Berkeley executive Judith Salomon",
-      "destination_title": "BECG appoints two new strategic advisors to boost political and communications offer to clients in the built environment - BECG",
       "domain": "web.archive.org",
-      "label": "BECG appoints two new strategic advisors to boost political and communications offer to clients in the built environment - BECG",
+      "label": "hired former Ealing leader Julian Bell and former Berkeley executive Judith Salomon",
       "post": "post:5859956",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20210920045525/https://becg.com/becg-appoints-two-new-strategic-advisors-to-boost-political-and-communications-offer-to-clients-in-the-built-environment/",
-      "title_source": "og:title",
       "url": "https://web.archive.org/web/20210920045525/https://becg.com/becg-appoints-two-new-strategic-advisors-to-boost-political-and-communications-offer-to-clients-in-the-built-environment/"
     },
     {
@@ -5404,28 +5312,32 @@
       "url": "https://whocanivotefor.co.uk/elections/local.ealing.ealing-common.2022-05-05/ealing-common/"
     },
     {
-      "article_label": "Greenford Broadway ward",
-      "destination_title": "Local Elections Archive Project — Greenford Broadway Ward",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project — Greenford Broadway Ward",
+      "label": "Greenford Broadway ward",
       "post": "post:5859956",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/ward/85/#2010-05-06",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/ward/85/#2010-05-06"
     },
     {
+      "article_label": "Berkeley Foundation",
+      "destination_title": "Our People | Berkeley Foundation",
       "domain": "berkeleyfoundation.org.uk",
-      "label": "Berkeley Foundation",
+      "label": "Our People | Berkeley Foundation",
       "post": "post:5859956",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.berkeleyfoundation.org.uk/our-people",
+      "title_source": "html-title",
       "url": "https://www.berkeleyfoundation.org.uk/our-people"
     },
     {
+      "article_label": "the story was published on 23 January 2024",
+      "destination_title": "Community Chest Programme Supports Western Road Urban Garden | News and Insights",
       "domain": "berkeleygroup.co.uk",
-      "label": "the story was published on 23 January 2024",
+      "label": "Community Chest Programme Supports Western Road Urban Garden | News and Insights",
       "post": "post:5859956",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.berkeleygroup.co.uk/news-and-insights/news-and-features/2024/community-chest-programme-supports-western-road-urban-garden",
+      "title_source": "og:title",
       "url": "https://www.berkeleygroup.co.uk/news-and-insights/news-and-features/2024/community-chest-programme-supports-western-road-urban-garden"
     },
     {
@@ -5599,47 +5511,31 @@
       "url": "https://wp.me/pfDRL-2l"
     },
     {
-      "article_label": "Local Elections Archive Project",
-      "destination_title": "Local Elections Archive Project",
       "domain": "andrewteale.me.uk",
       "label": "Local Elections Archive Project",
       "post": "post:5863048",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/"
     },
     {
-      "article_label": "Ealing Common",
-      "destination_title": "Local Elections Archive Project - 2010 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2010 - Ealing",
+      "label": "Ealing Common",
       "post": "post:5863048",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2010/5/#ward82",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2010/5/#ward82"
     },
     {
-      "article_label": "Elthorne",
-      "destination_title": "Local Elections Archive Project - 2014 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2014 - Ealing",
+      "label": "Elthorne",
       "post": "post:5863048",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2014/5/#ward84",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2014/5/#ward84"
     },
     {
-      "article_label": "Salvinder Dhillon",
-      "destination_title": "Local Elections Archive Project — Southall Green Ward",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project — Southall Green Ward",
+      "label": "Salvinder Dhillon",
       "post": "post:5863048",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/ward/98/",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/ward/98/"
     },
     {
@@ -6069,14 +5965,10 @@
       "url": "https://www.ealingitree.online/stories/canopy-cover/0"
     },
     {
-      "article_label": "schools climate-change resource page",
-      "destination_title": "Climate change | Ealing Grid for Learning",
       "domain": "egfl.org.uk",
-      "label": "Climate change | Ealing Grid for Learning",
+      "label": "schools climate-change resource page",
       "post": "post:5884473",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.egfl.org.uk/services-children/school-travel/climate-change",
-      "title_source": "html-title",
       "url": "https://www.egfl.org.uk/services-children/school-travel/climate-change"
     },
     {
@@ -6229,36 +6121,24 @@
       "url": "https://davidmarsden.info/categories/southall-stories/"
     },
     {
-      "article_label": "Ealing",
-      "destination_title": "Ealing Civic Commons",
       "domain": "ealing.civiccommons.co.uk",
-      "label": "Ealing Civic Commons",
+      "label": "Ealing",
       "post": "post:6018460",
       "provenance": "source-post-link",
-      "resolved_url": "https://ealing.civiccommons.co.uk/",
-      "title_source": "og:title",
       "url": "https://ealing.civiccommons.co.uk/"
     },
     {
-      "article_label": "2018",
-      "destination_title": "Local Elections Archive Project - 2018 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2018 - Ealing",
+      "label": "2018",
       "post": "post:6018460",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98"
     },
     {
-      "article_label": "2022",
-      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Local Elections Archive Project - 2022 - Ealing",
+      "label": "2022",
       "post": "post:6018460",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441",
-      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441"
     },
     {
@@ -6371,14 +6251,10 @@
       "url": "https://davidmarsden.info/2023/03/30/i-visited-the.html"
     },
     {
-      "article_label": "Ealing Civic Commons",
-      "destination_title": "Ealing Civic Commons",
       "domain": "ealing.civiccommons.co.uk",
       "label": "Ealing Civic Commons",
       "post": "post:6028520",
       "provenance": "source-post-link",
-      "resolved_url": "https://ealing.civiccommons.co.uk/",
-      "title_source": "og:title",
       "url": "https://ealing.civiccommons.co.uk/"
     },
     {
@@ -6597,15 +6473,277 @@
       "post": "post:6048996",
       "provenance": "source-post-link",
       "url": "https://data.southallstories.uk/air-monitoring-2018-19/"
+    },
+    {
+      "article_label": "Letwin, 2018",
+      "destination_title": "Title",
+      "domain": "assets.publishing.service.gov.uk",
+      "label": "Title",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "resolved_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/718878/Build_Out_Review_Draft_Analysis.pdf",
+      "title_source": "pdf-title",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/718878/Build_Out_Review_Draft_Analysis.pdf"
+    },
+    {
+      "article_label": "University of Wolverhampton for the GLA, 2020",
+      "destination_title": "How many undocumented children live in London?",
+      "domain": "data.london.gov.uk",
+      "label": "How many undocumented children live in London?",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "resolved_url": "https://data.london.gov.uk/blog/how-many-undocumented-children-live-in-london",
+      "title_source": "og:title",
+      "url": "https://data.london.gov.uk/blog/how-many-undocumented-children-live-in-london"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "Ealing Local Plan Modifications",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/local-plan-modifications/"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "What Happened to Southall?",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/what-happened-to-southall/"
+    },
+    {
+      "article_label": "Cauvain and Bouzarovski, 2016",
+      "destination_title": "Energy vulnerability in multiple occupancy housing: a problem that policy forgot - People, Place and Policy",
+      "domain": "doi.org",
+      "label": "Energy vulnerability in multiple occupancy housing: a problem that policy forgot - People, Place and Policy",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "resolved_url": "https://ppp-online.org/view-all-volumes/energy-vulnerability-in-multiple-occupancy-housing-a-problem-that-policy-forgot/",
+      "title_source": "og:title",
+      "url": "https://doi.org/10.3351/ppp.0010.0001.0007"
+    },
+    {
+      "domain": "ealing.moderngov.co.uk",
+      "label": "Southall Reset",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "url": "https://ealing.moderngov.co.uk/mgAi.aspx?ID=693"
+    },
+    {
+      "article_label": "Local Plan",
+      "destination_title": "Citizen engagement platform",
+      "domain": "haveyoursay.ealing.gov.uk",
+      "label": "Citizen engagement platform",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "resolved_url": "https://haveyoursay.ealing.gov.uk/en-GB/projects/local-plan-mm",
+      "title_source": "html-title",
+      "url": "https://haveyoursay.ealing.gov.uk/en-GB/projects/local-plan-mm"
+    },
+    {
+      "article_label": "Stop the Towers",
+      "destination_title": "Other Campaigns – Stop The Towers in West Ealing",
+      "domain": "stopthetowers.info",
+      "label": "Other Campaigns – Stop The Towers in West Ealing",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "resolved_url": "https://stopthetowers.info/other-campaigns",
+      "title_source": "html-title",
+      "url": "https://stopthetowers.info/other-campaigns"
+    },
+    {
+      "domain": "communitypoweredreporting.co.uk",
+      "label": "What Happened to Southall?",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "url": "https://www.communitypoweredreporting.co.uk/wp-content/uploads/2026/03/What-Happened-to-Southall_2.pdf"
+    },
+    {
+      "domain": "ealing.gov.uk",
+      "label": "Southall Regeneration Framework",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "url": "https://www.ealing.gov.uk/download/downloads/id/19585/southall_regeneration_framework.pdf"
+    },
+    {
+      "domain": "x.com",
+      "label": "posted a thread",
+      "post": "post:6076631",
+      "provenance": "source-post-link",
+      "url": "https://x.com/DvdMrsdn/status/1417243599935348742"
+    },
+    {
+      "article_label": "Ealing's most deprived ward",
+      "destination_title": "Ealing report on the Indices of Deprivation 2025",
+      "domain": "data.ealing.gov.uk",
+      "label": "Ealing report on the Indices of Deprivation 2025",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "resolved_url": "https://data.ealing.gov.uk/wp-content/uploads/Ealing-Deprivation-2025-full-report.pdf",
+      "title_source": "pdf-title",
+      "url": "https://data.ealing.gov.uk/wp-content/uploads/Ealing-Deprivation-2025-full-report.pdf"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "here",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/air-monitoring-2018-19/"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "Southall Data Centres 2025–26",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/data-centres/"
+    },
+    {
+      "domain": "link.springer.com",
+      "label": "tend to develop type 2 diabetes about a decade earlier",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "url": "https://link.springer.com/article/10.1007/s00125-020-05169-6"
+    },
+    {
+      "article_label": "Southall Data Centre Cluster briefing paper",
+      "destination_title": "SOUTHALL’S DATA CENTRE CLUSTER briefing paper.docx",
+      "domain": "mysouthall.uk",
+      "label": "SOUTHALL’S DATA CENTRE CLUSTER briefing paper.docx",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "resolved_url": "https://mysouthall.uk/campaigns/files/southall_data_centre_cluster_briefing_paper.pdf",
+      "title_source": "pdf-title",
+      "url": "https://mysouthall.uk/campaigns/files/southall_data_centre_cluster_briefing_paper.pdf"
+    },
+    {
+      "article_label": "Southall Diabetes Survey",
+      "destination_title": "The Southall Diabetes Survey: prevalence of known diabetes in Asians and Europeans",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "label": "The Southall Diabetes Survey: prevalence of known diabetes in Asians and Europeans",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "resolved_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1417018/",
+      "title_source": "og:title",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1417018/"
+    },
+    {
+      "article_label": "particularly Southall and Greenford",
+      "destination_title": "APHR Exec summary content",
+      "domain": "ealing.gov.uk",
+      "label": "APHR Exec summary content",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/17563/annual_public_health_report_executive_summary_2020-2021_-_covid_inequalities.pdf",
+      "title_source": "pdf-title",
+      "url": "https://www.ealing.gov.uk/download/downloads/id/17563/annual_public_health_report_executive_summary_2020-2021_-_covid_inequalities.pdf"
+    },
+    {
+      "article_label": "Bangladeshi, Pakistani and Indian heritage were hit harder",
+      "destination_title": "Updating ethnic contrasts in deaths involving the coronavirus (COVID-19), England - Office for National Statistics",
+      "domain": "ons.gov.uk",
+      "label": "Updating ethnic contrasts in deaths involving the coronavirus (COVID-19), England - Office for National Statistics",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "resolved_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/articles/updatingethniccontrastsindeathsinvolvingthecoronaviruscovid19englandandwales/24january2020to31march2021",
+      "title_source": "html-title",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/articles/updatingethniccontrastsindeathsinvolvingthecoronaviruscovid19englandandwales/24january2020to31march2021"
+    },
+    {
+      "article_label": "50.5 years in good health, against 70.2 years in the least deprived",
+      "destination_title": "Healthy life expectancy by national area deprivation, England and Wales - Office for National Statistics",
+      "domain": "ons.gov.uk",
+      "label": "Healthy life expectancy by national area deprivation, England and Wales - Office for National Statistics",
+      "post": "post:6077173",
+      "provenance": "source-post-link",
+      "resolved_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/healthylifeexpectancybynationalareadeprivationenglandandwales/between2013to2015and2020to2022",
+      "title_source": "html-title",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/healthylifeexpectancybynationalareadeprivationenglandandwales/between2013to2015and2020to2022"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "data.southallstories.uk/rise-southall-town-hall",
+      "post": "post:6077733",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/rise-southall-town-hall/"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "the data page",
+      "post": "post:6077733",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/rise-southall-town-hall/#police"
+    },
+    {
+      "article_label": "told EALING.NEWS",
+      "destination_title": "Southall residents plan protest over Ealing RISE relocation - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "label": "Southall residents plan protest over Ealing RISE relocation - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "post": "post:6077733",
+      "provenance": "source-post-link",
+      "resolved_url": "https://www.ealing.news/news/southall-residents-plan-protest-over-ealing-rise-relocation/",
+      "title_source": "og:title",
+      "url": "https://www.ealing.news/news/southall-residents-plan-protest-over-ealing-rise-relocation/"
+    },
+    {
+      "article_label": "gave the North West Londoner",
+      "destination_title": "Protest in Southall Against Ealing Council and Drug Rehab Clinic",
+      "domain": "nwlondoner.co.uk",
+      "label": "Protest in Southall Against Ealing Council and Drug Rehab Clinic",
+      "post": "post:6077733",
+      "provenance": "source-post-link",
+      "resolved_url": "https://www.nwlondoner.co.uk/news/23092026-southall-residents-organise-second-protest-outside-drug-rehab-facility",
+      "title_source": "og:title",
+      "url": "https://www.nwlondoner.co.uk/news/23092026-southall-residents-organise-second-protest-outside-drug-rehab-facility"
+    },
+    {
+      "domain": "x.com",
+      "label": "posted on X on 13 August 2026",
+      "post": "post:6077733",
+      "provenance": "source-post-link",
+      "url": "https://x.com/deirdrecostigan/status/2087911647406891014"
+    },
+    {
+      "domain": "data.southallstories.uk",
+      "label": "data page",
+      "post": "post:6078442",
+      "provenance": "source-post-link",
+      "url": "https://data.southallstories.uk/data-centres/"
+    },
+    {
+      "domain": "ealing.moderngov.co.uk",
+      "label": "next meeting",
+      "post": "post:6078442",
+      "provenance": "source-post-link",
+      "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?CId=186&MId=6893"
+    },
+    {
+      "domain": "ealing.moderngov.co.uk",
+      "label": "Ealing's planning committee",
+      "post": "post:6078442",
+      "provenance": "source-post-link",
+      "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6839"
+    },
+    {
+      "domain": "whatdotheyknow.com",
+      "label": "asked",
+      "post": "post:6078442",
+      "provenance": "source-post-link",
+      "url": "https://www.whatdotheyknow.com/request/preparation_and_checking_of_the"
+    },
+    {
+      "domain": "youtube.com",
+      "label": "the recording of 15 July",
+      "post": "post:6078442",
+      "provenance": "source-post-link",
+      "url": "https://www.youtube.com/live/tOcwILdzWfI?t=756"
     }
   ],
   "counts": {
-    "citation_titles_rejected_as_stale_redirects": 2,
-    "citations": 715,
-    "citations_with_destination_titles": 398,
+    "citation_titles_rejected_as_stale_redirects": 4,
+    "citations": 745,
+    "citations_with_destination_titles": 380,
     "entities": 121,
-    "links": 1286,
-    "posts": 76,
+    "links": 1340,
+    "posts": 80,
     "relationships": 27,
     "sources": 47,
     "topics": 10
@@ -8528,6 +8666,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:berkeley-group",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:blair-peach",
       "target": "post:5841154",
       "type": "mentioned-in"
@@ -8672,6 +8816,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:clean-air-for-southall-and-hayes",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:community-powered-reporting",
       "target": "post:5810127",
       "type": "mentioned-in"
@@ -8716,6 +8866,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:community-powered-reporting",
       "target": "post:6028520",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:community-powered-reporting",
+      "target": "post:6076631",
       "type": "mentioned-in"
     },
     {
@@ -8834,6 +8990,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:david-marsden",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:defra",
       "target": "post:5754191",
       "type": "mentioned-in"
@@ -8914,6 +9076,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:dormers-wells",
       "target": "post:6033362",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:dormers-wells",
+      "target": "post:6077733",
       "type": "mentioned-in"
     },
     {
@@ -9338,6 +9506,30 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:6078442",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:ealing-common",
       "target": "post:5859956",
       "type": "mentioned-in"
@@ -9742,6 +9934,30 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:ealing-council",
       "target": "post:6047968",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:6078442",
       "type": "mentioned-in"
     },
     {
@@ -10220,6 +10436,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:greater-london-authority",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:green-party",
       "target": "post:5841154",
       "type": "mentioned-in"
@@ -10820,6 +11042,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:lady-margaret",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:lager-can",
       "target": "post:5754191",
       "type": "mentioned-in"
@@ -10982,6 +11210,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:metropolitan-police",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:minet-park",
       "target": "post:5543514",
       "type": "mentioned-in"
@@ -11110,6 +11344,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:norwood-green",
       "target": "post:5863048",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:norwood-green",
+      "target": "post:6077173",
       "type": "mentioned-in"
     },
     {
@@ -11366,6 +11606,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:private-eye",
       "target": "post:5543191",
       "type": "mentioned-in"
@@ -11476,6 +11722,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:public-health-england",
       "target": "post:6048996",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:public-health-england",
+      "target": "post:6077173",
       "type": "mentioned-in"
     },
     {
@@ -11620,6 +11872,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:south-road",
       "target": "post:6033362",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:6076631",
       "type": "mentioned-in"
     },
     {
@@ -12044,6 +12302,30 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:6078442",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:southall-air-quality-focus-area",
       "target": "post:5543191",
       "type": "mentioned-in"
@@ -12116,6 +12398,18 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:southall-broadway",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-broadway",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:southall-community-alliance",
       "target": "post:5839992",
       "type": "mentioned-in"
@@ -12148,6 +12442,18 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:southall-community-alliance",
       "target": "post:6047968",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-community-alliance",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-community-alliance",
+      "target": "post:6077733",
       "type": "mentioned-in"
     },
     {
@@ -12416,6 +12722,18 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:southall-green",
       "target": "post:5543191",
       "type": "mentioned-in"
@@ -12566,6 +12884,18 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:southall-market",
       "target": "post:5722627",
       "type": "mentioned-in"
@@ -12644,6 +12974,12 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "entity:southall-town-hall",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "entity:southall-town-team",
       "target": "post:5754191",
       "type": "mentioned-in"
@@ -12664,6 +13000,18 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:southall-west",
       "target": "post:5863048",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-west",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-west",
+      "target": "post:6077173",
       "type": "mentioned-in"
     },
     {
@@ -12694,6 +13042,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:stop-the-towers",
       "target": "post:5755632",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:stop-the-towers",
+      "target": "post:6076631",
       "type": "mentioned-in"
     },
     {
@@ -12946,6 +13300,12 @@
       "provenance": "deterministic-alias-match",
       "source": "entity:west-ealing",
       "target": "post:5863048",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:west-ealing",
+      "target": "post:6077733",
       "type": "mentioned-in"
     },
     {
@@ -13963,6 +14323,24 @@
       "type": "links-to"
     },
     {
+      "provenance": "source-post-link",
+      "source": "post:6076631",
+      "target": "post:6033362",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:6077733",
+      "target": "post:6047968",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:6078442",
+      "target": "post:6077173",
+      "type": "links-to"
+    },
+    {
       "provenance": "deterministic-alias-match",
       "source": "topic:air-pollution",
       "target": "post:5543191",
@@ -14200,6 +14578,18 @@
       "provenance": "deterministic-alias-match",
       "source": "topic:air-pollution",
       "target": "post:6048996",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:air-pollution",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:air-pollution",
+      "target": "post:6077173",
       "type": "mentioned-in"
     },
     {
@@ -14546,6 +14936,18 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:6078442",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "topic:governance",
       "target": "post:5543191",
       "type": "mentioned-in"
@@ -14734,6 +15136,12 @@
       "provenance": "deterministic-alias-match",
       "source": "topic:governance",
       "target": "post:6048996",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:6076631",
       "type": "mentioned-in"
     },
     {
@@ -14974,6 +15382,18 @@
       "provenance": "deterministic-alias-match",
       "source": "topic:housing",
       "target": "post:6058025",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:6077173",
       "type": "mentioned-in"
     },
     {
@@ -15238,6 +15658,12 @@
       "provenance": "deterministic-alias-match",
       "source": "topic:local-democracy",
       "target": "post:6048996",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:6076631",
       "type": "mentioned-in"
     },
     {
@@ -15554,6 +15980,30 @@
     },
     {
       "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:6076631",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:6077173",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:6077733",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:6078442",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
       "source": "topic:public-health",
       "target": "post:5543191",
       "type": "mentioned-in"
@@ -15724,6 +16174,12 @@
       "provenance": "deterministic-alias-match",
       "source": "topic:public-health",
       "target": "post:6048996",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:public-health",
+      "target": "post:6077173",
       "type": "mentioned-in"
     },
     {
@@ -15922,6 +16378,12 @@
       "provenance": "deterministic-alias-match",
       "source": "topic:waste-flytipping",
       "target": "post:6033362",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:waste-flytipping",
+      "target": "post:6076631",
       "type": "mentioned-in"
     }
   ],
@@ -17327,6 +17789,75 @@
       "summary": null,
       "title": "Developers, if you Really Want to Help",
       "url": "https://southallstories.uk/2024/12/28/developers-if-you-really-want/"
+    },
+    {
+      "categories": [
+        "Investigations",
+        "Local Democracy",
+        "Environment",
+        "Community",
+        "Ealing Labour",
+        "Berkeley Group",
+        "Housing"
+      ],
+      "date": "2026-11-20T23:18:27+00:00",
+      "id": "post:6076631",
+      "lastmod": null,
+      "provenance": "southall-stories-corpus",
+      "sha256": "6e35f813172c224cda5155ed7a5ba8d67b98edd733f0c2f9a59085da837b7aa4",
+      "summary": null,
+      "title": "The Ten Thousand People Ealing Forgot",
+      "url": "https://southallstories.uk/2026/11/20/the-ten-thousand-people-ealing/"
+    },
+    {
+      "categories": [
+        "Investigations",
+        "Campaigns",
+        "Local Democracy",
+        "Environment",
+        "Features",
+        "Health"
+      ],
+      "date": "2026-11-21T10:27:30+00:00",
+      "id": "post:6077173",
+      "lastmod": null,
+      "provenance": "southall-stories-corpus",
+      "sha256": "c395c72af2dd8c03f454df272497069ffb2b0bb31a5cda9362b725f54986887b",
+      "summary": null,
+      "title": "Scary Monsters, part 1: They Wrote It Down",
+      "url": "https://southallstories.uk/2026/11/21/scary-monsters-part-they-wrote/"
+    },
+    {
+      "categories": [
+        "Investigations",
+        "Local Democracy",
+        "Community",
+        "Commentary",
+        "Features",
+        "Updates"
+      ],
+      "date": "2026-11-21T23:29:48+00:00",
+      "id": "post:6077733",
+      "lastmod": null,
+      "provenance": "southall-stories-corpus",
+      "sha256": "5284e184ca88e722fa3b243185a30be7105bedc07f75a2b847b583d6102c0ece",
+      "summary": null,
+      "title": "RISE in Southall: What's the Evidence?",
+      "url": "https://southallstories.uk/2026/11/21/rise-in-southall-whats-the/"
+    },
+    {
+      "categories": [
+        "Local Democracy",
+        "Commentary"
+      ],
+      "date": "2026-11-22T13:24:08+00:00",
+      "id": "post:6078442",
+      "lastmod": null,
+      "provenance": "southall-stories-corpus",
+      "sha256": "0b4b90e85ae0c32a43e654b903e3402b51d6fff260e1318c39abf623c75e0bff",
+      "summary": null,
+      "title": "Lost in Transcription",
+      "url": "https://southallstories.uk/2026/11/22/lost-in-transcription/"
     }
   ],
   "publisher": "Southall-Zettel",

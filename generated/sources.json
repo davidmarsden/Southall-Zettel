@@ -280,6 +280,13 @@
     "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/561046/benzene_general_information.pdf"
   },
   {
+    "domain": "assets.publishing.service.gov.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/718878/Build_Out_Review_Draft_Analysis.pdf"
+  },
+  {
     "domain": "bassammahfouz.wordpress.com",
     "posts": [
       "posts/2026/03/01/boomerang-ten-years-sorting-out.md"
@@ -406,6 +413,13 @@
       "posts/2026/05/07/the-man-in-the-middle.md"
     ],
     "url": "https://cdn.uploads.micro.mov/251858/2026/42d8/playlist.m3u8"
+  },
+  {
+    "domain": "cdn.uploads.micro.mov",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://cdn.uploads.micro.mov/251858/2026/4f89/playlist.m3u8"
   },
   {
     "domain": "cdn.uploads.micro.mov",
@@ -633,6 +647,13 @@
     "url": "https://www.communitypoweredreporting.co.uk/wp-content/uploads/2026/03/What-Happened-to-Southall_1.pdf"
   },
   {
+    "domain": "communitypoweredreporting.co.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://www.communitypoweredreporting.co.uk/wp-content/uploads/2026/03/What-Happened-to-Southall_2.pdf"
+  },
+  {
     "domain": "convertunits.com",
     "posts": [
       "posts/2018/08/03/health-risks-of-exposure-to.md"
@@ -727,11 +748,34 @@
     "url": "https://data.ealing.gov.uk/wp-content/uploads/Drugs-and-Alcohol-in-Ealing-Adults-JSNA-2019.pdf"
   },
   {
+    "domain": "data.ealing.gov.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://data.ealing.gov.uk/wp-content/uploads/Ealing-Deprivation-2025-full-report.pdf"
+  },
+  {
+    "domain": "data.london.gov.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://data.london.gov.uk/blog/how-many-undocumented-children-live-in-london"
+  },
+  {
     "domain": "data.southallstories.uk",
     "posts": [
-      "posts/2026/10/17/what-the-gasworks-air-monitoring.md"
+      "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
     ],
     "url": "https://data.southallstories.uk/air-monitoring-2018-19/"
+  },
+  {
+    "domain": "data.southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://data.southallstories.uk/data-centres/"
   },
   {
     "domain": "data.southallstories.uk",
@@ -739,6 +783,34 @@
       "posts/2023/01/26/response-to-ealings-air-quality.md"
     ],
     "url": "https://data.southallstories.uk/ealing-air-quality-strategy-2023/"
+  },
+  {
+    "domain": "data.southallstories.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://data.southallstories.uk/local-plan-modifications/"
+  },
+  {
+    "domain": "data.southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://data.southallstories.uk/rise-southall-town-hall/"
+  },
+  {
+    "domain": "data.southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://data.southallstories.uk/rise-southall-town-hall/#police"
+  },
+  {
+    "domain": "data.southallstories.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://data.southallstories.uk/what-happened-to-southall/"
   },
   {
     "domain": "davidmarsden.info",
@@ -951,6 +1023,13 @@
     "url": "https://docs.google.com/spreadsheets/d/1C_qXz5cfpdAOL0KqH9n_V3ZRN-SytSFhHpgo3yrq5Vg/edit?usp=drivesdk"
   },
   {
+    "domain": "doi.org",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://doi.org/10.3351/ppp.0010.0001.0007"
+  },
+  {
     "domain": "dosomethinggood.ealing.gov.uk",
     "posts": [
       "posts/2026/02/13/bangarang-pirate-pete-and-the.md",
@@ -1104,6 +1183,13 @@
   {
     "domain": "ealing.gov.uk",
     "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://www.ealing.gov.uk/download/downloads/id/17563/annual_public_health_report_executive_summary_2020-2021_-_covid_inequalities.pdf"
+  },
+  {
+    "domain": "ealing.gov.uk",
+    "posts": [
       "posts/2025/07/11/perceval-house-w-where-local.md"
     ],
     "url": "https://www.ealing.gov.uk/download/downloads/id/18312/to_thames_water_-_sewage_entering_into_the_river_brent.pdf"
@@ -1146,7 +1232,8 @@
   {
     "domain": "ealing.gov.uk",
     "posts": [
-      "posts/2026/05/02/the-smell-of-success.md"
+      "posts/2026/05/02/the-smell-of-success.md",
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
     ],
     "url": "https://www.ealing.gov.uk/download/downloads/id/19585/southall_regeneration_framework.pdf"
   },
@@ -1567,9 +1654,23 @@
   {
     "domain": "ealing.moderngov.co.uk",
     "posts": [
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?CId=186&MId=6893"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
       "posts/2026/05/06/it-takes-two-to-tango.md"
     ],
     "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6661"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6839"
   },
   {
     "domain": "ealing.moderngov.co.uk",
@@ -1584,6 +1685,13 @@
       "posts/2026/04/05/on-the-bins-again.md"
     ],
     "url": "https://ealing.moderngov.co.uk/mgAi.aspx?ID=6020"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/mgAi.aspx?ID=693"
   },
   {
     "domain": "ealing.moderngov.co.uk",
@@ -1788,7 +1896,8 @@
   {
     "domain": "ealing.news",
     "posts": [
-      "posts/2026/10/16/rise-at-southall-town-hall.md"
+      "posts/2026/10/16/rise-at-southall-town-hall.md",
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
     ],
     "url": "https://www.ealing.news/news/southall-residents-plan-protest-over-ealing-rise-relocation/"
   },
@@ -2246,6 +2355,13 @@
     "url": "https://eu.uploads.micro.blog/251858/2026/frames/1764386-0-f6ea25.jpg"
   },
   {
+    "domain": "eu.uploads.micro.blog",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://eu.uploads.micro.blog/251858/2026/frames/1899360-0-d31760.jpg"
+  },
+  {
     "domain": "facebook.com",
     "posts": [
       "posts/2026/05/03/cactuses-never-die.md"
@@ -2393,6 +2509,13 @@
       "posts/2026/05/07/who-does-peter-mason-really.md"
     ],
     "url": "https://harrowonline.org/2025/07/16/theyre-trying-to-shut-us-up-west-london-council-doubles-signatures-needed-for-petition-debate/"
+  },
+  {
+    "domain": "haveyoursay.ealing.gov.uk",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://haveyoursay.ealing.gov.uk/en-GB/projects/local-plan-mm"
   },
   {
     "domain": "hse.gov.uk",
@@ -2634,6 +2757,13 @@
     "url": "https://www.libdems.org.uk/fairvotes"
   },
   {
+    "domain": "link.springer.com",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://link.springer.com/article/10.1007/s00125-020-05169-6"
+  },
+  {
     "domain": "linkedin.com",
     "posts": [
       "posts/2026/02/13/bangarang-pirate-pete-and-the.md",
@@ -2870,6 +3000,13 @@
     "url": "https://www.mylondon.news/news/west-london-news/y-tipping-ealing-risen-216-11921289"
   },
   {
+    "domain": "mysouthall.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://mysouthall.uk/campaigns/files/southall_data_centre_cluster_briefing_paper.pdf"
+  },
+  {
     "domain": "nationalarchives.gov.uk",
     "posts": [
       "posts/2026/09/21/we-can-remember-it-for.md"
@@ -2970,7 +3107,8 @@
   {
     "domain": "nwlondoner.co.uk",
     "posts": [
-      "posts/2026/10/16/rise-at-southall-town-hall.md"
+      "posts/2026/10/16/rise-at-southall-town-hall.md",
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
     ],
     "url": "https://www.nwlondoner.co.uk/news/23092026-southall-residents-organise-second-protest-outside-drug-rehab-facility"
   },
@@ -3001,6 +3139,20 @@
       "posts/2023/01/26/response-to-ealings-air-quality.md"
     ],
     "url": "https://www.ons.gov.uk/census/maps/choropleth/work/distance-travelled-to-work/workplace-travel-5a/works-mainly-from-home?lad=E09000009"
+  },
+  {
+    "domain": "ons.gov.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/articles/updatingethniccontrastsindeathsinvolvingthecoronaviruscovid19englandandwales/24january2020to31march2021"
+  },
+  {
+    "domain": "ons.gov.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/healthylifeexpectancybynationalareadeprivationenglandandwales/between2013to2015and2020to2022"
   },
   {
     "domain": "open.substack.com",
@@ -3882,6 +4034,13 @@
   {
     "domain": "pmc.ncbi.nlm.nih.gov",
     "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1417018/"
+  },
+  {
+    "domain": "pmc.ncbi.nlm.nih.gov",
+    "posts": [
       "posts/2025/07/11/perceval-house-w-where-local.md"
     ],
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3850774/"
@@ -4324,7 +4483,8 @@
     "domain": "southallstories.uk",
     "posts": [
       "posts/2022/12/17/the-property-lobby-the-hidden.md",
-      "posts/2026/02/14/section-money-where-did-southalls.md"
+      "posts/2026/02/14/section-money-where-did-southalls.md",
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
     ],
     "url": "https://southallstories.uk/uploads/2025/2a0f9854c1.jpg"
   },
@@ -4867,6 +5027,13 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/01-fourteen-questions-one-document.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/10/17/what-the-gasworks-air-monitoring.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/01-key-numbers.png"
@@ -4881,6 +5048,20 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/02-no-evidence-timeline.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/03-used-and-updated-rewritten.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/10/17/what-the-gasworks-air-monitoring.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/03-wind-rose.png"
@@ -4888,9 +5069,23 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/04-monthly-crime-asb-town-hall.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/10/17/what-the-gasworks-air-monitoring.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/04-winter-vs-forecast.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/05-change-nov-aug.png"
   },
   {
     "domain": "southallstories.uk",
@@ -5427,6 +5622,20 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/lost-in-transcription-minutes.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/lost-in-transcription-youtube-1246.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/05/09/liftoff-ealing-elections-special.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/mason-wrecking-ball-3.png"
@@ -5465,6 +5674,13 @@
       "posts/2026/01/12/a-fire-we-were-warned.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/pxl-20220310-090928288.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/pxl-20220409-094145220.mp2.jpg"
   },
   {
     "domain": "southallstories.uk",
@@ -5649,6 +5865,41 @@
       "posts/2026/09/15/holding-the-line.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/pxl-20260906-1444202003.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/pxl-20261117-0917112182.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/scary-monsters-generators-304.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/scary-monsters-health-gap-chart.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/scary-monsters-honey-monster-neighbours.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/scary-monsters-three-proposals.png"
   },
   {
     "domain": "southallstories.uk",
@@ -6168,6 +6419,13 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/southall-bingo-card.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/05/09/liftoff-ealing-elections-special.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/southall-gap-chart.png"
@@ -6213,7 +6471,8 @@
     "posts": [
       "posts/2022/12/17/the-property-lobby-the-hidden.md",
       "posts/2023/01/26/response-to-ealings-air-quality.md",
-      "posts/2026/02/14/section-money-where-did-southalls.md"
+      "posts/2026/02/14/section-money-where-did-southalls.md",
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
     ],
     "url": "https://stopthetowers.info/other-campaigns"
   },
@@ -6749,6 +7008,13 @@
   {
     "domain": "whatdotheyknow.com",
     "posts": [
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://www.whatdotheyknow.com/request/preparation_and_checking_of_the"
+  },
+  {
+    "domain": "whatdotheyknow.com",
+    "posts": [
       "posts/2026/10/16/rise-at-southall-town-hall.md"
     ],
     "url": "https://www.whatdotheyknow.com/request/southall_rise_relocation_and_evi#incoming-3594559"
@@ -6773,6 +7039,13 @@
       "posts/2026/05/09/liftoff-ealing-elections-special.md"
     ],
     "url": "https://wp.me/pfDRL-2l"
+  },
+  {
+    "domain": "x.com",
+    "posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+    ],
+    "url": "https://x.com/DvdMrsdn/status/1417243599935348742"
   },
   {
     "domain": "x.com",
@@ -6830,6 +7103,13 @@
       "posts/2026/05/09/liftoff-ealing-elections-special.md"
     ],
     "url": "https://x.com/_petermason/status/652438083200241664"
+  },
+  {
+    "domain": "x.com",
+    "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md"
+    ],
+    "url": "https://x.com/deirdrecostigan/status/2087911647406891014"
   },
   {
     "domain": "x.com",
@@ -7133,6 +7413,13 @@
       "posts/2018/07/09/visit-to-southall-waterside-now.md"
     ],
     "url": "https://www.youtube.com/embed/m9HXjdiSzFQ"
+  },
+  {
+    "domain": "youtube.com",
+    "posts": [
+      "posts/2026/11/22/lost-in-transcription.md"
+    ],
+    "url": "https://www.youtube.com/live/tOcwILdzWfI?t=756"
   },
   {
     "domain": "youtube.com",
