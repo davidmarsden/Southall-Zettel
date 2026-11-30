@@ -528,14 +528,10 @@
       "url": "https://ealing.nub.news/news/local-news/former-ealing-council-housing-leader-admits-he-39made-a-mistake39-accepting-3000-from-developer-for-cannes-property-conference"
     },
     {
-      "article_label": "\"I own half of Southall\"",
-      "destination_title": "S.A.D. - The Campaign To Save Ealing Day Care",
       "domain": "sadealing.blogspot.com",
-      "label": "S.A.D. - The Campaign To Save Ealing Day Care",
+      "label": "\"I own half of Southall\"",
       "post": "post:5543696",
       "provenance": "source-post-link",
-      "resolved_url": "https://sadealing.blogspot.com/2010_10_03_archive.html?m=1",
-      "title_source": "og:title",
       "url": "https://sadealing.blogspot.com/2010_10_03_archive.html?m=1"
     },
     {
@@ -1166,25 +1162,17 @@
       "url": "https://twitter.com/EalingCouncil/status/1072457795621060611"
     },
     {
-      "article_label": "assets.publishing.service.gov.uk/government/upl…",
-      "destination_title": "Microsoft Word - BENZENE Toxicological overview v2.doc",
       "domain": "web.archive.org",
-      "label": "Microsoft Word - BENZENE Toxicological overview v2.doc",
+      "label": "assets.publishing.service.gov.uk/government/upl…",
       "post": "post:5550942",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20190728165227if_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/337516/hpa_benzene_toxicological_overview_v2.pdf",
-      "title_source": "pdf-title",
       "url": "https://web.archive.org/web/20190728165227if_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/337516/hpa_benzene_toxicological_overview_v2.pdf"
     },
     {
-      "article_label": "assets.publishing.service.gov.uk/government/upl…",
-      "destination_title": "Compendium of Chemical Hazards",
       "domain": "web.archive.org",
-      "label": "Compendium of Chemical Hazards",
+      "label": "assets.publishing.service.gov.uk/government/upl…",
       "post": "post:5550942",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20190728165228if_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/522459/Benzene_IM_PHE_050516.pdf",
-      "title_source": "pdf-title",
       "url": "https://web.archive.org/web/20190728165228if_/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/522459/Benzene_IM_PHE_050516.pdf"
     },
     {
@@ -1530,10 +1518,14 @@
       "url": "https://t2m.io/z6shGyFn"
     },
     {
+      "article_label": "Pidgley 'breaks the rules' every day",
+      "destination_title": "archive.ph",
       "domain": "archive.ph",
-      "label": "Pidgley 'breaks the rules' every day",
+      "label": "archive.ph",
       "post": "post:5551106",
       "provenance": "source-post-link",
+      "resolved_url": "https://archive.ph/JZAll",
+      "title_source": "html-title",
       "url": "https://archive.ph/JZAll"
     },
     {
@@ -1992,14 +1984,10 @@
       "url": "https://web.archive.org/web/20210505132417/https://ealingperformance.inphase.com/Plan/853"
     },
     {
-      "article_label": "898",
-      "destination_title": "Nearly 900 new genuinely affordable homes in Ealing since April 2018 | Ealing Council",
       "domain": "web.archive.org",
-      "label": "Nearly 900 new genuinely affordable homes in Ealing since April 2018 | Ealing Council",
+      "label": "898",
       "post": "post:5722627",
       "provenance": "source-post-link",
-      "resolved_url": "https://web.archive.org/web/20210505225051/http://www.ealing.gov.uk/news/article/1925/nearly_900_new_genuinely_affordable_homes_in_ealing_since_april_2018",
-      "title_source": "html-title",
       "url": "https://web.archive.org/web/20210505225051/http://www.ealing.gov.uk/news/article/1925/nearly_900_new_genuinely_affordable_homes_in_ealing_since_april_2018"
     },
     {
@@ -2070,12 +2058,12 @@
     },
     {
       "article_label": "On Your Side!",
-      "destination_title": "BIGHOKI x PG Pocket — Main Satu Tangan Auto Cair! Kombo Pecah Terus Tanpa Henti!",
+      "destination_title": "BIGHOKI # Lapak Resmi Game Slot Best-Seller, Langsung Checkout Putaran Terlaris!",
       "domain": "ealinglabour.com",
-      "label": "BIGHOKI x PG Pocket — Main Satu Tangan Auto Cair! Kombo Pecah Terus Tanpa Henti!",
+      "label": "BIGHOKI # Lapak Resmi Game Slot Best-Seller, Langsung Checkout Putaran Terlaris!",
       "post": "post:5722627",
       "provenance": "source-post-link",
-      "resolved_url": "https://republik77hoki.com/slot/pg_slot",
+      "resolved_url": "https://tokohoki5.com/slot",
       "title_source": "og:title",
       "url": "https://www.ealinglabour.com/manifesto2022/"
     },
@@ -2390,12 +2378,12 @@
     },
     {
       "article_label": "on your side",
-      "destination_title": "BIGHOKI x PG Pocket — Main Satu Tangan Auto Cair! Kombo Pecah Terus Tanpa Henti!",
+      "destination_title": "BIGHOKI # Lapak Resmi Game Slot Best-Seller, Langsung Checkout Putaran Terlaris!",
       "domain": "ealinglabour.com",
-      "label": "BIGHOKI x PG Pocket — Main Satu Tangan Auto Cair! Kombo Pecah Terus Tanpa Henti!",
+      "label": "BIGHOKI # Lapak Resmi Game Slot Best-Seller, Langsung Checkout Putaran Terlaris!",
       "post": "post:5754191",
       "provenance": "source-post-link",
-      "resolved_url": "https://republik77hoki.com/slot/pg_slot",
+      "resolved_url": "https://tokohoki5.com/slot",
       "title_source": "og:title",
       "url": "https://www.ealinglabour.com/manifesto2022/"
     },
@@ -2687,10 +2675,14 @@
       "url": "https://www.whatdotheyknow.com/request/how_much_section_106_money_has_e/response/2061857/attach/5/EIR%20Internal%20Review%2022%200404%20FINAL.pdf?cookie_passthrough=1"
     },
     {
+      "article_label": "massive expansion of the Southall Gasworks site from 3,750 new homes to 8,100",
+      "destination_title": "archive.ph",
       "domain": "archive.ph",
-      "label": "massive expansion of the Southall Gasworks site from 3,750 new homes to 8,100",
+      "label": "archive.ph",
       "post": "post:5756463",
       "provenance": "source-post-link",
+      "resolved_url": "https://archive.ph/kfpaA",
+      "title_source": "html-title",
       "url": "https://archive.ph/kfpaA"
     },
     {
@@ -2970,10 +2962,14 @@
       "url": "https://ealing.u3asite.uk/wp-content/uploads/2024/09/ealingwastemngtandrecyclingpresjune2022.pdf"
     },
     {
+      "article_label": "Campaign of the Year",
+      "destination_title": "LGC Awards 2026",
       "domain": "web.archive.org",
-      "label": "Campaign of the Year",
+      "label": "LGC Awards 2026",
       "post": "post:5772909",
       "provenance": "source-post-link",
+      "resolved_url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist",
+      "title_source": "og:title",
       "url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist"
     },
     {
@@ -3191,14 +3187,10 @@
       "url": "https://northlondonnews.co.uk/local/brent/brent-council/brent-fly-tipping-fines-surge-500-amid-crackdown-2026/"
     },
     {
-      "article_label": "Wembley Matters report on a council scrutiny committee",
-      "destination_title": "Brent forms Waste Warriors team to beat fly-tippers",
       "domain": "wembleymatters.blogspot.com",
-      "label": "Brent forms Waste Warriors team to beat fly-tippers",
+      "label": "Wembley Matters report on a council scrutiny committee",
       "post": "post:5820251",
       "provenance": "source-post-link",
-      "resolved_url": "https://wembleymatters.blogspot.com/2012/11/brent-forms-waste-warriors-team-to-beat.html",
-      "title_source": "og:title",
       "url": "https://wembleymatters.blogspot.com/2012/11/brent-forms-waste-warriors-team-to-beat.html"
     },
     {
@@ -3495,13 +3487,13 @@
     },
     {
       "article_label": "chair",
-      "destination_title": "Trustees – Southall Community Alliance",
+      "destination_title": "Trustees - Southall Community Alliance",
       "domain": "southallcommunityalliance.com",
-      "label": "Trustees – Southall Community Alliance",
+      "label": "Trustees - Southall Community Alliance",
       "post": "post:5839992",
       "provenance": "source-post-link",
       "resolved_url": "https://southallcommunityalliance.com/trustees/",
-      "title_source": "html-title",
+      "title_source": "og:title",
       "url": "https://southallcommunityalliance.com/trustees/"
     },
     {
@@ -4027,14 +4019,10 @@
       "url": "https://www.ealingtoday.co.uk/default.asp?section=community&spage=common/eacouncil220.htm"
     },
     {
-      "article_label": "independent MRP modelling commissioned by the LSE and conducted by JL Partners",
-      "destination_title": "New London poll | Greens & Reform surge, no-majority councils likely",
       "domain": "lse.ac.uk",
-      "label": "New London poll | Greens & Reform surge, no-majority councils likely",
+      "label": "independent MRP modelling commissioned by the LSE and conducted by JL Partners",
       "post": "post:5849581",
       "provenance": "source-post-link",
-      "resolved_url": "https://www.lse.ac.uk/news/london-in-unprecedented-state-of-political-flux",
-      "title_source": "og:title",
       "url": "https://www.lse.ac.uk/news/london-in-unprecedented-state-of-political-flux"
     },
     {
@@ -4066,10 +4054,14 @@
       "url": "https://ealing.moderngov.co.uk/documents/s23017/Council%20Plan%20Performance%20Report%20Q2%20202526.pdf"
     },
     {
+      "article_label": "LGC award",
+      "destination_title": "LGC Awards 2026",
       "domain": "web.archive.org",
-      "label": "LGC award",
+      "label": "LGC Awards 2026",
       "post": "post:5850105",
       "provenance": "source-post-link",
+      "resolved_url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist",
+      "title_source": "og:title",
       "url": "https://web.archive.org/web/20260420032016/https://www.awards.lgcplus.com/lgca2026/en/page/2026-shortlist"
     },
     {
@@ -4836,17 +4828,25 @@
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21440"
     },
     {
+      "article_label": "Southall Green",
+      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Southall Green",
+      "label": "Local Elections Archive Project - 2022 - Ealing",
       "post": "post:5858389",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441"
     },
     {
+      "article_label": "Walpole ward",
+      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Walpole ward",
+      "label": "Local Elections Archive Project - 2022 - Ealing",
       "post": "post:5858389",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21444",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21444"
     },
     {
@@ -4976,10 +4976,14 @@
       "url": "https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6661"
     },
     {
+      "article_label": "May 2021",
+      "destination_title": "Peter Mason to replace Julian Bell as Ealing Council leader",
       "domain": "ealing.nub.news",
-      "label": "May 2021",
+      "label": "Peter Mason to replace Julian Bell as Ealing Council leader",
       "post": "post:5858871",
       "provenance": "source-post-link",
+      "resolved_url": "https://ealing.nub.news/news/local-news/peter-mason-to-replace-julian-bell-as-ealing-council-leader",
+      "title_source": "og:title",
       "url": "https://ealing.nub.news/news/local-news/peter-mason-to-replace-julian-bell-as-ealing-council-leader"
     },
     {
@@ -5041,17 +5045,25 @@
       "url": "https://socialistworker.co.uk/news/help-respect-do-well-in-southall/"
     },
     {
+      "article_label": "2018",
+      "destination_title": "Local Elections Archive Project - 2018 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "2018",
+      "label": "Local Elections Archive Project - 2018 - Ealing",
       "post": "post:5859227",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98"
     },
     {
+      "article_label": "2022",
+      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "2022",
+      "label": "Local Elections Archive Project - 2022 - Ealing",
       "post": "post:5859227",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441"
     },
     {
@@ -5255,13 +5267,13 @@
     },
     {
       "article_label": "Southall Community Alliance",
-      "destination_title": "Trustees – Southall Community Alliance",
+      "destination_title": "Trustees - Southall Community Alliance",
       "domain": "southallcommunityalliance.com",
-      "label": "Trustees – Southall Community Alliance",
+      "label": "Trustees - Southall Community Alliance",
       "post": "post:5859956",
       "provenance": "source-post-link",
       "resolved_url": "https://southallcommunityalliance.com/trustees/",
-      "title_source": "html-title",
+      "title_source": "og:title",
       "url": "https://southallcommunityalliance.com/trustees/"
     },
     {
@@ -5312,10 +5324,14 @@
       "url": "https://whocanivotefor.co.uk/elections/local.ealing.ealing-common.2022-05-05/ealing-common/"
     },
     {
+      "article_label": "Greenford Broadway ward",
+      "destination_title": "Local Elections Archive Project — Greenford Broadway Ward",
       "domain": "andrewteale.me.uk",
-      "label": "Greenford Broadway ward",
+      "label": "Local Elections Archive Project — Greenford Broadway Ward",
       "post": "post:5859956",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/ward/85/#2010-05-06",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/ward/85/#2010-05-06"
     },
     {
@@ -5511,17 +5527,25 @@
       "url": "https://wp.me/pfDRL-2l"
     },
     {
+      "article_label": "Local Elections Archive Project",
+      "destination_title": "Local Elections Archive Project",
       "domain": "andrewteale.me.uk",
       "label": "Local Elections Archive Project",
       "post": "post:5863048",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/"
     },
     {
+      "article_label": "Ealing Common",
+      "destination_title": "Local Elections Archive Project - 2010 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "Ealing Common",
+      "label": "Local Elections Archive Project - 2010 - Ealing",
       "post": "post:5863048",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2010/5/#ward82",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2010/5/#ward82"
     },
     {
@@ -5532,10 +5556,14 @@
       "url": "https://www.andrewteale.me.uk/leap/results/2014/5/#ward84"
     },
     {
+      "article_label": "Salvinder Dhillon",
+      "destination_title": "Local Elections Archive Project — Southall Green Ward",
       "domain": "andrewteale.me.uk",
-      "label": "Salvinder Dhillon",
+      "label": "Local Elections Archive Project — Southall Green Ward",
       "post": "post:5863048",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/ward/98/",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/ward/98/"
     },
     {
@@ -5965,10 +5993,14 @@
       "url": "https://www.ealingitree.online/stories/canopy-cover/0"
     },
     {
+      "article_label": "schools climate-change resource page",
+      "destination_title": "Climate change | Ealing Grid for Learning",
       "domain": "egfl.org.uk",
-      "label": "schools climate-change resource page",
+      "label": "Climate change | Ealing Grid for Learning",
       "post": "post:5884473",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.egfl.org.uk/services-children/school-travel/climate-change",
+      "title_source": "html-title",
       "url": "https://www.egfl.org.uk/services-children/school-travel/climate-change"
     },
     {
@@ -6121,24 +6153,36 @@
       "url": "https://davidmarsden.info/categories/southall-stories/"
     },
     {
+      "article_label": "Ealing",
+      "destination_title": "Ealing Civic Commons",
       "domain": "ealing.civiccommons.co.uk",
-      "label": "Ealing",
+      "label": "Ealing Civic Commons",
       "post": "post:6018460",
       "provenance": "source-post-link",
+      "resolved_url": "https://ealing.civiccommons.co.uk/",
+      "title_source": "og:title",
       "url": "https://ealing.civiccommons.co.uk/"
     },
     {
+      "article_label": "2018",
+      "destination_title": "Local Elections Archive Project - 2018 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "2018",
+      "label": "Local Elections Archive Project - 2018 - Ealing",
       "post": "post:6018460",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2018/5/#ward98"
     },
     {
+      "article_label": "2022",
+      "destination_title": "Local Elections Archive Project - 2022 - Ealing",
       "domain": "andrewteale.me.uk",
-      "label": "2022",
+      "label": "Local Elections Archive Project - 2022 - Ealing",
       "post": "post:6018460",
       "provenance": "source-post-link",
+      "resolved_url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441",
+      "title_source": "html-title",
       "url": "https://www.andrewteale.me.uk/leap/results/2022/5/#ward21441"
     },
     {
@@ -6251,10 +6295,14 @@
       "url": "https://davidmarsden.info/2023/03/30/i-visited-the.html"
     },
     {
+      "article_label": "Ealing Civic Commons",
+      "destination_title": "Ealing Civic Commons",
       "domain": "ealing.civiccommons.co.uk",
       "label": "Ealing Civic Commons",
       "post": "post:6028520",
       "provenance": "source-post-link",
+      "resolved_url": "https://ealing.civiccommons.co.uk/",
+      "title_source": "og:title",
       "url": "https://ealing.civiccommons.co.uk/"
     },
     {
@@ -6740,7 +6788,7 @@
   "counts": {
     "citation_titles_rejected_as_stale_redirects": 4,
     "citations": 745,
-    "citations_with_destination_titles": 380,
+    "citations_with_destination_titles": 392,
     "entities": 121,
     "links": 1340,
     "posts": 80,
