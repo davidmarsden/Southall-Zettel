@@ -146,3 +146,11 @@ Vote for your own choice of Labour councillor of the year [here](https://docs.go
 
 
 The local election polls open at 7am on Thursday 7 May.
+
+---
+
+*Clarification, 5 December 2026: the High Court case was brought by the child, JO, through her father as litigation friend. Ealing Council was the defendant and chose to contest it. More in [It Takes Two to Tango](https://southallstories.uk/2026/05/06/it-takes-two-to-tango/).*
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

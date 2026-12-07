@@ -49,7 +49,7 @@ What it does not say is also worth reading.
 Council leader since May 2021. Cabinet member, planning lead, and the public face of Ealing Labour. His record across the [gasworks](https://southallstories.uk/categories/gasworks/), [children's centres](https://southallstories.uk/categories/childrens-centres/), [regeneration](https://southallstories.uk/categories/berkeley-group/), [asset disposal](https://southallstories.uk/categories/housing/) and [council governance](https://southallstories.uk/categories/local-democracy/) is extensively documented on this site.
 
 
-For an independent assessment of his sixteen years of Labour leadership in Ealing, read the [Community Powered Reporting investigation](https://www.communitypoweredreporting.co.uk/) — a forensic account of whose interests Ealing Labour has actually served.
+For a resident-led assessment of his sixteen years of Labour leadership in Ealing, read the [Community Powered Reporting investigation](https://www.communitypoweredreporting.co.uk/) — a forensic account of whose interests Ealing Labour has actually served.
 
 
 [Read everything Southall Stories has published about Peter Mason »](https://southallstories.uk/search-space/?q=Mason)
@@ -92,3 +92,7 @@ The 2026 leaflet headlines a claim that fly-tipping is "down 54% across Southall
 <br>
 
 <img src="https://southallstories.uk/uploads/2026/pxl-20260316-152212694.portrait.original.jpg" width="600" height="796" alt="Auto-generated description: A campaign poster for Ealing Community Independents features three candidates, Minni Dogra, Joe Bhangu, and Jatinder Rajput, with the message SOUTHALL DESERVES BETTER and a call to vote on 7th May.">
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

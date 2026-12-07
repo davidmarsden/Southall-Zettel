@@ -629,3 +629,7 @@ Vote Ealing Community Independents on 7 May.
 
 
 Southall Deserves Better.
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

@@ -433,6 +433,24 @@
       ],
       "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
       "title": "Scary Monsters, part 1: They Wrote It Down"
+    },
+    {
+      "date": "2026-12-04T19:24:32+00:00",
+      "matched_aliases": [
+        "air quality",
+        "odour"
+      ],
+      "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "odour",
+        "odours"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
     }
   ],
   "children-centres": [
@@ -960,6 +978,44 @@
       ],
       "path": "posts/2026/11/22/lost-in-transcription.md",
       "title": "Lost in Transcription"
+    },
+    {
+      "date": "2026-12-03T15:49:08+00:00",
+      "matched_aliases": [
+        "freedom of information"
+      ],
+      "path": "posts/2026/12/03/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 30 November"
+    },
+    {
+      "date": "2026-12-04T19:24:32+00:00",
+      "matched_aliases": [
+        "accountability",
+        "freedom of information",
+        "FOI"
+      ],
+      "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "scrutiny",
+        "complaint",
+        "complaints",
+        "freedom of information",
+        "FOI"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
+    },
+    {
+      "date": "2026-12-07T13:51:37+00:00",
+      "matched_aliases": [
+        "complaints"
+      ],
+      "path": "posts/2026/12/07/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 7 December"
     }
   ],
   "governance": [
@@ -1259,6 +1315,24 @@
       ],
       "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
       "title": "The Ten Thousand People Ealing Forgot"
+    },
+    {
+      "date": "2026-12-04T19:24:32+00:00",
+      "matched_aliases": [
+        "council leader",
+        "cabinet member"
+      ],
+      "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "Governance",
+        "governance"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
     }
   ],
   "housing": [
@@ -1670,6 +1744,46 @@
       ],
       "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
       "title": "Scary Monsters, part 1: They Wrote It Down"
+    },
+    {
+      "date": "2026-12-03T20:12:43+00:00",
+      "matched_aliases": [
+        "Housing",
+        "housing"
+      ],
+      "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "title": "Scary Monsters, part 2: Who Was Asked"
+    },
+    {
+      "date": "2026-12-04T19:24:32+00:00",
+      "matched_aliases": [
+        "Housing",
+        "housing",
+        "new homes",
+        "affordable homes",
+        "housing waiting list"
+      ],
+      "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "Housing",
+        "housing",
+        "affordable homes"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
+    },
+    {
+      "date": "2026-12-07T13:51:37+00:00",
+      "matched_aliases": [
+        "Housing",
+        "housing"
+      ],
+      "path": "posts/2026/12/07/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 7 December"
     }
   ],
   "local-democracy": [
@@ -2104,6 +2218,34 @@
       ],
       "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
       "title": "The Ten Thousand People Ealing Forgot"
+    },
+    {
+      "date": "2026-12-03T20:12:43+00:00",
+      "matched_aliases": [
+        "councillor",
+        "councillors"
+      ],
+      "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "title": "Scary Monsters, part 2: Who Was Asked"
+    },
+    {
+      "date": "2026-12-04T19:24:32+00:00",
+      "matched_aliases": [
+        "cabinet",
+        "councillor",
+        "councillors"
+      ],
+      "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "cabinet",
+        "councillors"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
     }
   ],
   "pensions-divestment": [
@@ -2635,6 +2777,56 @@
       ],
       "path": "posts/2026/11/22/lost-in-transcription.md",
       "title": "Lost in Transcription"
+    },
+    {
+      "date": "2026-12-03T20:12:43+00:00",
+      "matched_aliases": [
+        "planning",
+        "development",
+        "developer",
+        "developers",
+        "regeneration"
+      ],
+      "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "title": "Scary Monsters, part 2: Who Was Asked"
+    },
+    {
+      "date": "2026-12-03T15:49:08+00:00",
+      "matched_aliases": [
+        "planning"
+      ],
+      "path": "posts/2026/12/03/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 30 November"
+    },
+    {
+      "date": "2026-12-04T19:24:32+00:00",
+      "matched_aliases": [
+        "planning",
+        "development",
+        "developer",
+        "developers",
+        "regeneration",
+        "redevelopment"
+      ],
+      "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "planning",
+        "development"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
+    },
+    {
+      "date": "2026-12-07T13:51:37+00:00",
+      "matched_aliases": [
+        "planning"
+      ],
+      "path": "posts/2026/12/07/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 7 December"
     }
   ],
   "public-health": [
@@ -2906,6 +3098,15 @@
       ],
       "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
       "title": "Scary Monsters, part 1: They Wrote It Down"
+    },
+    {
+      "date": "2026-12-03T20:12:43+00:00",
+      "matched_aliases": [
+        "Public health",
+        "public health"
+      ],
+      "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "title": "Scary Monsters, part 2: Who Was Asked"
     }
   ],
   "waste-flytipping": [
@@ -3219,6 +3420,22 @@
       ],
       "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
       "title": "The Ten Thousand People Ealing Forgot"
+    },
+    {
+      "date": "2026-12-06T23:12:35+00:00",
+      "matched_aliases": [
+        "waste"
+      ],
+      "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "title": "What wasn't asked: Peter Mason's easy hour"
+    },
+    {
+      "date": "2026-12-07T13:51:37+00:00",
+      "matched_aliases": [
+        "bins"
+      ],
+      "path": "posts/2026/12/07/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 7 December"
     }
   ]
 }

@@ -214,3 +214,7 @@ The gasworks health centre and primary school were never planning conditions. Th
 
 
 *Ealing Council and Berkeley Group were sent the points in this article and asked to respond by 5pm on Friday 20 November 2026. Neither had responded by the deadline. Ealing Council's Strategic Planning Team did answer an earlier question about the source of the Southall Reset population figure, and that answer is reflected above. Any later response will be added.*
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

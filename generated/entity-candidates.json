@@ -1,5 +1,39 @@
 [
   {
+    "name": "Honey Monster",
+    "class_hint": "person_or_body",
+    "score": 80,
+    "post_count": 6,
+    "mention_count": 29,
+    "first_mention": "2024-12-14T16:19:00+0100",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Honey Monster"
+    ],
+    "representative_posts": [
+      "posts/2024/12/14/southall-odours.md",
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/11/22/lost-in-transcription.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2024/12/14/southall-odours.md",
+        "snippet": "mattresses and pallets stren across the pavements, I reach the town and smell the food aromas. I'm reminded of the old Honey Monster factory, which used to regale us with the smell of roasted (burnt?) onions (I know, right?). And my first visit to Sout"
+      },
+      {
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "ta centre units in three buildings and 218 diesel backup generators. Demolition is under way. The second, at the former Honey Monster factory on Bridge Road, in Norwood Green ward, was voted through by the planning committee in July, which resolved to g"
+      },
+      {
+        "post": "posts/2026/11/22/lost-in-transcription.md",
+        "snippet": "n 15 July, Ealing's planning committee voted to grant permission for a hyperscale data centre on the site of the former Honey Monster factory in Southall. It took 27 minutes. The approved minutes of that meeting record that officers highlighted the sche"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Community Safety",
     "class_hint": "person_or_body",
     "score": 60,
@@ -33,33 +67,129 @@
     "review_status": "candidate"
   },
   {
-    "name": "Honey Monster",
+    "name": "Trident Way",
     "class_hint": "person_or_body",
     "score": 42,
     "post_count": 3,
     "mention_count": 12,
-    "first_mention": "2024-12-14T16:19:00+0100",
-    "last_mention": "2026-11-22T13:24:08+00:00",
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
     "variant_forms": [
-      "Honey Monster"
+      "Trident Way"
     ],
     "representative_posts": [
-      "posts/2024/12/14/southall-odours.md",
       "posts/2026/11/21/scary-monsters-part-they-wrote.md",
-      "posts/2026/11/22/lost-in-transcription.md"
+      "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
     ],
     "contexts": [
       {
-        "post": "posts/2024/12/14/southall-odours.md",
-        "snippet": "mattresses and pallets stren across the pavements, I reach the town and smell the food aromas. I'm reminded of the old Honey Monster factory, which used to regale us with the smell of roasted (burnt?) onions (I know, right?). And my first visit to Sout"
-      },
-      {
         "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
-        "snippet": "ta centre units in three buildings and 218 diesel backup generators. Demolition is under way. The second, at the former Honey Monster factory on Bridge Road, in Norwood Green ward, was voted through by the planning committee in July, which resolved to g"
+        "snippet": "3 about how the schemes escaped assessment. --- !Black-and-white photo: excavators and a mobile crusher working on the Trident Way demolition site behind a hoarding with a Danger, Demolition in Progress sign. Demolition at Trident Way, 17 November 20"
       },
       {
-        "post": "posts/2026/11/22/lost-in-transcription.md",
-        "snippet": "n 15 July, Ealing's planning committee voted to grant permission for a hyperscale data centre on the site of the former Honey Monster factory in Southall. It took 27 minutes. The approved minutes of that meeting record that officers highlighted the sche"
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "schemes had local support. The two sides of that conversation were not evenly matched. Global Technical Realty, behind Trident Way, was set up in 2020 by the private equity firm KKR, which has since committed more money alongside Oak Hill Capital. Cy"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "thall, about a mile apart: CyrusOne’s on the former Honey Monster site on Bridge Road, and Global Technical Realty’s at Trident Way on the International Trading Estate. Together they come to more than 200,000 square metres of floorspace, with around £"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Local Plan",
+    "class_hint": "person_or_body",
+    "score": 39,
+    "post_count": 3,
+    "mention_count": 9,
+    "first_mention": "2026-05-25T15:34:05+0100",
+    "last_mention": "2026-12-04T19:24:32+00:00",
+    "variant_forms": [
+      "Local Plan"
+    ],
+    "representative_posts": [
+      "posts/2026/05/25/feeling-the-heat.md",
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/25/feeling-the-heat.md",
+        "snippet": "riginal - refused to widen South Road bridge by the train station, the one mitigation promised when the Mayor overruled local planning objections - proposed destroying most of the rewilded Warren Farm Nature Reserve to build sports pitches the consul"
+      },
+      {
+        "post": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+        "snippet": "588 people in Southall's six wards, the same six wards the Southall Reset report names. That is the figure Ealing's own Local Plan now uses: \"approximately 81,000 people, which comprises 22% of the borough's population\". So where did 70,176 come from"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "the market produces fresh comparable evidence for the next rent tribunal, and the next. And there are more to come: the Local Plan modifications now out for consultation write in capacity for 12,455 more homes in Southall, and put 42% of the homes on"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "The Broadway",
+    "class_hint": "person_or_body",
+    "score": 38,
+    "post_count": 3,
+    "mention_count": 8,
+    "first_mention": "2026-05-06T11:55:52+0100",
+    "last_mention": "2026-12-04T19:24:32+00:00",
+    "variant_forms": [
+      "The Broadway"
+    ],
+    "representative_posts": [
+      "posts/2026/05/06/the-drugs-dont-work.md",
+      "posts/2026/11/21/rise-in-southall-whats-the.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/06/the-drugs-dont-work.md",
+        "snippet": "n January 2024, Cllr Anand approved an Individual Cabinet Member Decision authorising a 10-year lease on premises at 68 The Broadway, Southall, public money to refurbish it to clinical standards, and a sub-lease to Change Grow Live (CGL), the borough's"
+      },
+      {
+        "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
+        "snippet": "in February 2024. It did not. RISE's provider, Change Grow Live, records that it \"moved out of the Central Hub (99–103 The Broadway) on Friday 31st October 2025\", with services continuing from Southall Town Hall and its existing site on Northcote Aven"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "se in Cornwall Avenue to be let to six. - Ten family houses to be split into two or three flats each. - Above a shop on The Broadway, two flats becoming six. None of these is unlawful or unusual on its own. Several may well be refused. Together, they a"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Ealing Civic Commons",
+    "class_hint": "person_or_body",
+    "score": 35,
+    "post_count": 3,
+    "mention_count": 5,
+    "first_mention": "2026-09-21T21:40:41+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Ealing Civic Commons"
+    ],
+    "representative_posts": [
+      "posts/2026/09/21/we-can-remember-it-for.md",
+      "posts/2026/12/03/this-week-in-southall-the.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/21/we-can-remember-it-for.md",
+        "snippet": "sting and living archive of local democracy in Ealing. Not just a news feed, but a civic memory and record. This is how Ealing Civic Commons came about. The wider project now has a network front door, a borough-wide Ealing view, and a Southall doorway (and one"
+      },
+      {
+        "post": "posts/2026/12/03/this-week-in-southall-the.md",
+        "snippet": "efing for Southall → From The Briefing, a weekly round-up of what's happening in Ealing's seven towns, which I edit for Ealing Civic Commons."
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "efing for Southall → From The Briefing, a weekly round-up of what’s happening in Ealing’s seven towns, which I edit for Ealing Civic Commons."
       }
     ],
     "review_status": "candidate"
@@ -97,6 +227,102 @@
     "review_status": "candidate"
   },
   {
+    "name": "Southall Library",
+    "class_hint": "person_or_body",
+    "score": 34,
+    "post_count": 3,
+    "mention_count": 4,
+    "first_mention": "2026-04-28T13:21:52+0100",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "Southall Library"
+    ],
+    "representative_posts": [
+      "posts/2026/04/28/this-place-has-turned-into.md",
+      "posts/2026/09/15/holding-the-line.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/04/28/this-place-has-turned-into.md",
+        "snippet": "Dogra, ECI candidate for Southall Green, was clear-eyed about the trajectory. \"It's been a long journey,\" she said. The Southall Library building — the old Carnegie building — stands empty and derelict. The business community lost their Chamber of Commerce"
+      },
+      {
+        "post": "posts/2026/09/15/holding-the-line.md",
+        "snippet": "Station Road roundabout reminds me of the Statue of Liberty. --- {{ }} Some more photos from my walk, including the old Southall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Sta"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "ocal addresses around the site, agreed with LB Ealing Planning Officers (26 October 2024)\"; - the two-day exhibition at Southall Library, in the Dominion Centre, was attended by 13 people: four on the first day and nine on the second; - 20 people completed"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Bridge Road",
+    "class_hint": "place_or_site",
+    "score": 33,
+    "post_count": 3,
+    "mention_count": 3,
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Bridge Road"
+    ],
+    "representative_posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "buildings and 218 diesel backup generators. Demolition is under way. The second, at the former Honey Monster factory on Bridge Road, in Norwood Green ward, was voted through by the planning committee in July, which resolved to grant permission. No dec"
+      },
+      {
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "What wasn't asked: Peter Mason's easy hour !Perceval House, Ealing Council's headquarters on Uxbridge Road: two octagonal brick towers with stepped floors, joined by a central block, with the \"Ealing Council\" sign over the ent"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "il has approved two data-centre schemes in Southall, about a mile apart: CyrusOne’s on the former Honey Monster site on Bridge Road, and Global Technical Realty’s at Trident Way on the International Trading Estate. Together they come to more than 200,"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "International Trading Estate",
+    "class_hint": "place_or_site",
+    "score": 33,
+    "post_count": 3,
+    "mention_count": 3,
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "International Trading Estate"
+    ],
+    "representative_posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "gh. Two data centres Into that gap, Ealing has now given the go-ahead to two hyperscale data centres. The first, at the International Trading Estate on Trident Way, in Southall Green ward, was approved by the planning committee in October 2025 and granted permission i"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "Way data centre in three rounds. Each time, its consultants, Concilio, sent a flyer to about 2,780 addresses around the International Trading Estate and held an exhibition at The Grand restaurant on Bulls Bridge Road. Round Exhibition People attending Survey responses"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "apart: CyrusOne’s on the former Honey Monster site on Bridge Road, and Global Technical Realty’s at Trident Way on the International Trading Estate. Together they come to more than 200,000 square metres of floorspace, with around £38 million in planning contributions"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Middle Eastern",
     "class_hint": "person_or_body",
     "score": 33,
@@ -129,28 +355,92 @@
     "review_status": "candidate"
   },
   {
-    "name": "Local Plan",
+    "name": "Scary Monsters",
     "class_hint": "person_or_body",
-    "score": 28,
-    "post_count": 2,
-    "mention_count": 8,
-    "first_mention": "2026-05-25T15:34:05+0100",
-    "last_mention": "2026-11-20T23:18:27+00:00",
+    "score": 33,
+    "post_count": 3,
+    "mention_count": 3,
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-03T20:12:43+00:00",
     "variant_forms": [
-      "Local Plan"
+      "Scary Monsters"
     ],
     "representative_posts": [
-      "posts/2026/05/25/feeling-the-heat.md",
-      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/11/22/lost-in-transcription.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
     ],
     "contexts": [
       {
-        "post": "posts/2026/05/25/feeling-the-heat.md",
-        "snippet": "riginal - refused to widen South Road bridge by the train station, the one mitigation promised when the Mayor overruled local planning objections - proposed destroying most of the rewilded Warren Farm Nature Reserve to build sports pitches the consul"
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "Scary Monsters, part 1: They Wrote It Down The first of three pieces on Southall's two hyperscale data centres. This one is about heal"
       },
       {
-        "post": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
-        "snippet": "588 people in Southall's six wards, the same six wards the Southall Reset report names. That is the figure Ealing's own Local Plan now uses: \"approximately 81,000 people, which comprises 22% of the borough's population\". So where did 70,176 come from"
+        "post": "posts/2026/11/22/lost-in-transcription.md",
+        "snippet": "accurate, an item will be brought to the next Planning Committee meeting to correct the figure.\" --- A side story from Scary Monsters, a series on Southall's data centres. Part 1: They Wrote It Down. Part 2, on consultation, is coming. The figures and d"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "Scary Monsters, part 2: Who Was Asked The second of three pieces on Southall's two hyperscale data centres. Part 1 was about health. T"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Uxbridge Road",
+    "class_hint": "place_or_site",
+    "score": 33,
+    "post_count": 3,
+    "mention_count": 3,
+    "first_mention": "2026-09-26T12:23:49+00:00",
+    "last_mention": "2026-12-06T23:12:35+00:00",
+    "variant_forms": [
+      "Uxbridge Road"
+    ],
+    "representative_posts": [
+      "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
+        "snippet": "dismissed on 23 July 2026. Five days later, on 28 July 2026 , another bingo appeal was dismissed, this time at 153-155 Uxbridge Road, Hanwell , application 252255FUL. That proposal had generated a quite extraordinary 1,978 public comments . Then, just"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "HMO in Lady Margaret ward, also retrospective. - A six-person HMO in Gregory Road, seeking to take ten. - An HMO on the Uxbridge Road seeking a certificate to carry on. - A five-bedroom house in Cornwall Avenue to be let to six. - Ten family houses to b"
+      },
+      {
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "What wasn't asked: Peter Mason's easy hour !Perceval House, Ealing Council's headquarters on Uxbridge Road: two octagonal brick towers with stepped floors, joined by a central block, with the \"Ealing Council\" sign over the ent"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Victoria Hall",
+    "class_hint": "place_or_site",
+    "score": 29,
+    "post_count": 2,
+    "mention_count": 9,
+    "first_mention": "2025-09-26T11:16:20+0100",
+    "last_mention": "2026-12-06T23:12:35+00:00",
+    "variant_forms": [
+      "Victoria Hall"
+    ],
+    "representative_posts": [
+      "posts/2025/09/26/ealing-for-sale.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2025/09/26/ealing-for-sale.md",
+        "snippet": "e 2023 strategy document. What's remarkable about the 2011 document is how precisely it predicted what's happening now: Victoria Hall bundled into hotel developments, children's centres facing closure, community assets transferred to \"community ownershi"
+      },
+      {
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "not exist? Nobody has said. The second half of the interview went out on 30 November, covering the Troubadour Theatre, Victoria Hall, Henry Construction and the lido. I have checked those claims too, and will come back to them separately."
       }
     ],
     "review_status": "candidate"
@@ -183,28 +473,28 @@
     "review_status": "candidate"
   },
   {
-    "name": "The Broadway",
+    "name": "Broadway Living",
     "class_hint": "person_or_body",
     "score": 27,
     "post_count": 2,
     "mention_count": 7,
-    "first_mention": "2026-05-06T11:55:52+0100",
-    "last_mention": "2026-11-21T23:29:48+00:00",
+    "first_mention": "2026-12-04T19:24:32+00:00",
+    "last_mention": "2026-12-06T23:12:35+00:00",
     "variant_forms": [
-      "The Broadway"
+      "Broadway Living"
     ],
     "representative_posts": [
-      "posts/2026/05/06/the-drugs-dont-work.md",
-      "posts/2026/11/21/rise-in-southall-whats-the.md"
+      "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
     ],
     "contexts": [
       {
-        "post": "posts/2026/05/06/the-drugs-dont-work.md",
-        "snippet": "n January 2024, Cllr Anand approved an Individual Cabinet Member Decision authorising a 10-year lease on premises at 68 The Broadway, Southall, public money to refurbish it to clinical standards, and a sub-lease to Change Grow Live (CGL), the borough's"
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "ncil decided to demolish the half-built frames at Dean Gardens. Even the council's own answer to the market has failed. Broadway Living, the wholly owned housing company the council set up in 2014 to build homes outside the borrowing limits on council hou"
       },
       {
-        "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
-        "snippet": "in February 2024. It did not. RISE's provider, Change Grow Live, records that it \"moved out of the Central Hub (99–103 The Broadway) on Friday 31st October 2025\", with services continuing from Southall Town Hall and its existing site on Northcote Aven"
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "about each, and the follow-up question a resident would have wanted put to him. Timestamps refer to the podcast audio. Broadway Living: a failure he did not name Asked about failures since he became leader in 2021, Mason did not name one. \"Running govern"
       }
     ],
     "review_status": "candidate"
@@ -319,6 +609,33 @@
     "review_status": "candidate"
   },
   {
+    "name": "Southall Park",
+    "class_hint": "place_or_site",
+    "score": 24,
+    "post_count": 2,
+    "mention_count": 4,
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Southall Park"
+    ],
+    "representative_posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "Danger, Demolition in Progress sign. Demolition at Trident Way, 17 November 2026. Photo: David Marsden. A woman born in Southall Park can expect to live to 86. That is within a few years of the longest-lived women in Ealing. But she can expect to be in"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "his Is Ealing). I also published my own take on how the local community was consulted about the plans. Christmas trees: Southall Park drop-off. If you have wheeled bins, put your real tree out on your black-bin day between 4 and 15 January 2027. It shou"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Change Grow Live",
     "class_hint": "person_or_body",
     "score": 23,
@@ -341,6 +658,141 @@
       {
         "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
         "snippet": "nd local press reports have said RISE moved from West Ealing to Southall in February 2024. It did not. RISE's provider, Change Grow Live, records that it \"moved out of the Central Hub (99–103 The Broadway) on Friday 31st October 2025\", with services contin"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Civic Commons",
+    "class_hint": "person_or_body",
+    "score": 23,
+    "post_count": 2,
+    "mention_count": 3,
+    "first_mention": "2026-09-21T21:40:41+00:00",
+    "last_mention": "2026-12-04T19:24:32+00:00",
+    "variant_forms": [
+      "Civic Commons"
+    ],
+    "representative_posts": [
+      "posts/2026/09/21/we-can-remember-it-for.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/21/we-can-remember-it-for.md",
+        "snippet": "rces, articles, evidence and comments. What began as a weekend project rather quickly snowballed into a grand idea of a Civic Commons. A place on the internet where anyone can go to gather information and evidence, make connections and join the dots, an"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "l's share of applications by type, against its 17% share of all applications. Source: Ealing planning register, via the Civic Commons planning archive; keyword matches on descriptions. The applications describe what market rents do to family homes: - A"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Featherstone High School",
+    "class_hint": "person_or_body",
+    "score": 23,
+    "post_count": 2,
+    "mention_count": 3,
+    "first_mention": "2026-05-06T17:44:53+0100",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "Featherstone High School"
+    ],
+    "representative_posts": [
+      "posts/2026/05/06/the-meeting-that-ended-local.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/06/the-meeting-that-ended-local.md",
+        "snippet": "uthall had a functioning hustings culture. The record is on the public web. In June 2017, the Southall Faiths Forum and Featherstone High School hosted a parliamentary hustings. All six candidates attended. The Revd Mark Poulson chaired. Questions came from the fl"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "o sets of generators, for years. Only one of the two developers asked them, and only about its own scheme. Two schools, Featherstone High School and Greenfields Nursery School, are on Montague Waye, outside the Honey Monster flyer area. I asked Ealing Council how"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Merrick Road",
+    "class_hint": "place_or_site",
+    "score": 23,
+    "post_count": 2,
+    "mention_count": 3,
+    "first_mention": "2026-11-20T23:18:27+00:00",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "Merrick Road"
+    ],
+    "representative_posts": [
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+        "snippet": "locks. The gasworks scheme alone had been building homes since 2016, and more soon followed around the station and down Merrick Road. The council approves the planning applications. It collects council tax from every one of those new households. An est"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": ". The same day, the regeneration team sent its comments. The flyer should also go to Park Avenue and either side of the Merrick Road footbridge, and to Aleka House for the Havelock Family Centre. \"The red line boundary along the Green seems arbitrary,\""
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Brent Road",
+    "class_hint": "place_or_site",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-04-23T20:27:40+0100",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "Brent Road"
+    ],
+    "representative_posts": [
+      "posts/2026/04/23/canvassing-with-minni-dogra-a.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/04/23/canvassing-with-minni-dogra-a.md",
+        "snippet": "o, Mason lost the largest share of votes of any Labour incumbent in Ealing. So there is always hope. I met Minni at the Brent Road end of Derley Road and we made our way down the odd numbers toward Caxton Road. Minni had her list of postal voters, a"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "does record one change made in response to residents: a building was removed from the plans to avoid affecting homes on Brent Road. Its conclusion calls the consultation \"comprehensive and effective\". Honey Monster: 13 people, two days CyrusOne consu"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Cllr Mason",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2022-12-17T02:30:00+0100",
+    "last_mention": "2026-12-06T23:12:35+00:00",
+    "variant_forms": [
+      "Cllr Mason"
+    ],
+    "representative_posts": [
+      "posts/2022/12/17/the-property-lobby-the-hidden.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2022/12/17/the-property-lobby-the-hidden.md",
+        "snippet": "on the roads already regularly gridlocked by too much traffic? Worth taking the time to have a look at Stop The Towers. Cllr Mason recommended we read Bob Colenutt's 'The Property Lobby: The Hidden Reality Behind the Housing Crisis'. So I did. What C"
+      },
+      {
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "-line follow-up would have let him say, in his own words. What happens next On 24 November I put the questions above to Cllr Mason through the council's press office, and the jobs questions to Berkeley, and asked for answers by 5pm on Thursday 3 Dece"
       }
     ],
     "review_status": "candidate"
@@ -400,6 +852,60 @@
     "review_status": "candidate"
   },
   {
+    "name": "Ealing Gazette",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-05-06T18:41:28+0100",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "Ealing Gazette"
+    ],
+    "representative_posts": [
+      "posts/2026/05/06/sixtyfour-years-on-your-side.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/06/sixtyfour-years-on-your-side.md",
+        "snippet": "o for crime and anti-social behaviour. The public record includes: a long-running illegal food business reported by the Ealing Gazette in 1999, pursued through council enforcement and a rejected planning appeal; a 2006 legal dispute with a neighbour that"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "erated 117,392 impressions and 392 click-throughs to the project website\"; - adverts on MyLondon, InYourArea and in the Ealing Gazette; - posters at the Dominion Centre, which houses Southall Library, and St Anselm's Church; - and a website, email addres"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Ealing Hospital",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-05-06T17:44:53+0100",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Ealing Hospital"
+    ],
+    "representative_posts": [
+      "posts/2026/05/06/the-meeting-that-ended-local.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/06/the-meeting-that-ended-local.md",
+        "snippet": "s. All six candidates attended. The Revd Mark Poulson chaired. Questions came from the floor on litter, public toilets, Ealing Hospital, the proposed disposal of Southall Town Hall, anti-social behaviour, affordable housing. The same voices. The same conc"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "ng). I also published a story on how Ealing's housing strategy inevitably leads to higher rents and fewer family homes. Ealing Hospital adds help for the winter. Extra senior staff so some patients can be treated without being admitted, and a discharge lo"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Equality Analysis Assessment",
     "class_hint": "person_or_body",
     "score": 22,
@@ -422,6 +928,114 @@
       {
         "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
         "snippet": "e 26-1795 , the council now says: \"The Council does not hold recorded information constituting an update to the earlier Equality Analysis Assessment. No separate or discrete updated assessment was created for Southall Town Hall.\" It goes further. It has searched for,"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Green Drive",
+    "class_hint": "place_or_site",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-12-04T19:24:32+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Green Drive"
+    ],
+    "representative_posts": [
+      "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "yword matches on descriptions. The applications describe what market rents do to family homes: - A six-bedroom house in Green Drive, applying retrospectively to be an HMO for up to ten people. - Another HMO in Lady Margaret ward, also retrospective. -"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "27. It should be no taller than 6ft, with no decorations. Flats can leave trees at the drop-off point in Southall Park (Green Drive) until 22 January. (Around Ealing) Across the borough Licences for shared homes renewed. Landlords of small shared home"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Information Act",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-11-22T13:24:08+00:00",
+    "last_mention": "2026-12-06T23:12:35+00:00",
+    "variant_forms": [
+      "Information Act"
+    ],
+    "representative_posts": [
+      "posts/2026/11/22/lost-in-transcription.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/22/lost-in-transcription.md",
+        "snippet": "utes are approved. That is the question that matters, whatever tools clerks use. I have now asked, under the Freedom of Information Act, for the draft minutes, the clerk's notes, and the council's guidance on checking figures and on using automated transc"
+      },
+      {
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "nce telling officers to treat \"legalistic\" or AI-assisted correspondence differently? I have asked under the Freedom of Information Act. Data centres: the big boxes he once warned about Mason says he warned colleagues years ago that data centres \"are big"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "It Takes Two",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-05-02T14:18:51+0100",
+    "last_mention": "2026-05-06T13:45:23+0100",
+    "variant_forms": [
+      "It Takes Two"
+    ],
+    "representative_posts": [
+      "posts/2026/05/02/the-smell-of-success.md",
+      "posts/2026/05/06/it-takes-two-to-tango.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/02/the-smell-of-success.md",
+        "snippet": "e child, JO, through her father as litigation friend. Ealing Council was the defendant and chose to contest it. More in It Takes Two to Tango. --- Declared interest: my research has contributed to Community Powered Reporting’s work."
+      },
+      {
+        "post": "posts/2026/05/06/it-takes-two-to-tango.md",
+        "snippet": "It Takes Two to Tango Dancing by numbers and closing children's centres to improve them. The campaign to save ten of Ealing's childr"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Jewish Labour Movement",
+    "class_hint": "organisation",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-05-07T17:09:21+0100",
+    "last_mention": "2026-12-06T23:12:35+00:00",
+    "variant_forms": [
+      "Jewish Labour Movement"
+    ],
+    "representative_posts": [
+      "posts/2026/05/07/who-does-peter-mason-really.md",
+      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/07/who-does-peter-mason-really.md",
+        "snippet": "age community. And one of the poorest, most deprived wards in Ealing borough — since 2018. As National Secretary of the Jewish Labour Movement for eight years, Mason led an organisation commited to \"socialist Zionism\". Mason led the campaign to prevent a Corbyn-"
+      },
+      {
+        "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+        "snippet": "ish community, in a few different roles\". His biography on the OPDC board website says he was National Secretary of the Jewish Labour Movement from 2013 to 2021 (OPDC). He was not asked what he meant. A one-line follow-up would have let him say, in his own words"
       }
     ],
     "review_status": "candidate"
@@ -476,6 +1090,33 @@
       {
         "post": "posts/2026/09/15/holding-the-line.md",
         "snippet": "berty. --- {{ }} Some more photos from my walk, including the old Southall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Station. And back in May, as an antidote to all the"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Manor House Grounds",
+    "class_hint": "place_or_site",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-09-15T21:42:12+00:00",
+    "last_mention": "2026-12-07T13:51:37+00:00",
+    "variant_forms": [
+      "Manor House Grounds"
+    ],
+    "representative_posts": [
+      "posts/2026/09/15/holding-the-line.md",
+      "posts/2026/12/07/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/15/holding-the-line.md",
+        "snippet": "Some more photos from my walk, including the old Southall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Station. And back in May, as an antidote to all the election stuff, I also to"
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "ay so and I'll try to put it right. !Two tall bare tree trunks in an open green space, with buildings and trees behind. Manor House Grounds, Southall Green. I love taking photos of trees. In Southall Two data centres: what has been approved. The council has a"
       }
     ],
     "review_status": "candidate"
@@ -589,6 +1230,33 @@
     "review_status": "candidate"
   },
   {
+    "name": "Pat Hayes",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2022-03-25T14:54:00+0100",
+    "last_mention": "2026-12-04T19:24:32+00:00",
+    "variant_forms": [
+      "Pat Hayes"
+    ],
+    "representative_posts": [
+      "posts/2022/03/25/ealing-monopoly.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2022/03/25/ealing-monopoly.md",
+        "snippet": "rements buildings used for services for vulnerable adults, children and families, libraries, leisure and open spaces... Pat Hayes, then Ealing's Regeneration and Housing Director, sets the financial scene, priorities - demolition of existing estates"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "of the Grenfell refurbishment). \"We ought to ditch affordable and think about what's attainable,\" Mitchener told them. Pat Hayes, then the council's executive director of regeneration and housing, chaired the discussion and set the priorities, incl"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Really Want",
     "class_hint": "person_or_body",
     "score": 22,
@@ -611,60 +1279,6 @@
       {
         "post": "posts/2024/12/28/developers-if-you-really-want.md",
         "snippet": "Developers, if you Really Want to Help This was survey feedback given to developers proposing to build a massive data centre on the site of the indust"
-      }
-    ],
-    "review_status": "candidate"
-  },
-  {
-    "name": "Scary Monsters",
-    "class_hint": "person_or_body",
-    "score": 22,
-    "post_count": 2,
-    "mention_count": 2,
-    "first_mention": "2026-11-21T10:27:30+00:00",
-    "last_mention": "2026-11-22T13:24:08+00:00",
-    "variant_forms": [
-      "Scary Monsters"
-    ],
-    "representative_posts": [
-      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
-      "posts/2026/11/22/lost-in-transcription.md"
-    ],
-    "contexts": [
-      {
-        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
-        "snippet": "Scary Monsters, part 1: They Wrote It Down The first of three pieces on Southall's two hyperscale data centres. This one is about heal"
-      },
-      {
-        "post": "posts/2026/11/22/lost-in-transcription.md",
-        "snippet": "accurate, an item will be brought to the next Planning Committee meeting to correct the figure.\" --- A side story from Scary Monsters, a series on Southall's data centres. Part 1: They Wrote It Down. Part 2, on consultation, is coming. The figures and d"
-      }
-    ],
-    "review_status": "candidate"
-  },
-  {
-    "name": "Southall Library",
-    "class_hint": "person_or_body",
-    "score": 22,
-    "post_count": 2,
-    "mention_count": 2,
-    "first_mention": "2026-04-28T13:21:52+0100",
-    "last_mention": "2026-09-15T21:42:12+00:00",
-    "variant_forms": [
-      "Southall Library"
-    ],
-    "representative_posts": [
-      "posts/2026/04/28/this-place-has-turned-into.md",
-      "posts/2026/09/15/holding-the-line.md"
-    ],
-    "contexts": [
-      {
-        "post": "posts/2026/04/28/this-place-has-turned-into.md",
-        "snippet": "Dogra, ECI candidate for Southall Green, was clear-eyed about the trajectory. \"It's been a long journey,\" she said. The Southall Library building — the old Carnegie building — stands empty and derelict. The business community lost their Chamber of Commerce"
-      },
-      {
-        "post": "posts/2026/09/15/holding-the-line.md",
-        "snippet": "Station Road roundabout reminds me of the Statue of Liberty. --- {{ }} Some more photos from my walk, including the old Southall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Sta"
       }
     ],
     "review_status": "candidate"
@@ -697,6 +1311,60 @@
     "review_status": "candidate"
   },
   {
+    "name": "Southall Station",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-09-15T21:42:12+00:00",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "Southall Station"
+    ],
+    "representative_posts": [
+      "posts/2026/09/15/holding-the-line.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/15/holding-the-line.md",
+        "snippet": "hall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Station. And back in May, as an antidote to all the election stuff, I also took my eldest lad to meet the legendary Southall ba"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "p \"was only one part of a much wider programme of promotion\": - Facebook and Instagram adverts to people within 2 km of Southall Station, which \"generated 117,392 impressions and 392 click-throughs to the project website\"; - adverts on MyLondon, InYourArea"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "The Broken Manifesto Promises",
+    "class_hint": "unknown",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-02-18T23:35:12+0100",
+    "last_mention": "2026-12-04T19:24:32+00:00",
+    "variant_forms": [
+      "The Broken Manifesto Promises"
+    ],
+    "representative_posts": [
+      "posts/2026/02/18/the-broken-manifesto-promises-that.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/02/18/the-broken-manifesto-promises-that.md",
+        "snippet": "The Broken Manifesto Promises that show how Labour is Failing Ealing Peter Mason adeptly maintains Ealing Labour's façade of progress while consisten"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "e government. The list later passed 12,000, before the council cut its lowest-priority band from the register in 2023 ( The Broken Manifesto Promises that show how Labour is Failing Ealing ). Four years on, Southall Green's private renters are still paying the rents th"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "The Drugs Don't Work",
     "class_hint": "unknown",
     "score": 22,
@@ -719,6 +1387,33 @@
       {
         "post": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
         "snippet": "ding Three Horseshoes and Hanwell - The Three Horseshoes, Southall - Curriculum Vitae: Memento Vivere — David Marsden - The Drugs Don't Work — Southall Stories"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "The Honey Monster",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "The Honey Monster"
+    ],
+    "representative_posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "tion came with a health impact assessment. What the developer wrote down Before applying, CyrusOne asked Ealing whether the Honey Monster scheme needed a full environmental impact assessment. Its consultants, Ramboll, sent a screening report in April 2025."
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "2020 by the private equity firm KKR, which has since committed more money alongside Oak Hill Capital. CyrusOne, behind the Honey Monster scheme, was bought for about $15 billion in 2022 by KKR and Global Infrastructure Partners (GIP). The same private equi"
       }
     ],
     "review_status": "candidate"
@@ -800,6 +1495,33 @@
       {
         "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
         "snippet": "Town Hall and its existing site on Northcote Avenue. In May 2025, its website still listed West Ealing as the main hub. The Town Hall stands at the corner of the High Street and Lady Margaret Road, on the boundary between two wards: Southall Broadway, w"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "The Trident Way",
+    "class_hint": "person_or_body",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-11-21T10:27:30+00:00",
+    "last_mention": "2026-12-03T20:12:43+00:00",
+    "variant_forms": [
+      "The Trident Way"
+    ],
+    "representative_posts": [
+      "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
+        "snippet": "part 3 about how the schemes escaped assessment. --- !Black-and-white photo: excavators and a mobile crusher working on the Trident Way demolition site behind a hoarding with a Danger, Demolition in Progress sign. Demolition at Trident Way, 17 November 20"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "into the plans. The worries about noise, heat and power did not. The streets in between !Street map of Southall showing the Trident Way and former Honey Monster sites about 2 km apart, with Western Road, Montague Waye, Norwood Road and South Road highligh"
       }
     ],
     "review_status": "candidate"

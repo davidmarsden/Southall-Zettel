@@ -130,3 +130,7 @@ This is what the web was built to do.
 One particularly satisfying outcome of setting up Ealing Civic Commons was the realisation that it was the perfect opportunity to replant the Ealing oak discarded by the [council's 2026 rebranding](https://southallstories.uk/2026/05/29/individuality/) exercise.
 
 It's the perfect symbol in so many ways of what the civic record in Ealing could look like: rooted, stable, historic, interconnected, branching out, a home and a safe haven for a multitude of sources.
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

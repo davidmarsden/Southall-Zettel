@@ -69,3 +69,7 @@ I hope to see and meet some of you later today at the report's official launch e
 > communitypoweredreporting@proton.me
 
 <img src="https://southallstories.uk/uploads/2026/img-20260324-wa0009.jpg">
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

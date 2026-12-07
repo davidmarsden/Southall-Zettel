@@ -2,6 +2,11 @@
 
 ## 2026
 
+- [This week in Southall: the Briefing, 7 December](/../posts/2026/12/07/this-week-in-southall-the.md) — 2026-12-07T13:51:37+00:00
+- [What wasn't asked: Peter Mason's easy hour](/../posts/2026/12/06/what-wasnt-asked-peter-masons.md) — 2026-12-06T23:12:35+00:00
+- [Sex, Drugs and the Private Rented Sector](/../posts/2026/12/04/sex-drugs-and-the-private.md) — 2026-12-04T19:24:32+00:00
+- [Scary Monsters, part 2: Who Was Asked](/../posts/2026/12/03/scary-monsters-part-who-was.md) — 2026-12-03T20:12:43+00:00
+- [This week in Southall: the Briefing, 30 November](/../posts/2026/12/03/this-week-in-southall-the.md) — 2026-12-03T15:49:08+00:00
 - [Lost in Transcription](/../posts/2026/11/22/lost-in-transcription.md) — 2026-11-22T13:24:08+00:00
 - [RISE in Southall: What's the Evidence?](/../posts/2026/11/21/rise-in-southall-whats-the.md) — 2026-11-21T23:29:48+00:00
 - [Scary Monsters, part 1: They Wrote It Down](/../posts/2026/11/21/scary-monsters-part-they-wrote.md) — 2026-11-21T10:27:30+00:00

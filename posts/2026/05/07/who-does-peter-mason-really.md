@@ -967,3 +967,7 @@ Read both before you vote.
 
 
 Today, on 7 May, voters in Southall Green get to decide who Peter Mason really represents.
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

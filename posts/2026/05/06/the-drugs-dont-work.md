@@ -294,3 +294,7 @@ On the doorstep, voters across these four wards keep saying the same thing: voti
 
 
 Time to kick the habit.
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*

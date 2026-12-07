@@ -1,26 +1,27 @@
 # Categories
 
-- **Commentary** — 60
-- **Local Democracy** — 48
-- **Environment** — 39
-- **Ealing Labour** — 38
-- **Community** — 34
-- **Health** — 33
-- **Investigations** — 31
+- **Commentary** — 62
+- **Local Democracy** — 49
+- **Environment** — 40
+- **Ealing Labour** — 39
+- **Community** — 35
+- **Health** — 34
+- **Investigations** — 32
 - **Gasworks** — 25
+- **Berkeley Group** — 23
 - **Exposes** — 23
-- **Berkeley Group** — 22
 - **Pollution** — 22
 - **Features** — 21
 - **Campaigns** — 16
 - **Corruption** — 16
 - **Research** — 13
 - **Personal** — 13
+- **Housing** — 11
 - **Ethics** — 10
-- **Housing** — 10
 - **AI** — 8
 - **BREAKING NEWS** — 6
 - **Updates** — 6
 - **Children's Centres** — 5
 - **Podcast** — 3
+- **The Briefing** — 2
 - **Civic Commons** — 1

@@ -563,3 +563,7 @@ Yousef Qandeel cannot, under Israeli law, go home. The least his neighbours in E
 
 
 Voters who want to support candidates committed to Palestinian rights at the local elections on 7 May can find guidance at [Vote Palestine](https://www.votepalestine.co.uk).
+
+---
+
+*Declared interest: my research has contributed to Community Powered Reporting’s work.*
