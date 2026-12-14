@@ -228,9 +228,9 @@ At the committee on 15 July 2026, he [spoke in support](https://www.youtube.com/
 
 He went on: the data centre would "bring employment to the residents of the local area, especially the young people". 
 
-The planning agreement secures 25 apprenticeships and 25 work placements or training places during construction, a £1 million skills fund and a training room. It sets no target for how many permanent jobs go to local or young people. 
+The proposed section 106 agreement would secure 25 apprenticeships and 25 work placements or training places during construction, a £1 million skills fund and a training room. It sets no target for how many permanent jobs go to local or young people. 
 
-CyrusOne's own [training programme](https://pam.ealing.gov.uk/online-applications/files/6966F4D73050DCC79906305F066E99DA/pdf/253874FUL-TRAINING_PROGRAMME_INFORMATION-4496370.pdf) for the council puts the headline "650+ jobs" as "95 CyrusOne Jobs, additional 552 jobs produced by customer", the companies that rent the space. 
+CyrusOne's own [training programme](https://pam.ealing.gov.uk/online-applications/files/6966F4D73050DCC79906305F066E99DA/pdf/253874FUL-TRAINING_PROGRAMME_INFORMATION-4496370.pdf) for the council puts the headline "650+ jobs" as "95 CyrusOne Jobs, additional 552 jobs produced by customer", the companies that rent the space. (Note: if the direct document link doesn't work, try the full [planning documents link](https://pam.ealing.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=T42GBOJM0KW00) and look for "Training Programme Information, 6 February 2026, p. 1 (document 4496370)".)
 
 Among its own figures: about 21 security staff and 7 in facilities management, and "only 3%" of data centre professionals in the UK are under 25. 
 

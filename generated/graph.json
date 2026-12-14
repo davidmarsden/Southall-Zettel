@@ -8611,6 +8611,240 @@
       "type": "links-to"
     },
     {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:berkeley-group",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:boris-johnson",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-southall-constituency",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:greater-london-authority",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:labour-party",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:the-green",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:virendra-sharma",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:around-ealing",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:conal-urquhart",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:elizabeth-line",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:london-assembly",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:the-green",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:west-ealing",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/03/scary-monsters-part-who-was.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/04/sex-drugs-and-the-private.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "links-to"
+    },
+    {
       "provenance": "source-post-link",
       "source": "post:posts/2026/05/25/feeling-the-heat.md",
       "target": "domain:actonw3.com",
@@ -8763,6 +8997,18 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/07/this-week-in-southall-the.md",
+      "target": "domain:aroundealing.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:aroundealing.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
       "target": "domain:aroundealing.com",
       "type": "cites-domain"
     },
@@ -8955,6 +9201,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
+      "target": "domain:cdn.uploads.micro.mov",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
       "target": "domain:cdn.uploads.micro.mov",
       "type": "cites-domain"
     },
@@ -9350,6 +9602,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:docs.planning.org.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/11/20/the-ten-thousand-people-ealing.md",
       "target": "domain:doi.org",
       "type": "cites-domain"
@@ -9447,6 +9705,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/07/this-week-in-southall-the.md",
+      "target": "domain:ealing.civiccommons.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
       "target": "domain:ealing.civiccommons.co.uk",
       "type": "cites-domain"
     },
@@ -9734,6 +9998,18 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:ealing.moderngov.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "domain:ealing.moderngov.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2025/07/11/perceval-house-w-where-local.md",
       "target": "domain:ealing.netlify.app",
       "type": "cites-domain"
@@ -9891,6 +10167,18 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/07/this-week-in-southall-the.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
       "target": "domain:ealing.news",
       "type": "cites-domain"
     },
@@ -10112,6 +10400,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "target": "domain:egfl.org.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/01/11/toxic-town-have-you-been.md",
       "target": "domain:en.wikipedia.org",
       "type": "cites-domain"
@@ -10209,6 +10503,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
+      "target": "domain:eu.uploads.micro.blog",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
       "target": "domain:eu.uploads.micro.blog",
       "type": "cites-domain"
     },
@@ -10328,8 +10628,20 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "target": "domain:gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/04/05/on-the-bins-again.md",
       "target": "domain:governmentevents.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:hansard.parliament.uk",
       "type": "cites-domain"
     },
     {
@@ -10598,6 +10910,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "domain:london.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/05/07/who-does-peter-mason-really.md",
       "target": "domain:londonciv.org.uk",
       "type": "cites-domain"
@@ -10719,6 +11037,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/04/sex-drugs-and-the-private.md",
+      "target": "domain:mylondon.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
       "target": "domain:mylondon.news",
       "type": "cites-domain"
     },
@@ -10905,6 +11229,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/03/scary-monsters-part-who-was.md",
+      "target": "domain:pam.ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
       "target": "domain:pam.ealing.gov.uk",
       "type": "cites-domain"
     },
@@ -11594,6 +11924,18 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/05/25/feeling-the-heat.md",
       "target": "domain:southalltransition.org",
       "type": "cites-domain"
@@ -11865,6 +12207,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/03/this-week-in-southall-the.md",
+      "target": "domain:visitsouthall.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
       "target": "domain:visitsouthall.co.uk",
       "type": "cites-domain"
     },
@@ -12176,6 +12524,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:x.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/02/13/bangarang-pirate-pete-and-the.md",
       "target": "domain:youngealingfoundation.org.uk",
       "type": "cites-domain"
@@ -12243,6 +12597,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/09/16/the-gasworks-and-me-and.md",
+      "target": "domain:youtu.be",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
       "target": "domain:youtu.be",
       "type": "cites-domain"
     },
@@ -14871,6 +15231,20 @@
       "type": "post"
     },
     {
+      "date": "2026-12-11T21:56:42+00:00",
+      "id": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "label": "The Bridge to Nowhere",
+      "path": "posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-14T09:29:58+00:00",
+      "id": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "label": "This week in Southall: the Briefing, 14 December",
+      "path": "posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "post"
+    },
+    {
       "id": "entity:air-quality-scrutiny-panel",
       "label": "Air Quality Scrutiny Panel",
       "path": "entities/organisations/air-quality-scrutiny-panel.md",
@@ -15828,7 +16202,7 @@
     {
       "id": "domain:aroundealing.com",
       "label": "aroundealing.com",
-      "post_count": 12,
+      "post_count": 14,
       "type": "source-domain"
     },
     {
@@ -15900,7 +16274,7 @@
     {
       "id": "domain:cdn.uploads.micro.mov",
       "label": "cdn.uploads.micro.mov",
-      "post_count": 9,
+      "post_count": 10,
       "type": "source-domain"
     },
     {
@@ -16066,6 +16440,12 @@
       "type": "source-domain"
     },
     {
+      "id": "domain:docs.planning.org.uk",
+      "label": "docs.planning.org.uk",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
       "id": "domain:doi.org",
       "label": "doi.org",
       "post_count": 1,
@@ -16092,7 +16472,7 @@
     {
       "id": "domain:ealing.civiccommons.co.uk",
       "label": "ealing.civiccommons.co.uk",
-      "post_count": 4,
+      "post_count": 5,
       "type": "source-domain"
     },
     {
@@ -16110,7 +16490,7 @@
     {
       "id": "domain:ealing.moderngov.co.uk",
       "label": "ealing.moderngov.co.uk",
-      "post_count": 22,
+      "post_count": 24,
       "type": "source-domain"
     },
     {
@@ -16122,7 +16502,7 @@
     {
       "id": "domain:ealing.news",
       "label": "ealing.news",
-      "post_count": 25,
+      "post_count": 27,
       "type": "source-domain"
     },
     {
@@ -16218,7 +16598,7 @@
     {
       "id": "domain:egfl.org.uk",
       "label": "egfl.org.uk",
-      "post_count": 1,
+      "post_count": 2,
       "type": "source-domain"
     },
     {
@@ -16242,7 +16622,7 @@
     {
       "id": "domain:eu.uploads.micro.blog",
       "label": "eu.uploads.micro.blog",
-      "post_count": 9,
+      "post_count": 10,
       "type": "source-domain"
     },
     {
@@ -16296,12 +16676,18 @@
     {
       "id": "domain:gov.uk",
       "label": "gov.uk",
-      "post_count": 7,
+      "post_count": 8,
       "type": "source-domain"
     },
     {
       "id": "domain:governmentevents.co.uk",
       "label": "governmentevents.co.uk",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
+      "id": "domain:hansard.parliament.uk",
+      "label": "hansard.parliament.uk",
       "post_count": 1,
       "type": "source-domain"
     },
@@ -16488,7 +16874,7 @@
     {
       "id": "domain:london.gov.uk",
       "label": "london.gov.uk",
-      "post_count": 5,
+      "post_count": 6,
       "type": "source-domain"
     },
     {
@@ -16560,7 +16946,7 @@
     {
       "id": "domain:mylondon.news",
       "label": "mylondon.news",
-      "post_count": 9,
+      "post_count": 10,
       "type": "source-domain"
     },
     {
@@ -16680,7 +17066,7 @@
     {
       "id": "domain:pam.ealing.gov.uk",
       "label": "pam.ealing.gov.uk",
-      "post_count": 3,
+      "post_count": 4,
       "type": "source-domain"
     },
     {
@@ -16896,7 +17282,7 @@
     {
       "id": "domain:southallstories.uk",
       "label": "southallstories.uk",
-      "post_count": 64,
+      "post_count": 66,
       "type": "source-domain"
     },
     {
@@ -17028,7 +17414,7 @@
     {
       "id": "domain:visitsouthall.co.uk",
       "label": "visitsouthall.co.uk",
-      "post_count": 5,
+      "post_count": 6,
       "type": "source-domain"
     },
     {
@@ -17094,7 +17480,7 @@
     {
       "id": "domain:x.com",
       "label": "x.com",
-      "post_count": 18,
+      "post_count": 19,
       "type": "source-domain"
     },
     {
@@ -17106,7 +17492,7 @@
     {
       "id": "domain:youtu.be",
       "label": "youtu.be",
-      "post_count": 11,
+      "post_count": 12,
       "type": "source-domain"
     },
     {

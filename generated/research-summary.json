@@ -1,14 +1,14 @@
 {
   "curated_sources": 47,
   "entities": 121,
-  "entity_mentions": 907,
-  "graph_edges": 2346,
-  "graph_nodes": 486,
-  "internal_post_links": 167,
-  "posts": 85,
+  "entity_mentions": 934,
+  "graph_edges": 2406,
+  "graph_nodes": 490,
+  "internal_post_links": 171,
+  "posts": 87,
   "reviewed_relationships": 27,
-  "source_domains": 223,
-  "source_urls": 1115,
-  "topic_mentions": 364,
+  "source_domains": 225,
+  "source_urls": 1147,
+  "topic_mentions": 372,
   "topics": 10
 }

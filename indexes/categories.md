@@ -1,13 +1,13 @@
 # Categories
 
 - **Commentary** — 62
-- **Local Democracy** — 49
+- **Local Democracy** — 50
 - **Environment** — 40
-- **Ealing Labour** — 39
-- **Community** — 35
+- **Ealing Labour** — 40
+- **Community** — 36
 - **Health** — 34
 - **Investigations** — 32
-- **Gasworks** — 25
+- **Gasworks** — 26
 - **Berkeley Group** — 23
 - **Exposes** — 23
 - **Pollution** — 22
@@ -19,9 +19,9 @@
 - **Housing** — 11
 - **Ethics** — 10
 - **AI** — 8
-- **BREAKING NEWS** — 6
+- **BREAKING NEWS** — 7
 - **Updates** — 6
 - **Children's Centres** — 5
 - **Podcast** — 3
-- **The Briefing** — 2
+- **The Briefing** — 3
 - **Civic Commons** — 1

@@ -67,6 +67,72 @@
     "review_status": "candidate"
   },
   {
+    "name": "The Broadway",
+    "class_hint": "person_or_body",
+    "score": 49,
+    "post_count": 4,
+    "mention_count": 9,
+    "first_mention": "2026-05-06T11:55:52+0100",
+    "last_mention": "2026-12-14T09:29:58+00:00",
+    "variant_forms": [
+      "The Broadway"
+    ],
+    "representative_posts": [
+      "posts/2026/05/06/the-drugs-dont-work.md",
+      "posts/2026/11/21/rise-in-southall-whats-the.md",
+      "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "posts/2026/12/14/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/05/06/the-drugs-dont-work.md",
+        "snippet": "n January 2024, Cllr Anand approved an Individual Cabinet Member Decision authorising a 10-year lease on premises at 68 The Broadway, Southall, public money to refurbish it to clinical standards, and a sub-lease to Change Grow Live (CGL), the borough's"
+      },
+      {
+        "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
+        "snippet": "in February 2024. It did not. RISE's provider, Change Grow Live, records that it \"moved out of the Central Hub (99–103 The Broadway) on Friday 31st October 2025\", with services continuing from Southall Town Hall and its existing site on Northcote Aven"
+      },
+      {
+        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
+        "snippet": "se in Cornwall Avenue to be let to six. - Ten family houses to be split into two or three flats each. - Above a shop on The Broadway, two flats becoming six. None of these is unlawful or unusual on its own. Several may well be refused. Together, they a"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Ealing Civic Commons",
+    "class_hint": "person_or_body",
+    "score": 46,
+    "post_count": 4,
+    "mention_count": 6,
+    "first_mention": "2026-09-21T21:40:41+00:00",
+    "last_mention": "2026-12-14T09:29:58+00:00",
+    "variant_forms": [
+      "Ealing Civic Commons"
+    ],
+    "representative_posts": [
+      "posts/2026/09/21/we-can-remember-it-for.md",
+      "posts/2026/12/03/this-week-in-southall-the.md",
+      "posts/2026/12/07/this-week-in-southall-the.md",
+      "posts/2026/12/14/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/21/we-can-remember-it-for.md",
+        "snippet": "sting and living archive of local democracy in Ealing. Not just a news feed, but a civic memory and record. This is how Ealing Civic Commons came about. The wider project now has a network front door, a borough-wide Ealing view, and a Southall doorway (and one"
+      },
+      {
+        "post": "posts/2026/12/03/this-week-in-southall-the.md",
+        "snippet": "efing for Southall → From The Briefing, a weekly round-up of what's happening in Ealing's seven towns, which I edit for Ealing Civic Commons."
+      },
+      {
+        "post": "posts/2026/12/07/this-week-in-southall-the.md",
+        "snippet": "efing for Southall → From The Briefing, a weekly round-up of what’s happening in Ealing’s seven towns, which I edit for Ealing Civic Commons."
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Trident Way",
     "class_hint": "person_or_body",
     "score": 42,
@@ -131,65 +197,28 @@
     "review_status": "candidate"
   },
   {
-    "name": "The Broadway",
+    "name": "Network Rail",
     "class_hint": "person_or_body",
     "score": 38,
-    "post_count": 3,
-    "mention_count": 8,
-    "first_mention": "2026-05-06T11:55:52+0100",
-    "last_mention": "2026-12-04T19:24:32+00:00",
+    "post_count": 2,
+    "mention_count": 18,
+    "first_mention": "2026-12-11T21:56:42+00:00",
+    "last_mention": "2026-12-14T09:29:58+00:00",
     "variant_forms": [
-      "The Broadway"
+      "Network Rail"
     ],
     "representative_posts": [
-      "posts/2026/05/06/the-drugs-dont-work.md",
-      "posts/2026/11/21/rise-in-southall-whats-the.md",
-      "posts/2026/12/04/sex-drugs-and-the-private.md"
+      "posts/2026/12/11/the-bridge-to-nowhere.md",
+      "posts/2026/12/14/this-week-in-southall-the.md"
     ],
     "contexts": [
       {
-        "post": "posts/2026/05/06/the-drugs-dont-work.md",
-        "snippet": "n January 2024, Cllr Anand approved an Individual Cabinet Member Decision authorising a 10-year lease on premises at 68 The Broadway, Southall, public money to refurbish it to clinical standards, and a sub-lease to Change Grow Live (CGL), the borough's"
+        "post": "posts/2026/12/11/the-bridge-to-nowhere.md",
+        "snippet": "er under construction behind it. From Monday 14 December, South Road bridge in Southall goes down to one lane each way. Network Rail says two sections of the structure are nearly 150 years old and showing signs of deterioration, and it wrote to Ealing"
       },
       {
-        "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
-        "snippet": "in February 2024. It did not. RISE's provider, Change Grow Live, records that it \"moved out of the Central Hub (99–103 The Broadway) on Friday 31st October 2025\", with services continuing from Southall Town Hall and its existing site on Northcote Aven"
-      },
-      {
-        "post": "posts/2026/12/04/sex-drugs-and-the-private.md",
-        "snippet": "se in Cornwall Avenue to be let to six. - Ten family houses to be split into two or three flats each. - Above a shop on The Broadway, two flats becoming six. None of these is unlawful or unusual on its own. Several may well be refused. Together, they a"
-      }
-    ],
-    "review_status": "candidate"
-  },
-  {
-    "name": "Ealing Civic Commons",
-    "class_hint": "person_or_body",
-    "score": 35,
-    "post_count": 3,
-    "mention_count": 5,
-    "first_mention": "2026-09-21T21:40:41+00:00",
-    "last_mention": "2026-12-07T13:51:37+00:00",
-    "variant_forms": [
-      "Ealing Civic Commons"
-    ],
-    "representative_posts": [
-      "posts/2026/09/21/we-can-remember-it-for.md",
-      "posts/2026/12/03/this-week-in-southall-the.md",
-      "posts/2026/12/07/this-week-in-southall-the.md"
-    ],
-    "contexts": [
-      {
-        "post": "posts/2026/09/21/we-can-remember-it-for.md",
-        "snippet": "sting and living archive of local democracy in Ealing. Not just a news feed, but a civic memory and record. This is how Ealing Civic Commons came about. The wider project now has a network front door, a borough-wide Ealing view, and a Southall doorway (and one"
-      },
-      {
-        "post": "posts/2026/12/03/this-week-in-southall-the.md",
-        "snippet": "efing for Southall → From The Briefing, a weekly round-up of what's happening in Ealing's seven towns, which I edit for Ealing Civic Commons."
-      },
-      {
-        "post": "posts/2026/12/07/this-week-in-southall-the.md",
-        "snippet": "efing for Southall → From The Briefing, a weekly round-up of what’s happening in Ealing’s seven towns, which I edit for Ealing Civic Commons."
+        "post": "posts/2026/12/14/this-week-in-southall-the.md",
+        "snippet": "m Monday 14 December it is down to two narrow lanes, one each way, and vehicles weighing 18 tonnes or more can’t cross. Network Rail, which owns the bridge, says two sections, about 148 years old, are deteriorating, and it doesn’t expect repairs to beg"
       }
     ],
     "review_status": "candidate"
@@ -222,6 +251,38 @@
       {
         "post": "posts/2026/11/21/rise-in-southall-whats-the.md",
         "snippet": "sment - no report, dataset or analysis behind its \"no evidence\" statement. It has also disclosed a warning from its own Safer Communities team, sent months before the move, about the safety of a proposed side entrance. In that email, the community safety of"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Southall Station",
+    "class_hint": "person_or_body",
+    "score": 35,
+    "post_count": 3,
+    "mention_count": 5,
+    "first_mention": "2026-09-15T21:42:12+00:00",
+    "last_mention": "2026-12-11T21:56:42+00:00",
+    "variant_forms": [
+      "Southall Station"
+    ],
+    "representative_posts": [
+      "posts/2026/09/15/holding-the-line.md",
+      "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "posts/2026/12/11/the-bridge-to-nowhere.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/09/15/holding-the-line.md",
+        "snippet": "hall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Station. And back in May, as an antidote to all the election stuff, I also took my eldest lad to meet the legendary Southall ba"
+      },
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "p \"was only one part of a much wider programme of promotion\": - Facebook and Instagram adverts to people within 2 km of Southall Station, which \"generated 117,392 impressions and 392 click-throughs to the project website\"; - adverts on MyLondon, InYourArea"
+      },
+      {
+        "post": "posts/2026/12/11/the-bridge-to-nowhere.md",
+        "snippet": "om three lanes to two with weight restrictions. And from Sunday seven bus routes come off it, and no buses will stop at Southall Station for three months. !Southall station on South Road, with the Green Quarter under construction behind it. From Monday 14"
       }
     ],
     "review_status": "candidate"
@@ -440,7 +501,7 @@
       },
       {
         "post": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
-        "snippet": "not exist? Nobody has said. The second half of the interview went out on 30 November, covering the Troubadour Theatre, Victoria Hall, Henry Construction and the lido. I have checked those claims too, and will come back to them separately."
+        "snippet": "not exist? Nobody has said. The second half of the interview went out on 30 November, covering the Troubadour Theatre, Victoria Hall, Henry Construction and the lido. I have checked those claims too, and will come back to them separately. Correction, 9"
       }
     ],
     "review_status": "candidate"
@@ -739,6 +800,60 @@
       {
         "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
         "snippet": ". The same day, the regeneration team sent its comments. The flyer should also go to Park Avenue and either side of the Merrick Road footbridge, and to Aleka House for the Havelock Family Centre. \"The red line boundary along the Green seems arbitrary,\""
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Park Avenue",
+    "class_hint": "place_or_site",
+    "score": 23,
+    "post_count": 2,
+    "mention_count": 3,
+    "first_mention": "2026-12-03T20:12:43+00:00",
+    "last_mention": "2026-12-11T21:56:42+00:00",
+    "variant_forms": [
+      "Park Avenue"
+    ],
+    "representative_posts": [
+      "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "posts/2026/12/11/the-bridge-to-nowhere.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
+        "snippet": "rding to the consultants' own email. The same day, the regeneration team sent its comments. The flyer should also go to Park Avenue and either side of the Merrick Road footbridge, and to Aleka House for the Havelock Family Centre. \"The red line bounda"
+      },
+      {
+        "post": "posts/2026/12/11/the-bridge-to-nowhere.md",
+        "snippet": "e — buses do not stop at the station at all. The nearest northbound stops are The Green and, some 500 metres beyond it, Park Avenue. In March, Ealing Southall MP Deirdre Costigan said she was \"campaigning for more buses in Southall and a new stop acro"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
+    "name": "Visit Southall",
+    "class_hint": "person_or_body",
+    "score": 23,
+    "post_count": 2,
+    "mention_count": 3,
+    "first_mention": "2026-12-03T15:49:08+00:00",
+    "last_mention": "2026-12-14T09:29:58+00:00",
+    "variant_forms": [
+      "Visit Southall"
+    ],
+    "representative_posts": [
+      "posts/2026/12/03/this-week-in-southall-the.md",
+      "posts/2026/12/14/this-week-in-southall-the.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/12/03/this-week-in-southall-the.md",
+        "snippet": "to stop. The council took him to Isleworth Crown Court after he ignored a planning enforcement notice. (Around Ealing · Visit Southall) Zombie knife seized. A week-long police operation across the borough led to four arrests and nine bladed weapons seize"
+      },
+      {
+        "post": "posts/2026/12/14/this-week-in-southall-the.md",
+        "snippet": "will press Network Rail for support for businesses affected. Network Rail’s helpline is 0345 711 4141. (Around Ealing · Visit Southall). I also wrote about the bridge’s history in The Bridge to Nowhere. Families move into Green Quarter council homes. The"
       }
     ],
     "review_status": "candidate"
@@ -1284,6 +1399,33 @@
     "review_status": "candidate"
   },
   {
+    "name": "South Road Bridge",
+    "class_hint": "place_or_site",
+    "score": 22,
+    "post_count": 2,
+    "mention_count": 2,
+    "first_mention": "2026-02-14T17:18:46+0100",
+    "last_mention": "2026-12-11T21:56:42+00:00",
+    "variant_forms": [
+      "South Road Bridge"
+    ],
+    "representative_posts": [
+      "posts/2026/02/14/section-money-where-did-southalls.md",
+      "posts/2026/12/11/the-bridge-to-nowhere.md"
+    ],
+    "contexts": [
+      {
+        "post": "posts/2026/02/14/section-money-where-did-southalls.md",
+        "snippet": "ge that was never built One of the biggest infrastructure promises tied to Southall’s redevelopment was the widening of South Road bridge, the main road over the railway near the station. This was not a minor improvement. It was a core mitigation project se"
+      },
+      {
+        "post": "posts/2026/12/11/the-bridge-to-nowhere.md",
+        "snippet": "The Bridge to Nowhere In 2010, the widening of South Road bridge was a condition of building almost 4,000 new homes on the highly contaminated Southall gasworks site — in part to give"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  {
     "name": "Southall Regeneration Framework",
     "class_hint": "person_or_body",
     "score": 22,
@@ -1311,28 +1453,28 @@
     "review_status": "candidate"
   },
   {
-    "name": "Southall Station",
+    "name": "The Bridge",
     "class_hint": "person_or_body",
     "score": 22,
     "post_count": 2,
     "mention_count": 2,
-    "first_mention": "2026-09-15T21:42:12+00:00",
-    "last_mention": "2026-12-03T20:12:43+00:00",
+    "first_mention": "2026-12-11T21:56:42+00:00",
+    "last_mention": "2026-12-14T09:29:58+00:00",
     "variant_forms": [
-      "Southall Station"
+      "The Bridge"
     ],
     "representative_posts": [
-      "posts/2026/09/15/holding-the-line.md",
-      "posts/2026/12/03/scary-monsters-part-who-was.md"
+      "posts/2026/12/11/the-bridge-to-nowhere.md",
+      "posts/2026/12/14/this-week-in-southall-the.md"
     ],
     "contexts": [
       {
-        "post": "posts/2026/09/15/holding-the-line.md",
-        "snippet": "hall Library, The Tudor Rose, St Anselm's Church, Manor House, and Manor House Grounds. Bonus picture from last week at Southall Station. And back in May, as an antidote to all the election stuff, I also took my eldest lad to meet the legendary Southall ba"
+        "post": "posts/2026/12/11/the-bridge-to-nowhere.md",
+        "snippet": "The Bridge to Nowhere In 2010, the widening of South Road bridge was a condition of building almost 4,000 new homes on the highly"
       },
       {
-        "post": "posts/2026/12/03/scary-monsters-part-who-was.md",
-        "snippet": "p \"was only one part of a much wider programme of promotion\": - Facebook and Instagram adverts to people within 2 km of Southall Station, which \"generated 117,392 impressions and 392 click-throughs to the project website\"; - adverts on MyLondon, InYourArea"
+        "post": "posts/2026/12/14/this-week-in-southall-the.md",
+        "snippet": "s down to two narrow lanes, one each way, and vehicles weighing 18 tonnes or more can’t cross. Network Rail, which owns the bridge, says two sections, about 148 years old, are deteriorating, and it doesn’t expect repairs to begin until late 2029. Mos"
       }
     ],
     "review_status": "candidate"

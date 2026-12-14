@@ -49,6 +49,8 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [Feeling the Heat](../posts/2026/05/25/feeling-the-heat.md) — 2
 - [Individuality](../posts/2026/05/29/individuality.md) — 2
 - [Scary Monsters, part 1: They Wrote It Down](../posts/2026/11/21/scary-monsters-part-they-wrote.md) — 2
+- [Scary Monsters, part 2: Who Was Asked](../posts/2026/12/03/scary-monsters-part-who-was.md) — 2
+- [Sex, Drugs and the Private Rented Sector](../posts/2026/12/04/sex-drugs-and-the-private.md) — 2
 - [Health Risks of Exposure to Benzene](../posts/2018/08/03/health-risks-of-exposure-to.md) — 1
 - [Lies, Damned Lies, and Statistics?](../posts/2018/11/02/lies-damned-lies-and-statistics.md) — 1
 - [Naphthalene Poisoning Risk in People of African and Asian Heritage](../posts/2019/07/12/naphthalene-poisoning-risk-in-people.md) — 1
@@ -64,60 +66,62 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [Bingo! Ealing Tells the Truth About Southall](../posts/2026/09/26/bingo-ealing-tells-the-truth.md) — 1
 - [RISE at Southall Town Hall: "No Recorded Information Held"](../posts/2026/10/16/rise-at-southall-town-hall.md) — 1
 - [RISE in Southall: What's the Evidence?](../posts/2026/11/21/rise-in-southall-whats-the.md) — 1
-- [Scary Monsters, part 2: Who Was Asked](../posts/2026/12/03/scary-monsters-part-who-was.md) — 1
-- [Sex, Drugs and the Private Rented Sector](../posts/2026/12/04/sex-drugs-and-the-private.md) — 1
+- [What wasn't asked: Peter Mason's easy hour](../posts/2026/12/06/what-wasnt-asked-peter-masons.md) — 1
+- [The Bridge to Nowhere](../posts/2026/12/11/the-bridge-to-nowhere.md) — 1
 
 ## Most-mentioned entities
 
-- **Southall** — 79
-- **Ealing** — 76
-- **Ealing Council** — 61
-- **Southall Gasworks** — 49
-- **Berkeley Group** — 37
-- **Peter Mason** — 34
+- **Southall** — 81
+- **Ealing** — 78
+- **Ealing Council** — 63
+- **Southall Gasworks** — 51
+- **Berkeley Group** — 38
+- **Peter Mason** — 36
 - **Ealing Labour** — 32
-- **Southall Green** — 30
+- **Southall Green** — 32
+- **Labour Party** — 17
 - **Julian Bell** — 16
-- **Labour Party** — 16
 - **Environment Agency** — 15
 - **Public Health England** — 15
+- **The Green** — 15
 - **Southall Broadway** — 14
 - **Blair Peach** — 13
 - **Ealing Community Independents** — 13
-- **The Green** — 13
 - **Clean Air for Southall and Hayes** — 12
 - **Community Powered Reporting** — 10
+- **South Road** — 10
 - **Blair Peach Primary School** — 9
 - **Liberal Democrats** — 9
 - **Southall Community Alliance** — 9
 - **Southall Town Hall** — 9
 - **Tony Pidgley** — 9
-- **South Road** — 8
+- **Greater London Authority** — 8
+- **Virendra Sharma** — 8
 - **West London** — 8
 - **Your Voice, Your Town** — 8
 - **Air Quality Scrutiny Panel** — 7
 - **Conservative Party** — 7
 - **Dominion Centre** — 7
-- **Greater London Authority** — 7
 - **Norwood Green** — 7
-- **Virendra Sharma** — 7
+- **Elizabeth Line** — 6
 - **Jasbir Kaur Anand** — 6
 - **Minni Dogra** — 6
+- **West Ealing** — 6
+- **Around Ealing** — 5
 - **David Marsden** — 5
 - **Defra** — 5
-- **Elizabeth Line** — 5
+- **Ealing Southall constituency** — 5
 - **FM Conway** — 5
 - **Jeremy Corbyn** — 5
 - **Metropolitan Police** — 5
 - **Perceval House** — 5
 - **Private Eye** — 5
 - **Swaran Singh Padda** — 5
-- **West Ealing** — 5
-- **Around Ealing** — 4
 - **Beaconsfield Road** — 4
+- **Boris Johnson** — 4
+- **Conal Urquhart** — 4
 - **Dormers Wells** — 4
 - **Ealing News** — 4
-- **Ealing Southall constituency** — 4
 - **Green Party** — 4
 - **Henry Construction** — 4
 - **High Court** — 4
@@ -137,8 +141,6 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **Western Road** — 4
 - **Angela Fonso** — 3
 - **Bassam Mahfouz** — 3
-- **Boris Johnson** — 3
-- **Conal Urquhart** — 3
 - **Damian Leydon** — 3
 - **Dr John Freeman** — 3
 - **Ealing Independent Network** — 3
@@ -147,6 +149,7 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **Housing Ombudsman** — 3
 - **Jatinder Rajput** — 3
 - **Kate Crawford** — 3
+- **London Assembly** — 3
 - **National Grid** — 3
 - **Norwood Road** — 3
 - **Parkside Yards** — 3
@@ -168,7 +171,6 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **Labour Party National Executive Committee** — 2
 - **Lewis Cox** — 2
 - **Local Democracy Reporting Service** — 2
-- **London Assembly** — 2
 - **London Forum** — 2
 - **Minet Park** — 2
 - **Nigel Giffin KC** — 2
@@ -192,13 +194,13 @@ Generated reverse links between posts plus entity/topic mention counts.
 
 ## Most-mentioned topics
 
-- **Planning and development** — 56
-- **Local democracy** — 48
+- **Planning and development** — 58
+- **Local democracy** — 50
+- **Housing** — 48
 - **Council accountability** — 47
-- **Housing** — 46
 - **Air pollution** — 44
+- **Governance** — 37
 - **Waste and fly-tipping** — 36
-- **Governance** — 35
 - **Public health** — 31
 - **Children's centres** — 16
 - **Pensions and divestment** — 5
