@@ -158,6 +158,41 @@ def existing_index(repo: Path) -> tuple[dict[str, Path], dict[str, Path]]:
     return by_url, by_uid
 
 
+def source_summary(item: dict) -> str:
+    props = item.get("properties") or {}
+    value = first(props, "summary", "")
+    if isinstance(value, dict):
+        value = value.get("value") or value.get("html") or ""
+    return " ".join(str(value or "").split())
+
+
+def with_summary(prefix: str, summary: str) -> str:
+    """Set or replace the summary line in a front-matter block, leaving other lines untouched."""
+    lines = prefix.split("\n")
+    new_line = yaml.safe_dump({"summary": summary}, allow_unicode=True, width=100000).rstrip() if summary else None
+    out, replaced = [], False
+    skip_continuation = False
+    for line in lines:
+        if skip_continuation:
+            if line.startswith((" ", "\t")):
+                continue
+            skip_continuation = False
+        if line.startswith("summary:"):
+            replaced = True
+            skip_continuation = True
+            if new_line:
+                out.append(new_line)
+            continue
+        out.append(line)
+    if not replaced and new_line:
+        # insert before the closing '---' of the front matter
+        for i in range(len(out) - 1, 0, -1):
+            if out[i].strip() == "---":
+                out.insert(i, new_line)
+                break
+    return "\n".join(out)
+
+
 def source_body(item: dict) -> str:
     props = item.get("properties") or {}
     content = first(props, "content", "")
@@ -204,6 +239,9 @@ def new_post_text(item: dict) -> str:
         "categories": [str(c) for c in categories if str(c).strip()],
         "url": relative_url,
     }
+    summary = source_summary(item)
+    if summary:
+        metadata["summary"] = summary
     front = yaml.safe_dump(metadata, sort_keys=False, allow_unicode=True).rstrip()
     return f"---\n{front}\n---\n{source_body(item)}"
 
@@ -251,9 +289,13 @@ def main() -> None:
         if not match:
             raise RuntimeError(f"Existing corpus post has no YAML front matter: {path}")
         prefix = old[:match.end()]
+        live_summary = source_summary(item)
+        current_summary = " ".join(str((yaml.safe_load(match.group(1)) or {}).get("summary") or "").split()) if match.groups() else None
+        if live_summary and live_summary != current_summary:
+            prefix = with_summary(prefix, live_summary)
         live_body = source_body(item)
         current_body = old[match.end():].replace("\r\n", "\n").rstrip() + "\n"
-        if current_body == live_body:
+        if current_body == live_body and prefix == old[:match.end()]:
             unchanged += 1
             continue
         path.write_text(prefix + live_body, encoding="utf-8")
