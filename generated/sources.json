@@ -211,6 +211,13 @@
   {
     "domain": "aroundealing.com",
     "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.aroundealing.com/news/at-least-for-today-theyre-all-right/"
+  },
+  {
+    "domain": "aroundealing.com",
+    "posts": [
       "posts/2026/02/14/section-money-where-did-southalls.md"
     ],
     "url": "https://www.aroundealing.com/news/budget-for-a-safe-clean-and-fair-borough/"
@@ -268,6 +275,13 @@
   {
     "domain": "aroundealing.com",
     "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.aroundealing.com/news/more-children-getting-the-best-start-in-life/"
+  },
+  {
+    "domain": "aroundealing.com",
+    "posts": [
       "posts/2026/12/07/this-week-in-southall-the.md"
     ],
     "url": "https://www.aroundealing.com/news/new-licensing-scheme/"
@@ -314,6 +328,13 @@
       "posts/2026/12/14/this-week-in-southall-the.md"
     ],
     "url": "https://www.aroundealing.com/news/toy-appeal-wrapped-in-kindness/"
+  },
+  {
+    "domain": "aroundealing.com",
+    "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.aroundealing.com/news/tribunal-backs-council-action/"
   },
   {
     "domain": "aroundealing.com",
@@ -484,6 +505,13 @@
     "url": "https://www.businesswire.com/news/home/20220324005891/en"
   },
   {
+    "domain": "bustimes.org",
+    "posts": [
+      "posts/2026/12/16/on-the-buses.md"
+    ],
+    "url": "https://bustimes.org/services/e5s-southall-toplocks-estate-southall-the-green"
+  },
+  {
     "domain": "cadentgas.com",
     "posts": [
       "posts/2026/05/25/feeling-the-heat.md"
@@ -498,6 +526,20 @@
       "posts/2026/05/06/it-takes-two-to-tango.md"
     ],
     "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/886"
+  },
+  {
+    "domain": "caselaw.nationalarchives.gov.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2023/805"
+  },
+  {
+    "domain": "caselaw.nationalarchives.gov.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2025/1396"
   },
   {
     "domain": "ccrjustice.org",
@@ -696,6 +738,13 @@
     "url": "https://civiccommons.co.uk/charter/"
   },
   {
+    "domain": "committees.parliament.uk",
+    "posts": [
+      "posts/2026/12/20/data-centres-three-ways-to.md"
+    ],
+    "url": "https://committees.parliament.uk/work/10161/"
+  },
+  {
     "domain": "common-wealth.org",
     "posts": [
       "posts/2025/09/26/ealing-for-sale.md"
@@ -819,6 +868,13 @@
   {
     "domain": "crowdjustice.com",
     "posts": [
+      "posts/2026/12/18/scary-monsters-part-screened-out.md"
+    ],
+    "url": "https://www.crowdjustice.com/case/datacentre-challenge/"
+  },
+  {
+    "domain": "crowdjustice.com",
+    "posts": [
       "posts/2025/07/11/perceval-house-w-where-local.md",
       "posts/2025/07/12/so-it-goes-ai-on.md",
       "posts/2025/07/16/the-pied-piper-of-ealing.md",
@@ -896,7 +952,9 @@
     "posts": [
       "posts/2026/11/21/scary-monsters-part-they-wrote.md",
       "posts/2026/11/22/lost-in-transcription.md",
-      "posts/2026/12/03/scary-monsters-part-who-was.md"
+      "posts/2026/12/03/scary-monsters-part-who-was.md",
+      "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "posts/2026/12/20/data-centres-three-ways-to.md"
     ],
     "url": "https://data.southallstories.uk/data-centres/"
   },
@@ -911,14 +969,16 @@
     "domain": "data.southallstories.uk",
     "posts": [
       "posts/2026/11/20/the-ten-thousand-people-ealing.md",
-      "posts/2026/12/04/sex-drugs-and-the-private.md"
+      "posts/2026/12/04/sex-drugs-and-the-private.md",
+      "posts/2026/12/20/ealings-local-plan-one-day.md"
     ],
     "url": "https://data.southallstories.uk/local-plan-modifications/"
   },
   {
     "domain": "data.southallstories.uk",
     "posts": [
-      "posts/2026/11/21/rise-in-southall-whats-the.md"
+      "posts/2026/11/21/rise-in-southall-whats-the.md",
+      "posts/2026/12/29/nothing-to-see-here-move.md"
     ],
     "url": "https://data.southallstories.uk/rise-southall-town-hall/"
   },
@@ -943,6 +1003,13 @@
       "posts/2026/12/04/sex-drugs-and-the-private.md"
     ],
     "url": "https://data.southallstories.uk/what-happened-to-southall/"
+  },
+  {
+    "domain": "data.southallstories.uk",
+    "posts": [
+      "posts/2026/12/29/nothing-to-see-here-move.md"
+    ],
+    "url": "https://data.southallstories.uk/what-happened-to-southall/#bingo"
   },
   {
     "domain": "davidmarsden.info",
@@ -1276,7 +1343,9 @@
       "posts/2026/09/21/we-can-remember-it-for.md",
       "posts/2026/12/03/this-week-in-southall-the.md",
       "posts/2026/12/07/this-week-in-southall-the.md",
-      "posts/2026/12/14/this-week-in-southall-the.md"
+      "posts/2026/12/14/this-week-in-southall-the.md",
+      "posts/2026/12/21/this-week-in-southall-the.md",
+      "posts/2026/12/28/this-week-in-southall-the.md"
     ],
     "url": "https://ealing.civiccommons.co.uk/"
   },
@@ -1299,7 +1368,9 @@
     "posts": [
       "posts/2026/12/03/this-week-in-southall-the.md",
       "posts/2026/12/07/this-week-in-southall-the.md",
-      "posts/2026/12/14/this-week-in-southall-the.md"
+      "posts/2026/12/14/this-week-in-southall-the.md",
+      "posts/2026/12/21/this-week-in-southall-the.md",
+      "posts/2026/12/28/this-week-in-southall-the.md"
     ],
     "url": "https://ealing.civiccommons.co.uk/briefing.html?town=Southall"
   },
@@ -1420,6 +1491,13 @@
   {
     "domain": "ealing.gov.uk",
     "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://www.ealing.gov.uk/download/downloads/id/19889/ealings_economy_after_6pm.pdf"
+  },
+  {
+    "domain": "ealing.gov.uk",
+    "posts": [
       "posts/2026/02/18/the-broken-manifesto-promises-that.md",
       "posts/2026/04/24/when-deport-six-million-becomes.md"
     ],
@@ -1442,7 +1520,8 @@
   {
     "domain": "ealing.gov.uk",
     "posts": [
-      "posts/2026/09/26/bingo-ealing-tells-the-truth.md"
+      "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
     ],
     "url": "https://www.ealing.gov.uk/download/downloads/id/21149/barriers_to_delivery_and_action_plan.pdf"
   },
@@ -1456,9 +1535,23 @@
   {
     "domain": "ealing.gov.uk",
     "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://www.ealing.gov.uk/download/downloads/id/21286/ealing_lane_rental_network_schedule_of_roads.pdf#page=4"
+  },
+  {
+    "domain": "ealing.gov.uk",
+    "posts": [
       "posts/2026/09/26/bingo-ealing-tells-the-truth.md"
     ],
     "url": "https://www.ealing.gov.uk/download/downloads/id/21288/local_area_profile.pdf"
+  },
+  {
+    "domain": "ealing.gov.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf"
   },
   {
     "domain": "ealing.gov.uk",
@@ -1716,6 +1809,14 @@
     "url": "https://www.ealing.gov.uk/info/201343/housing_performance/3497/housing_asset_management_compliance/2"
   },
   {
+    "domain": "ealing.gov.uk",
+    "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md",
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period"
+  },
+  {
     "domain": "ealing.moderngov.co.uk",
     "posts": [
       "posts/2026/01/18/demolition-man-peter-masons-legacy.md"
@@ -1757,6 +1858,20 @@
       "posts/2026/05/06/the-drugs-dont-work.md"
     ],
     "url": "https://ealing.moderngov.co.uk/documents/s11538/Drug%20alcohol%20services%20by%20entering%20into%20two%20new%20leases%20and%20refurbishments.pdf"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf"
   },
   {
     "domain": "ealing.moderngov.co.uk",
@@ -1845,6 +1960,20 @@
       "posts/2026/09/26/bingo-ealing-tells-the-truth.md"
     ],
     "url": "https://ealing.moderngov.co.uk/documents/s25605/Appendix%203%20-%20Consultation%20Results.pdf"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf"
+  },
+  {
+    "domain": "ealing.moderngov.co.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf"
   },
   {
     "domain": "ealing.moderngov.co.uk",
@@ -1969,6 +2098,13 @@
   {
     "domain": "ealing.news",
     "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://www.ealing.news/arts-culture/lib-dems-challenge-labour-run-ealing-council-over-walpole-park-theatre-consultation/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
       "posts/2026/12/14/this-week-in-southall-the.md"
     ],
     "url": "https://www.ealing.news/arts-culture/walpole-park-theatre-fallout-sparks-heated-ealing-council-debate/"
@@ -2011,6 +2147,13 @@
   {
     "domain": "ealing.news",
     "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.ealing.news/health-wellbeing/ealing-hospital-ae-patient-ratings-revealed-in-national-survey/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
       "posts/2026/12/07/this-week-in-southall-the.md"
     ],
     "url": "https://www.ealing.news/health-wellbeing/ealing-hospital-to-increase-capacity-to-ease-winter-pressures/"
@@ -2039,9 +2182,30 @@
   {
     "domain": "ealing.news",
     "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.ealing.news/homes-property/andy-burnham-meets-residents-of-new-ealing-council-homes-in-southall/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.ealing.news/news/acton-pupil-wins-ealing-council-christmas-card-competition/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
       "posts/2026/05/07/the-man-in-the-middle.md"
     ],
     "url": "https://www.ealing.news/news/berkeley-cash-boost-for-southall-community-groups/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.ealing.news/news/ealing-council-announces-christmas-and-new-year-bin-collections/"
   },
   {
     "domain": "ealing.news",
@@ -2051,6 +2215,13 @@
       "posts/2026/05/06/it-takes-two-to-tango.md"
     ],
     "url": "https://www.ealing.news/news/ealing-council-increases-councillor-allowances/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.ealing.news/news/ealing-council-introduces-new-vehicle-removal-service/"
   },
   {
     "domain": "ealing.news",
@@ -2150,6 +2321,21 @@
       "posts/2026/12/11/the-bridge-to-nowhere.md"
     ],
     "url": "https://www.ealing.news/news/southall-bridge-faces-years-of-lane-restrictions/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
+      "posts/2026/12/16/on-the-buses.md"
+    ],
+    "url": "https://www.ealing.news/news/southall-bus-diversions-spark-anger-and-demands-for-answers/"
+  },
+  {
+    "domain": "ealing.news",
+    "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md",
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/"
   },
   {
     "domain": "ealing.news",
@@ -2706,6 +2892,13 @@
   {
     "domain": "facebook.com",
     "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://www.facebook.com/share/p/1DzSYAwNF2/"
+  },
+  {
+    "domain": "facebook.com",
+    "posts": [
       "posts/2026/05/07/who-does-peter-mason-really.md"
     ],
     "url": "https://www.facebook.com/share/v/18epYA5tCQ/"
@@ -2774,11 +2967,26 @@
     "url": "https://www.global-infra.com/news/blackrock-agrees-to-acquire-global-infrastructure-partners-gip-creating-a-world-leading-infrastructure-private-markets-investment-platform/"
   },
   {
+    "domain": "globalactionplan.org.uk",
+    "posts": [
+      "posts/2026/12/18/scary-monsters-part-screened-out.md"
+    ],
+    "url": "https://www.globalactionplan.org.uk/latest/news/landmark-data-centre-case-sets-precedent-for-binding-environmental-protections"
+  },
+  {
     "domain": "goodforealing.com",
     "posts": [
       "posts/2026/12/04/sex-drugs-and-the-private.md"
     ],
     "url": "https://www.goodforealing.com/wp-content/uploads/2023/09/Pledge-3yr.pdf"
+  },
+  {
+    "domain": "gov.uk",
+    "posts": [
+      "posts/2026/12/20/data-centres-three-ways-to.md",
+      "posts/2026/12/21/this-week-in-southall-the.md"
+    ],
+    "url": "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres"
   },
   {
     "domain": "gov.uk",
@@ -2793,6 +3001,13 @@
       "posts/2026/05/29/individuality.md"
     ],
     "url": "https://www.gov.uk/government/publications/definition-of-trees-and-woodland/definition-of-trees-and-woodland#what-is-a-tree"
+  },
+  {
+    "domain": "gov.uk",
+    "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://www.gov.uk/government/publications/hope-for-britain"
   },
   {
     "domain": "gov.uk",
@@ -2862,7 +3077,9 @@
   {
     "domain": "haveyoursay.ealing.gov.uk",
     "posts": [
-      "posts/2026/11/20/the-ten-thousand-people-ealing.md"
+      "posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "posts/2026/12/20/ealings-local-plan-one-day.md",
+      "posts/2026/12/21/this-week-in-southall-the.md"
     ],
     "url": "https://haveyoursay.ealing.gov.uk/en-GB/projects/local-plan-mm"
   },
@@ -2879,6 +3096,13 @@
       "posts/2026/05/02/the-smell-of-success.md"
     ],
     "url": "https://www.hwa.uk.com/site/wp-content/uploads/2022/08/M-Dogra.pdf"
+  },
+  {
+    "domain": "independent.co.uk",
+    "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-prime-minister-conservatives-government-b3105838.html"
   },
   {
     "domain": "inquest.org.uk",
@@ -3117,7 +3341,8 @@
     "posts": [
       "posts/2026/02/13/bangarang-pirate-pete-and-the.md",
       "posts/2026/04/23/canvassing-with-minni-dogra-a.md",
-      "posts/2026/05/07/the-man-in-the-middle.md"
+      "posts/2026/05/07/the-man-in-the-middle.md",
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
     ],
     "url": "https://www.linkedin.com/in/jags-sanghera-04722153"
   },
@@ -3184,6 +3409,13 @@
       "posts/2019/06/01/pull-the-other-one-julian.md"
     ],
     "url": "https://www.london.gov.uk/sites/default/files/2020_cllr_julian_bell_roi_.pdf"
+  },
+  {
+    "domain": "london.gov.uk",
+    "posts": [
+      "posts/2026/12/20/data-centres-three-ways-to.md"
+    ],
+    "url": "https://www.london.gov.uk/sites/default/files/2026-11/call%20for%20evidence%20data%20centres%20final.pdf#page=2"
   },
   {
     "domain": "london.gov.uk",
@@ -4501,6 +4733,13 @@
     "url": "https://www.prospectmagazine.co.uk/politics/69342/maurice-glasman-and-the-origins-of-blue-labour"
   },
   {
+    "domain": "questions-statements.parliament.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931"
+  },
+  {
     "domain": "reading.ac.uk",
     "posts": [
       "posts/2026/05/25/feeling-the-heat.md"
@@ -4513,6 +4752,13 @@
       "posts/2026/02/13/bangarang-pirate-pete-and-the.md"
     ],
     "url": "https://www.reddit.com/r/Ealing/s/JD2n25UHIk"
+  },
+  {
+    "domain": "register-of-charities.charitycommission.gov.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5071201/full-print"
   },
   {
     "domain": "register.charitycommission.gov.uk",
@@ -4697,6 +4943,13 @@
       "posts/2026/09/15/holding-the-line.md"
     ],
     "url": "https://southallstories.uk/2026/01/22/how-to-report-nuisance-and/"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/23/ealing-admits-its-rise-explanation.md"
+    ],
+    "url": "https://southallstories.uk/about/#contact"
   },
   {
     "domain": "southallstories.uk",
@@ -5518,6 +5771,20 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/12/23/ealing-admits-its-rise-explanation.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/06-could-still-be-misleading.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/153a5f73-image.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/05/02/the-smell-of-success.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/20220125-180120.jpg"
@@ -5665,6 +5932,13 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/12/29/nothing-to-see-here-move.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/31f31584081b667b5f24a4b2.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/05/03/cactuses-never-die.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/473193968-122197615424061435-4545661091277298245-n.jpg"
@@ -5749,13 +6023,6 @@
   {
     "domain": "southallstories.uk",
     "posts": [
-      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
-    ],
-    "url": "https://southallstories.uk/uploads/2026/chart-affordable-homes-750.png"
-  },
-  {
-    "domain": "southallstories.uk",
-    "posts": [
       "posts/2026/12/04/sex-drugs-and-the-private.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/chart-private-renting-southall-green.png"
@@ -5773,6 +6040,13 @@
       "posts/2026/05/06/the-drugs-dont-work.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/crime-and-majorities-1.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/20/data-centres-three-ways-to.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/data-centres-have-your-say-deadlines.png"
   },
   {
     "domain": "southallstories.uk",
@@ -5973,13 +6247,6 @@
   {
     "domain": "southallstories.uk",
     "posts": [
-      "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
-    ],
-    "url": "https://southallstories.uk/uploads/2026/graphic-southall-job-promises.png"
-  },
-  {
-    "domain": "southallstories.uk",
-    "posts": [
       "posts/2026/12/04/sex-drugs-and-the-private.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/green-quarter-931-vs-1100.png"
@@ -6113,6 +6380,13 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/12/20/ealings-local-plan-one-day.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/local-plan-deadline.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/11/22/lost-in-transcription.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/lost-in-transcription-minutes.png"
@@ -6130,6 +6404,13 @@
       "posts/2026/12/06/what-wasnt-asked-peter-masons.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/mason-homes-numbers.png"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/mason-part2-factcheck.png"
   },
   {
     "domain": "southallstories.uk",
@@ -6395,6 +6676,13 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/pxl-20260824-0908035802.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/09/15/holding-the-line.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/pxl-20260906-1444202003.jpg"
@@ -6419,6 +6707,35 @@
       "posts/2026/11/21/scary-monsters-part-they-wrote.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/pxl-20261117-0917112182.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/16/on-the-buses.md",
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/pxl-20261214-1232436932.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/16/on-the-buses.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/pxl-20261214-123413418.mp2.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/18/scary-monsters-part-screened-out.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/scary-monsters-cyrusone-render-cinema-screen.jpg"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
+      "posts/2026/12/18/scary-monsters-part-screened-out.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/scary-monsters-ealing-objected-timeline.png"
   },
   {
     "domain": "southallstories.uk",
@@ -7022,6 +7339,13 @@
   {
     "domain": "southallstories.uk",
     "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://southallstories.uk/uploads/2026/the-twelve-days-of-christmas.m4a"
+  },
+  {
+    "domain": "southallstories.uk",
+    "posts": [
       "posts/2026/02/13/bangarang-pirate-pete-and-the.md"
     ],
     "url": "https://southallstories.uk/uploads/2026/yvyt-southall-flyer.jpg"
@@ -7085,6 +7409,13 @@
       "posts/2026/05/07/who-does-peter-mason-really.md"
     ],
     "url": "https://www.telegraph.co.uk/gift/9249993120211e2f"
+  },
+  {
+    "domain": "tfl.gov.uk",
+    "posts": [
+      "posts/2026/12/28/this-week-in-southall-the.md"
+    ],
+    "url": "https://tfl.gov.uk/bus/status/"
   },
   {
     "domain": "theatlantic.com",
@@ -7209,6 +7540,13 @@
   {
     "domain": "theviewfromw5.substack.com",
     "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md"
+    ],
+    "url": "https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes"
+  },
+  {
+    "domain": "theviewfromw5.substack.com",
+    "posts": [
       "posts/2026/04/24/when-deport-six-million-becomes.md"
     ],
     "url": "https://theviewfromw5.substack.com/p/ealing-major-increase-homelessness"
@@ -7221,11 +7559,25 @@
     "url": "https://theviewfromw5.substack.com/p/how-ai-can-create-new-problems-for-ealing-residents"
   },
   {
+    "domain": "theviewfromw5.substack.com",
+    "posts": [
+      "posts/2026/12/17/what-wasnt-asked-part-on.md"
+    ],
+    "url": "https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two"
+  },
+  {
     "domain": "thisisealing.substack.com",
     "posts": [
       "posts/2026/12/07/this-week-in-southall-the.md"
     ],
     "url": "https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh"
+  },
+  {
+    "domain": "thisisealing.substack.com",
+    "posts": [
+      "posts/2026/12/21/this-week-in-southall-the.md"
+    ],
+    "url": "https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as"
   },
   {
     "domain": "thisisealing.substack.com",
@@ -7668,6 +8020,14 @@
   {
     "domain": "whatdotheyknow.com",
     "posts": [
+      "posts/2026/11/21/rise-in-southall-whats-the.md",
+      "posts/2026/12/23/ealing-admits-its-rise-explanation.md"
+    ],
+    "url": "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden"
+  },
+  {
+    "domain": "whatdotheyknow.com",
+    "posts": [
       "posts/2026/10/16/rise-at-southall-town-hall.md"
     ],
     "url": "https://www.whatdotheyknow.com/request/southall_rise_relocation_and_evi#incoming-3594559"
@@ -7708,6 +8068,13 @@
     "url": "https://wp.me/pfDRL-2l"
   },
   {
+    "domain": "writetothem.com",
+    "posts": [
+      "posts/2026/12/20/data-centres-three-ways-to.md"
+    ],
+    "url": "https://www.writetothem.com/"
+  },
+  {
     "domain": "x.com",
     "posts": [
       "posts/2026/11/20/the-ten-thousand-people-ealing.md"
@@ -7734,6 +8101,13 @@
       "posts/2025/07/11/perceval-house-w-where-local.md"
     ],
     "url": "https://x.com/DvdMrsdn/status/1926034207492407709"
+  },
+  {
+    "domain": "x.com",
+    "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://x.com/DvdMrsdn/status/519780067925180416"
   },
   {
     "domain": "x.com",
@@ -7792,6 +8166,13 @@
       "posts/2026/12/11/the-bridge-to-nowhere.md"
     ],
     "url": "https://x.com/deirdrecostigan/status/2131003503447290257"
+  },
+  {
+    "domain": "x.com",
+    "posts": [
+      "posts/2026/12/24/the-twelve-days-of-christmas.md"
+    ],
+    "url": "https://x.com/deirdrecostigan/status/2134698440278028724/video/1?s=19"
   },
   {
     "domain": "x.com",

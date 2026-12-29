@@ -13,6 +13,7 @@ categories:
 - Personal
 - Ethics
 url: /2024/12/28/developers-if-you-really-want/
+summary: 'A resident''s response to developers proposing a massive data centre in Southall challenges them to address the community''s real needs: thousands of trees, housing for the homeless, rehab facilities, youth clubs, and infrastructure that actually serves people rather than profit. Concerns are raised about the potential negative impacts of a proposed data centre in Southall, including environmental health, power capacity issues, and a lack of community support initiatives.'
 ---
 This was survey feedback given to developers proposing to build a massive data centre on the site of the industrial estate down the road from me, but it applies more broadly to all big developers, especially those with annual profits of half a billion pounds.
 

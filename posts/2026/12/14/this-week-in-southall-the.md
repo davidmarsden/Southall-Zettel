@@ -8,6 +8,7 @@ type: post
 categories:
 - The Briefing
 url: /2026/12/14/this-week-in-southall-the/
+summary: Southall and Ealing updates cover infrastructure, housing, food safety, public health, local campaigns, and the writer’s recent reporting.
 ---
 *I have been working on the final part of my series of articles on Southall's new data centres – [part 2 on consultation is here](https://southallstories.uk/2026/12/03/scary-monsters-part-who-was/) – and expect to publish it next week before the [22 December deadline for submissions to the London Assembly](https://www.london.gov.uk/who-we-are/what-london-assembly-does/london-assembly-work/london-assembly-current-investigations/environmental-impacts-data-centres-london).*
 

@@ -13,6 +13,7 @@ categories:
 - Features
 - Health
 url: /2026/11/21/scary-monsters-part-they-wrote/
+summary: Southall’s data-centre approvals proceeded without health assessments, despite severe local health inequalities and concerns about diesel-generator pollution.
 ---
 *The first of three pieces on Southall's two hyperscale data centres. This one is about health. Part 2 is about consultation, part 3 about how the schemes escaped assessment.*
 

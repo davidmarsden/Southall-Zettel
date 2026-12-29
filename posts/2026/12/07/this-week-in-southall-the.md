@@ -8,6 +8,7 @@ type: post
 categories:
 - The Briefing
 url: /2026/12/07/this-week-in-southall-the/
+summary: Southall’s latest briefing covers approved data centres, Christmas tree disposal, housing and hospital updates, and other local news and opportunities.
 ---
 *We were later than usual this year putting up our Christmas tree at home. My boys quickly lost interest in the activity when they discovered that neither of them now fit into the box the tree is stored in. And they were delighted to distract themselves from hanging decorations by discovering notes they'd written to their future selves folded up in the tree branches.*
 

@@ -11,6 +11,7 @@ categories:
 - Berkeley Group
 - Housing
 url: /2026/12/04/sex-drugs-and-the-private/
+summary: Ealing’s rebranded investor-led housing strategy has attracted development but failed to deliver affordable, secure homes, leaving Southall residents with rising rents, overcrowding and stalled projects.
 ---
 <img src="https://southallstories.uk/uploads/2026/pledge-package-2023.png" alt="" hidden aria-hidden="true" data-microblog-preview="true">
 

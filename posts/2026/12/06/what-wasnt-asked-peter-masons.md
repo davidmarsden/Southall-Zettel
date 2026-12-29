@@ -7,7 +7,11 @@ date: '2026-12-06T23:12:35+00:00'
 type: post
 categories: []
 url: /2026/12/06/what-wasnt-asked-peter-masons/
+summary: The leader of Ealing Council spent an hour on the record with The View from W5. Here are his claims, what the record shows, and the questions nobody put to him.
 ---
+<img src="https://southallstories.uk/uploads/2026/perceval-house-bw.jpg" alt="" hidden aria-hidden="true" data-microblog-preview="true">
+
+
 ![Perceval House, Ealing Council's headquarters on Uxbridge Road: two octagonal brick towers with stepped floors, joined by a central block, with the "Ealing Council" sign over the entrance and traffic passing in front.](https://southallstories.uk/uploads/2026/perceval-house-bw.jpg)
 
 *Perceval House, where the interview took place. Photo: Cjb, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ealing_civic_centre_front.jpg), 2006, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/); converted to black and white.*
@@ -41,7 +45,7 @@ Three of Mason's figures went unchallenged.
 | The 2018 GLA programme | Not mentioned | W5's own FOI found 180 of 1,138 grant-funded homes delivered, about 16%, with £71.9 million of the grant spent ([W5, January 2026](https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target)). |
 | Schools | "98% of our schools are good or outstanding" (20:42) | Ofsted stopped giving a single overall grade in graded inspections of state-funded schools on 1 September 2024 ([DfE statistics](https://www.gov.uk/government/statistics/state-funded-schools-inspections-and-outcomes-as-at-31-december-2024/main-findings-state-funded-schools-inspections-and-outcomes-as-at-31-december-2024)); its new report cards began on 10 November 2025 ([Ofsted](https://www.gov.uk/government/news/ofsted-confirms-changes-to-education-inspection-and-unveils-new-look-report-cards)). The council's own progress report gives 98% for its *maintained* schools ([p. 7](https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf#page=7)), but does not say which schools or inspection dates it counts. As an overall grade, it can only rest on inspections before September 2024. And the council's own director of children's services told parents in January 2026 that Ofsted says "you cannot compare the old judgements with the new grades" ([letter, 5 January 2026](https://www.egfl.org.uk/news/2026/01/letter-parents-about-ofsted-january-2026)). |
 
-![Bar chart: Peter Mason's claim of 750 affordable homes a year, against 500 a year implied by his own figure of about 2,000 in four years and 875 a year needed for his forecast of about 1,750 in two years. Below, the 2018 GLA programme: 180 of 1,138 grant-funded homes delivered, 16%](https://southallstories.uk/uploads/2026/chart-affordable-homes-750.png)
+![Bar chart: Peter Mason's claim of 750 affordable homes a year, against 500 a year implied by his own figure of about 2,000 in four years and 875 a year needed for his forecast of about 1,750 in two years. Below, the 2018 GLA programme: 180 of 1,138 grant-funded homes delivered, 16%](images/chart-affordable-homes-750.png)
 *750 a year? Mason's figures, checked against his own totals. Sources: The View from W5 podcast, 23 November 2026; The View from W5, January 2026.*
 
 He also dated his time on the Old Oak and Park Royal Development Corporation planning committee to 2014 (29:50). The corporation was set up on 1 April 2015. It is a small slip, but it went unchecked too.
@@ -80,7 +84,7 @@ The planning committee approved CyrusOne's plans for the former Honey Monster fa
 
 Southall has heard big job numbers before. In 2013 the gasworks scheme was to create [1,000 permanent jobs](https://www.berkeleygroup.co.uk/news-and-insights/news-and-features/2013/former-gasworks-becomes-new-neighbourhood). By 2017 Berkeley was promising [over 600 jobs](https://www.berkeleygroup.co.uk/news-and-insights/news-and-features/2017/gas-works-gets-going) over the scheme's lifetime. In 2018 it advertised [21,000 full-time equivalent jobs, 600 of them permanent](https://web.archive.org/web/20260208232518/https://www.berkeleygroup.co.uk/news-and-insights/news-and-features/2018/berkeley-and-west-london-college-launch). Nobody has published a count of how many materialised.
 
-![Timeline of jobs promised in Southall: at the gasworks, 1,000 permanent jobs in 2013, more than 600 in 2017, and 21,000 full-time equivalent jobs, 600 permanent, in 2018; at the Honey Monster site, 650 long-term jobs when CyrusOne's data centre was first floated, and 25 apprenticeships and 25 work placements in the package approved on 15 July 2026](https://southallstories.uk/uploads/2026/graphic-southall-job-promises.png)
+![Timeline of jobs promised in Southall: at the gasworks, 1,000 permanent jobs in 2013, more than 600 in 2017, and 21,000 full-time equivalent jobs, 600 permanent, in 2018; at the Honey Monster site, 650 long-term jobs when CyrusOne's data centre was first floated, and 25 apprenticeships and 25 work placements in the package approved on 15 July 2026](images/graphic-southall-job-promises.png)
 *Southall has heard big job numbers before. Sources: Berkeley Group news releases; The View from W5; Ealing.News.*
 
 For scale: in a 2020 employment tribunal, Berkeley's Group Solicitor said the group engaged "approximately 13,000 to 15,000 workers at all of its 60 associated sites" ([Hill v Berkeley Group, 2303523/2018](https://assets.publishing.service.gov.uk/media/5fd207f88fa8f54d5f67a7a2/Mr_D_Hill_v__1__The_Berkeley_Group_PLC__2__Berkeley_Homes__Southall__Ltd_2303523_-_2018_Full_Judgment.pdf)). The 21,000 figure for one site is probably a count of job-years over the life of the scheme rather than people in work at any one time, but Berkeley has never said how it was calculated. I have asked, and asked how many people work on the site today.
@@ -108,3 +112,5 @@ So the questions stand, including the one Cllr Mason's own complaint raises. If 
 The second half of the interview went out on 30 November, covering the Troubadour Theatre, Victoria Hall, Henry Construction and the lido. I have checked those claims too, and will come back to them separately.
 
 *Correction, 9 December 2026: an earlier version said Ofsted stopped giving single overall grades in November 2025. It stopped on 1 September 2024; November 2025 is when the new report cards began. We have also added the council's source for the 98% figure.*
+
+*Update, 17 December 2026: after publication I put this piece's points about The View from W5's interview and write-up to Conal Urquhart. He replied on 14 December that the piece was "totally fine", adding: "It was an interview and there are always gaps and more questions to ask."*

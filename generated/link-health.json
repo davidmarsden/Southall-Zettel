@@ -1,13 +1,13 @@
 {
   "counts": {
-    "blocked": 83,
+    "blocked": 95,
     "gone": 14,
-    "healthy": 489,
+    "healthy": 511,
     "redirected": 38,
-    "suspicious-redirect": 5,
+    "suspicious-redirect": 6,
     "unreachable": 20
   },
-  "inconclusive_count": 84,
+  "inconclusive_count": 96,
   "links": [
     {
       "actionable": false,
@@ -340,6 +340,28 @@
       "url": "https://blogs.lse.ac.uk/politicsandpolicy/talking-the-talk-immigration-policy-since-1962/"
     },
     {
+      "actionable": true,
+      "affected_posts": [
+        {
+          "article_label": "Bus Times",
+          "path": "posts/2026/12/16/on-the-buses.md",
+          "title": "On The Buses",
+          "url": "https://southallstories.uk/2026/12/16/on-the-buses/"
+        }
+      ],
+      "checked_at": 1798559611,
+      "destination_title": "Transport UK",
+      "domain": "bustimes.org",
+      "failure_streak": 0,
+      "health": "suspicious-redirect",
+      "http_status": 200,
+      "new_problem": true,
+      "recommendation": "Check the Micro.blog archived version; the live URL now appears to point at unrelated content.",
+      "repeat_failure": false,
+      "resolved_url": "https://bustimes.org/operators/abellio-london",
+      "url": "https://bustimes.org/services/e5s-southall-toplocks-estate-southall-the-green"
+    },
+    {
       "actionable": false,
       "affected_posts": [
         {
@@ -498,6 +520,28 @@
       "repeat_failure": false,
       "resolved_url": "https://civiccommons.co.uk/charter/",
       "url": "https://civiccommons.co.uk/charter/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "committees.parliament.uk/work/10161",
+          "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+          "title": "Data centres: three ways to have your say, and two close this week",
+          "url": "https://southallstories.uk/2026/12/20/data-centres-three-ways-to/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "committees.parliament.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://committees.parliament.uk/work/10161/",
+      "url": "https://committees.parliament.uk/work/10161/"
     },
     {
       "actionable": false,
@@ -1693,6 +1737,18 @@
           "path": "posts/2026/12/14/this-week-in-southall-the.md",
           "title": "This week in Southall: the Briefing, 14 December",
           "url": "https://southallstories.uk/2026/12/14/this-week-in-southall-the/"
+        },
+        {
+          "article_label": "Ealing Civic Commons",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        },
+        {
+          "article_label": "Ealing Civic Commons",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
         }
       ],
       "checked_at": 1797287927,
@@ -1727,6 +1783,18 @@
           "path": "posts/2026/12/14/this-week-in-southall-the.md",
           "title": "This week in Southall: the Briefing, 14 December",
           "url": "https://southallstories.uk/2026/12/14/this-week-in-southall-the/"
+        },
+        {
+          "article_label": "Read the full Briefing for Southall →",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        },
+        {
+          "article_label": "Read the full Briefing for Southall →",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
         }
       ],
       "checked_at": 1797287927,
@@ -1900,6 +1968,50 @@
       "repeat_failure": false,
       "resolved_url": "https://ealing.moderngov.co.uk/documents/s11538/Drug%20alcohol%20services%20by%20entering%20into%20two%20new%20leases%20and%20refurbishments.pdf",
       "url": "https://ealing.moderngov.co.uk/documents/s11538/Drug%20alcohol%20services%20by%20entering%20into%20two%20new%20leases%20and%20refurbishments.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Council Plan performance report, 2023–24",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "ealing.moderngov.co.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf",
+      "url": "https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Cabinet, 20 November 2024",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "ealing.moderngov.co.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf",
+      "url": "https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf"
     },
     {
       "actionable": false,
@@ -2182,6 +2294,50 @@
       "repeat_failure": false,
       "resolved_url": "https://ealing.moderngov.co.uk/documents/s25605/Appendix%203%20-%20Consultation%20Results.pdf",
       "url": "https://ealing.moderngov.co.uk/documents/s25605/Appendix%203%20-%20Consultation%20Results.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Cabinet report",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "ealing.moderngov.co.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf",
+      "url": "https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Cabinet, 13 September 2023",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "ealing.moderngov.co.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf",
+      "url": "https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf"
     },
     {
       "actionable": false,
@@ -2601,7 +2757,7 @@
       "failure_streak": 2,
       "health": "unreachable",
       "http_status": 502,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Repeated automated checks failed. Verify manually before editing; this may still be temporary or bot-related.",
       "repeat_failure": true,
       "resolved_url": "https://ealingculture.org/news/three-voluntary-opportunities-available/",
@@ -3145,6 +3301,18 @@
           "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
           "title": "The Ten Thousand People Ealing Forgot",
           "url": "https://southallstories.uk/2026/11/20/the-ten-thousand-people-ealing/"
+        },
+        {
+          "article_label": "online form",
+          "path": "posts/2026/12/20/ealings-local-plan-one-day.md",
+          "title": "Ealing's Local Plan: one day left to have your say",
+          "url": "https://southallstories.uk/2026/12/20/ealings-local-plan-one-day/"
+        },
+        {
+          "article_label": "Ealing Council",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
         }
       ],
       "checked_at": 1797287936,
@@ -4045,7 +4213,7 @@
       "failure_streak": 0,
       "health": "gone",
       "http_status": 404,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Use Micro.blog’s archived version or replace the source URL.",
       "repeat_failure": false,
       "resolved_url": "https://pam.ealing.gov.uk/online-applications/files/B4C1B57670508C077B3E670F150910F0/pdf/P_2008_3981-10.09.29_LBE_2008_3981.PDF-2113753.pdf",
@@ -6384,6 +6552,50 @@
       "url": "https://policy.friendsoftheearth.uk/sites/default/files/documents/2022-07/Heat_vulnerability_England_background_briefing_3.pdf"
     },
     {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "written answer 47931",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559610,
+      "destination_title": null,
+      "domain": "questions-statements.parliament.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "accounts to 31 March 2025",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559612,
+      "destination_title": "THE GUNNERSBURY MUSEUM AND PARK DEVELOPMENT TRUST - Charity 1168709",
+      "domain": "register-of-charities.charitycommission.gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5071201/full-print",
+      "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5071201/full-print"
+    },
+    {
       "actionable": true,
       "affected_posts": [
         {
@@ -6851,6 +7063,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "Transport for London",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559607,
+      "destination_title": null,
+      "domain": "tfl.gov.uk",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://tfl.gov.uk/bus/status/",
+      "url": "https://tfl.gov.uk/bus/status/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "Community Chest",
           "path": "posts/2026/05/07/the-man-in-the-middle.md",
           "title": "The Man in the Middle",
@@ -6967,6 +7201,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "The View from W5",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "theviewfromw5.substack.com",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes",
+      "url": "https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "Average rents rose by 12.4% in a single year",
           "path": "posts/2026/04/24/when-deport-six-million-becomes.md",
           "title": "When \"deport six million\" becomes mainstream: what Ealing Labour won't tell you",
@@ -7011,6 +7267,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "30 November 2026",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559610,
+      "destination_title": null,
+      "domain": "theviewfromw5.substack.com",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two",
+      "url": "https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "This Is Ealing",
           "path": "posts/2026/12/07/this-week-in-southall-the.md",
           "title": "This week in Southall: the Briefing, 7 December",
@@ -7028,6 +7306,28 @@
       "repeat_failure": false,
       "resolved_url": "https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh",
       "url": "https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "This Is Ealing",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "thisisealing.substack.com",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as",
+      "url": "https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as"
     },
     {
       "actionable": false,
@@ -8253,6 +8553,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "Around Ealing",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "‘At least for today, they’re all right’ - Around Ealing",
+      "domain": "aroundealing.com",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.aroundealing.com/news/at-least-for-today-theyre-all-right/",
+      "url": "https://www.aroundealing.com/news/at-least-for-today-theyre-all-right/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "draft 2026-27 budget",
           "path": "posts/2026/02/14/section-money-where-did-southalls.md",
           "title": "Section 106 money: where did Southall’s “developer tax” go?",
@@ -8436,6 +8758,28 @@
       "affected_posts": [
         {
           "article_label": "Around Ealing",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559610,
+      "destination_title": "More children getting the best start in life - Around Ealing",
+      "domain": "aroundealing.com",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.aroundealing.com/news/more-children-getting-the-best-start-in-life/",
+      "url": "https://www.aroundealing.com/news/more-children-getting-the-best-start-in-life/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Around Ealing",
           "path": "posts/2026/12/07/this-week-in-southall-the.md",
           "title": "This week in Southall: the Briefing, 7 December",
           "url": "https://southallstories.uk/2026/12/07/this-week-in-southall-the/"
@@ -8590,6 +8934,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.aroundealing.com/news/toy-appeal-wrapped-in-kindness/",
       "url": "https://www.aroundealing.com/news/toy-appeal-wrapped-in-kindness/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Around Ealing",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "Tribunal backs council action on unsafe shared housing - Around Ealing",
+      "domain": "aroundealing.com",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.aroundealing.com/news/tribunal-backs-council-action/",
+      "url": "https://www.aroundealing.com/news/tribunal-backs-council-action/"
     },
     {
       "actionable": false,
@@ -9167,6 +9533,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "CrowdJustice update, 29 April 2026",
+          "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+          "title": "Scary Monsters, part 3: Screened Out",
+          "url": "https://southallstories.uk/2026/12/18/scary-monsters-part-screened-out/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "crowdjustice.com",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.crowdjustice.com/case/datacentre-challenge/",
+      "url": "https://www.crowdjustice.com/case/datacentre-challenge/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "legal challenge",
           "path": "posts/2025/07/11/perceval-house-w-where-local.md",
           "title": "Perceval House W5: Where Local Democracy in Ealing Goes to Die",
@@ -9571,6 +9959,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "Economy After 6pm strategy",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559612,
+      "destination_title": null,
+      "domain": "ealing.gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/19889/ealings_economy_after_6pm.pdf",
+      "url": "https://www.ealing.gov.uk/download/downloads/id/19889/ealings_economy_after_6pm.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "the council’s own delivery plan",
           "path": "posts/2026/02/18/the-broken-manifesto-promises-that.md",
           "title": "The Broken Manifesto Promises that show how Labour is Failing Ealing",
@@ -9647,6 +10057,12 @@
           "path": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
           "title": "Bingo! Ealing Tells the Truth About Southall",
           "url": "https://southallstories.uk/2026/09/26/bingo-ealing-tells-the-truth/"
+        },
+        {
+          "article_label": "Barriers to Housing Delivery and Action Plan",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
         }
       ],
       "checked_at": 1797287939,
@@ -9687,6 +10103,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "consultation version, page 4",
+          "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+          "title": "The Twelve Days of Christmas ",
+          "url": "https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "ealing.gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/21286/ealing_lane_rental_network_schedule_of_roads.pdf#page=4",
+      "url": "https://www.ealing.gov.uk/download/downloads/id/21286/ealing_lane_rental_network_schedule_of_roads.pdf#page=4"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "Gambling Local Area Profile",
           "path": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
           "title": "Bingo! Ealing Tells the Truth About Southall",
@@ -9704,6 +10142,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/21288/local_area_profile.pdf",
       "url": "https://www.ealing.gov.uk/download/downloads/id/21288/local_area_profile.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Progress with Unity",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559612,
+      "destination_title": null,
+      "domain": "ealing.gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf",
+      "url": "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf"
     },
     {
       "actionable": false,
@@ -10425,6 +10885,56 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "Ealing Council",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        },
+        {
+          "article_label": "Ealing Council",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": "Changes to services over the 2026 to 2027 Christmas and new year period | Ealing Council",
+      "domain": "ealing.gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period",
+      "url": "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Ealing.News",
+          "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+          "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+          "url": "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/"
+        }
+      ],
+      "checked_at": 1798559610,
+      "destination_title": "Lib Dems challenge Labour-run Ealing Council over Walpole Park theatre consultation - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/arts-culture/lib-dems-challenge-labour-run-ealing-council-over-walpole-park-theatre-consultation/",
+      "url": "https://www.ealing.news/arts-culture/lib-dems-challenge-labour-run-ealing-council-over-walpole-park-theatre-consultation/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "EALING.NEWS",
           "path": "posts/2026/12/14/this-week-in-southall-the.md",
           "title": "This week in Southall: the Briefing, 14 December",
@@ -10558,6 +11068,28 @@
       "affected_posts": [
         {
           "article_label": "EALING.NEWS",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "Ealing Hospital A&E patient ratings revealed in national survey - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/health-wellbeing/ealing-hospital-ae-patient-ratings-revealed-in-national-survey/",
+      "url": "https://www.ealing.news/health-wellbeing/ealing-hospital-ae-patient-ratings-revealed-in-national-survey/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "EALING.NEWS",
           "path": "posts/2026/12/07/this-week-in-southall-the.md",
           "title": "This week in Southall: the Briefing, 7 December",
           "url": "https://southallstories.uk/2026/12/07/this-week-in-southall-the/"
@@ -10645,6 +11177,50 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "EALING.NEWS",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "Andy Burnham meets residents of new Ealing Council homes in Southall - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/homes-property/andy-burnham-meets-residents-of-new-ealing-council-homes-in-southall/",
+      "url": "https://www.ealing.news/homes-property/andy-burnham-meets-residents-of-new-ealing-council-homes-in-southall/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "EALING.NEWS",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "Acton pupil wins Ealing Council Christmas card competition - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/news/acton-pupil-wins-ealing-council-christmas-card-competition/",
+      "url": "https://www.ealing.news/news/acton-pupil-wins-ealing-council-christmas-card-competition/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "also reported by Ealing.News",
           "path": "posts/2026/05/07/the-man-in-the-middle.md",
           "title": "The Man in the Middle",
@@ -10662,6 +11238,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.ealing.news/news/berkeley-cash-boost-for-southall-community-groups/",
       "url": "https://www.ealing.news/news/berkeley-cash-boost-for-southall-community-groups/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "EALING.NEWS",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": "Ealing Council announces Christmas and New Year bin collections - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/news/ealing-council-announces-christmas-and-new-year-bin-collections/",
+      "url": "https://www.ealing.news/news/ealing-council-announces-christmas-and-new-year-bin-collections/"
     },
     {
       "actionable": false,
@@ -10696,6 +11294,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.ealing.news/news/ealing-council-increases-councillor-allowances/",
       "url": "https://www.ealing.news/news/ealing-council-increases-councillor-allowances/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "EALING.NEWS",
+          "path": "posts/2026/12/28/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 28 December",
+          "url": "https://southallstories.uk/2026/12/28/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "Ealing Council introduces new vehicle removal service - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/news/ealing-council-introduces-new-vehicle-removal-service/",
+      "url": "https://www.ealing.news/news/ealing-council-introduces-new-vehicle-removal-service/"
     },
     {
       "actionable": false,
@@ -11010,6 +11630,56 @@
       "repeat_failure": false,
       "resolved_url": "https://www.ealing.news/news/southall-bridge-faces-years-of-lane-restrictions/",
       "url": "https://www.ealing.news/news/southall-bridge-faces-years-of-lane-restrictions/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Ealing.News",
+          "path": "posts/2026/12/16/on-the-buses.md",
+          "title": "On The Buses",
+          "url": "https://southallstories.uk/2026/12/16/on-the-buses/"
+        }
+      ],
+      "checked_at": 1798559611,
+      "destination_title": "Southall bus diversions spark anger and demands for answers - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/news/southall-bus-diversions-spark-anger-and-demands-for-answers/",
+      "url": "https://www.ealing.news/news/southall-bus-diversions-spark-anger-and-demands-for-answers/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "EALING.NEWS",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        },
+        {
+          "article_label": "Ealing.News",
+          "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+          "title": "The Twelve Days of Christmas ",
+          "url": "https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": "Southall buses to return to South Road bridge - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+      "domain": "ealing.news",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/",
+      "url": "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/"
     },
     {
       "actionable": false,
@@ -11805,6 +12475,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "Global Action Plan, 23 April 2026",
+          "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+          "title": "Scary Monsters, part 3: Screened Out",
+          "url": "https://southallstories.uk/2026/12/18/scary-monsters-part-screened-out/"
+        }
+      ],
+      "checked_at": 1798559610,
+      "destination_title": "Landmark data centre case sets precedent for binding environmental protections",
+      "domain": "globalactionplan.org.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.globalactionplan.org.uk/latest/news/landmark-data-centre-case-sets-precedent-for-binding-environmental-protections",
+      "url": "https://www.globalactionplan.org.uk/latest/news/landmark-data-centre-case-sets-precedent-for-binding-environmental-protections"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "Good for Ealing Partners' Pledge Package 2023",
           "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
           "title": "Sex, Drugs and the Private Rented Sector",
@@ -11822,6 +12514,34 @@
       "repeat_failure": false,
       "resolved_url": "https://www.goodforealing.com/wp-content/uploads/2023/09/Pledge-3yr.pdf",
       "url": "https://www.goodforealing.com/wp-content/uploads/2023/09/Pledge-3yr.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
+          "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+          "title": "Data centres: three ways to have your say, and two close this week",
+          "url": "https://southallstories.uk/2026/12/20/data-centres-three-ways-to/"
+        },
+        {
+          "article_label": "GOV.UK",
+          "path": "posts/2026/12/21/this-week-in-southall-the.md",
+          "title": "This week in Southall: the Briefing, 21 December",
+          "url": "https://southallstories.uk/2026/12/21/this-week-in-southall-the/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": "Draft National Policy Statement for Data Centres",
+      "domain": "gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
+      "url": "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres"
     },
     {
       "actionable": false,
@@ -11866,6 +12586,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.gov.uk/government/publications/definition-of-trees-and-woodland/definition-of-trees-and-woodland#what-is-a-tree",
       "url": "https://www.gov.uk/government/publications/definition-of-trees-and-woodland/definition-of-trees-and-woodland#what-is-a-tree"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "Hope for Britain",
+          "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+          "title": "The Twelve Days of Christmas ",
+          "url": "https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": "Hope for Britain",
+      "domain": "gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.gov.uk/government/publications/hope-for-britain",
+      "url": "https://www.gov.uk/government/publications/hope-for-britain"
     },
     {
       "actionable": false,
@@ -12054,6 +12796,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.hwa.uk.com/site/wp-content/uploads/2022/08/M-Dogra.pdf",
       "url": "https://www.hwa.uk.com/site/wp-content/uploads/2022/08/M-Dogra.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "PA, in the Independent",
+          "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+          "title": "The Twelve Days of Christmas ",
+          "url": "https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": "Burnham says country may need ‘millions more’ council houses",
+      "domain": "independent.co.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-prime-minister-conservatives-government-b3105838.html",
+      "url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-prime-minister-conservatives-government-b3105838.html"
     },
     {
       "actionable": false,
@@ -12389,6 +13153,12 @@
           "path": "posts/2026/05/07/the-man-in-the-middle.md",
           "title": "The Man in the Middle",
           "url": "https://southallstories.uk/2026/05/07/the-man-in-the-middle/"
+        },
+        {
+          "article_label": "his LinkedIn profile",
+          "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+          "title": "The Twelve Days of Christmas ",
+          "url": "https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/"
         }
       ],
       "checked_at": 1797287957,
@@ -12397,7 +13167,7 @@
       "failure_streak": 14,
       "health": "unreachable",
       "http_status": 999,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Repeated automated checks failed. Verify manually before editing; this may still be temporary or bot-related.",
       "repeat_failure": true,
       "resolved_url": "https://www.linkedin.com/in/jags-sanghera-04722153",
@@ -12425,7 +13195,7 @@
       "failure_streak": 14,
       "health": "unreachable",
       "http_status": 999,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Repeated automated checks failed. Verify manually before editing; this may still be temporary or bot-related.",
       "repeat_failure": true,
       "resolved_url": "https://www.linkedin.com/in/peter-mason-5a377941",
@@ -12447,7 +13217,7 @@
       "failure_streak": 14,
       "health": "unreachable",
       "http_status": 999,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Repeated automated checks failed. Verify manually before editing; this may still be temporary or bot-related.",
       "repeat_failure": true,
       "resolved_url": "https://www.linkedin.com/in/yairzivan",
@@ -12584,6 +13354,28 @@
       "repeat_failure": false,
       "resolved_url": "https://www.london.gov.uk/sites/default/files/2020_cllr_julian_bell_roi_.pdf",
       "url": "https://www.london.gov.uk/sites/default/files/2020_cllr_julian_bell_roi_.pdf"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
+          "article_label": "The Assembly's call for evidence",
+          "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+          "title": "Data centres: three ways to have your say, and two close this week",
+          "url": "https://southallstories.uk/2026/12/20/data-centres-three-ways-to/"
+        }
+      ],
+      "checked_at": 1798559609,
+      "destination_title": null,
+      "domain": "london.gov.uk",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.london.gov.uk/sites/default/files/2026-11/call%20for%20evidence%20data%20centres%20final.pdf#page=2",
+      "url": "https://www.london.gov.uk/sites/default/files/2026-11/call%20for%20evidence%20data%20centres%20final.pdf#page=2"
     },
     {
       "actionable": false,
@@ -13147,7 +13939,7 @@
       "failure_streak": 2,
       "health": "unreachable",
       "http_status": 200,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Repeated automated checks failed. Verify manually before editing; this may still be temporary or bot-related.",
       "repeat_failure": true,
       "resolved_url": "https://www.netflix.com/gb/title/81372304?s=a&trkid=13747225&trg=cp&vlang=en&clip=81971836",
@@ -14171,7 +14963,7 @@
       "failure_streak": 0,
       "health": "suspicious-redirect",
       "http_status": 200,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Check the Micro.blog archived version; the live URL now appears to point at unrelated content.",
       "repeat_failure": false,
       "resolved_url": "https://www.un.org/unispal/en/document/auto-insert-210480",
@@ -14193,7 +14985,7 @@
       "failure_streak": 0,
       "health": "suspicious-redirect",
       "http_status": 200,
-      "new_problem": true,
+      "new_problem": false,
       "recommendation": "Check the Micro.blog archived version; the live URL now appears to point at unrelated content.",
       "repeat_failure": false,
       "resolved_url": "https://www.un.org/unispal/en/document/auto-insert-211083",
@@ -14599,6 +15391,34 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "FOI response 26-2270",
+          "path": "posts/2026/11/21/rise-in-southall-whats-the.md",
+          "title": "RISE in Southall: What's the Evidence?",
+          "url": "https://southallstories.uk/2026/11/21/rise-in-southall-whats-the/"
+        },
+        {
+          "article_label": "response dated 22 December",
+          "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+          "title": "Ealing admits its RISE explanation 'could still be misleading'",
+          "url": "https://southallstories.uk/2026/12/23/ealing-admits-its-rise-explanation/"
+        }
+      ],
+      "checked_at": 1798559608,
+      "destination_title": null,
+      "domain": "whatdotheyknow.com",
+      "failure_streak": 1,
+      "health": "blocked",
+      "http_status": 403,
+      "new_problem": false,
+      "recommendation": "No edit recommended; the destination appears to block automated checks. Verify manually only if needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden",
+      "url": "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "\"no evidence\" statement",
           "path": "posts/2026/10/16/rise-at-southall-town-hall.md",
           "title": "RISE at Southall Town Hall: \"No Recorded Information Held\"",
@@ -14665,6 +15485,28 @@
       "actionable": false,
       "affected_posts": [
         {
+          "article_label": "WriteToThem",
+          "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+          "title": "Data centres: three ways to have your say, and two close this week",
+          "url": "https://southallstories.uk/2026/12/20/data-centres-three-ways-to/"
+        }
+      ],
+      "checked_at": 1798559610,
+      "destination_title": "WriteToThem",
+      "domain": "writetothem.com",
+      "failure_streak": 0,
+      "health": "healthy",
+      "http_status": 200,
+      "new_problem": false,
+      "recommendation": "No action needed.",
+      "repeat_failure": false,
+      "resolved_url": "https://www.writetothem.com/",
+      "url": "https://www.writetothem.com/"
+    },
+    {
+      "actionable": false,
+      "affected_posts": [
+        {
           "article_label": "tackle youth violence in Southall",
           "path": "posts/2026/02/13/bangarang-pirate-pete-and-the.md",
           "title": "Bangarang! Pirate Pete and the Lost Bin Collections of Southall",
@@ -14684,8 +15526,8 @@
       "url": "https://youngealingfoundation.org.uk/images/downloads/ealing/TACKLING-YOUTH-VIOLENCE-IN-SNG-22-1.pdf"
     }
   ],
-  "new_problem_count": 8,
-  "problem_count": 38,
+  "new_problem_count": 1,
+  "problem_count": 39,
   "resolved_since_last_check": [],
   "resolved_since_last_check_count": 0
 }

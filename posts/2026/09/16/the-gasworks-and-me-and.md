@@ -11,6 +11,7 @@ categories:
 - Personal
 - Updates
 url: /2026/09/16/the-gasworks-and-me-and/
+summary: What has Southall Gasworks got to do with what's happening to Southall today? And why do I keep banging on about it?
 ---
 <img src="https://southallstories.uk/uploads/2026/screenshot-20260130-191937.png" alt="" hidden aria-hidden="true" data-microblog-preview="true">
 

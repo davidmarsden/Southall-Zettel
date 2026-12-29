@@ -11,6 +11,7 @@ categories:
 - 'Community '
 - 'Commentary '
 url: /2026/09/26/bingo-ealing-tells-the-truth/
+summary: What happens to Southall when the Ealing Council's Head of Community Safety intervenes in planning applications?
 ---
 <img src="https://southallstories.uk/uploads/2026/file-000000006a7081f4b1ac975d1af1c1ac.png" alt="" hidden aria-hidden="true" data-microblog-preview="true">
 

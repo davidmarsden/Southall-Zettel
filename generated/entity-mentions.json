@@ -123,6 +123,22 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Around Ealing"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Around Ealing"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
     }
   ],
   "bassam-mahfouz": [
@@ -150,6 +166,23 @@
       ],
       "path": "posts/2026/04/30/when-is-a-hustings-not.md",
       "title": "When is a Hustings not a Hustings?"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Bassam Mahfouz"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Bassam Mahfouz",
+        "Bassam Mahfouz AM"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "beaconsfield-road": [
@@ -526,6 +559,33 @@
       ],
       "path": "posts/2026/12/11/the-bridge-to-nowhere.md",
       "title": "The Bridge to Nowhere"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Berkeley Group",
+        "Berkeley"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Berkeley Group",
+        "Berkeley"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Berkeley Group",
+        "Berkeley"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
     }
   ],
   "blair-peach": [
@@ -892,6 +952,14 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Conal Urquhart"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
     }
   ],
   "conservative-party": [
@@ -952,6 +1020,14 @@
       ],
       "path": "posts/2026/05/09/liftoff-ealing-elections-special.md",
       "title": "Lift-Off! Ealing Elections Special "
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Conservatives"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "craig-smith": [
@@ -1048,6 +1124,14 @@
       ],
       "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
       "title": "Scary Monsters, part 1: They Wrote It Down"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "David Marsden"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "defra": [
@@ -1191,6 +1275,22 @@
       ],
       "path": "posts/2026/11/21/rise-in-southall-whats-the.md",
       "title": "RISE in Southall: What's the Evidence?"
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Dormers Wells"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Dormers Wells"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "dr-john-freeman": [
@@ -1847,6 +1947,78 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
+    },
+    {
+      "date": "2026-12-20T13:17:07+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/20/ealings-local-plan-one-day.md",
+      "title": "Ealing's Local Plan: one day left to have your say"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-23T07:30:00+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "title": "Ealing admits its RISE explanation 'could still be misleading'"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Ealing"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "ealing-common": [
@@ -2487,6 +2659,70 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-23T07:30:00+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "title": "Ealing admits its RISE explanation 'could still be misleading'"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Ealing Council"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "ealing-council-pension-fund-panel": [
@@ -2833,6 +3069,22 @@
       ],
       "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
       "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Ealing Labour"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Ealing Labour"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "ealing-news": [
@@ -2867,6 +3119,14 @@
       ],
       "path": "posts/2026/05/06/it-takes-two-to-tango.md",
       "title": "It Takes Two to Tango"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Ealing News"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
     }
   ],
   "ealing-southall-constituency": [
@@ -2909,6 +3169,14 @@
       ],
       "path": "posts/2026/12/11/the-bridge-to-nowhere.md",
       "title": "The Bridge to Nowhere"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Ealing Southall"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "east-acton": [
@@ -3174,6 +3442,14 @@
       ],
       "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
       "title": "What the gasworks air monitoring shows: preliminary findings"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "FM Conway"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
     }
   ],
   "greater-london-authority": [
@@ -3241,6 +3517,30 @@
       ],
       "path": "posts/2026/12/11/the-bridge-to-nowhere.md",
       "title": "The Bridge to Nowhere"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "GLA"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "GLA"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "GLA"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "green-party": [
@@ -3398,6 +3698,14 @@
       ],
       "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
       "title": "What wasn't asked: Peter Mason's easy hour"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Henry Construction"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
     }
   ],
   "high-court": [
@@ -3568,6 +3876,14 @@
       ],
       "path": "posts/2026/05/07/the-man-in-the-middle.md",
       "title": "The Man in the Middle"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Jags Sanghera"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "jasbir-kaur-anand": [
@@ -3758,6 +4074,15 @@
       ],
       "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
       "title": "Scary Monsters, part 2: Who Was Asked"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "John Martin",
+        "Cllr John Martin"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "johnson-street": [
@@ -4145,6 +4470,14 @@
       ],
       "path": "posts/2026/12/11/the-bridge-to-nowhere.md",
       "title": "The Bridge to Nowhere"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Labour Party"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "labour-party-national-executive-committee": [
@@ -4201,6 +4534,14 @@
       ],
       "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
       "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Lady Margaret"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
     }
   ],
   "lager-can": [
@@ -4389,6 +4730,30 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-20T13:39:55+00:00",
+      "matched_aliases": [
+        "London Assembly"
+      ],
+      "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+      "title": "Data centres: three ways to have your say, and two close this week"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "London Assembly"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "London Assembly"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "london-forum": [
@@ -4461,6 +4826,14 @@
       ],
       "path": "posts/2026/11/21/rise-in-southall-whats-the.md",
       "title": "RISE in Southall: What's the Evidence?"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Metropolitan Police"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "minet-park": [
@@ -4670,6 +5043,23 @@
       ],
       "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
       "title": "Scary Monsters, part 2: Who Was Asked"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Norwood Green"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Norwood Green",
+        "Norwood Green ward"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "norwood-road": [
@@ -5082,6 +5472,40 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Peter Mason"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "Peter Mason"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Peter Mason"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Peter Mason",
+        "Cllr Peter Mason",
+        "Councillor Peter Mason"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "private-eye": [
@@ -5512,6 +5936,46 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "South Road"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "South Road"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "South Road"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "South Road"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "South Road"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "southall": [
@@ -6162,6 +6626,86 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
+    },
+    {
+      "date": "2026-12-20T13:39:55+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+      "title": "Data centres: three ways to have your say, and two close this week"
+    },
+    {
+      "date": "2026-12-20T13:17:07+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/20/ealings-local-plan-one-day.md",
+      "title": "Ealing's Local Plan: one day left to have your say"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-23T07:30:00+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "title": "Ealing admits its RISE explanation 'could still be misleading'"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Southall"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "southall-air-quality-focus-area": [
@@ -6301,6 +6845,22 @@
       ],
       "path": "posts/2026/12/03/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 30 November"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Southall Broadway"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Southall Broadway"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "southall-community-alliance": [
@@ -6377,6 +6937,14 @@
       ],
       "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
       "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Southall Community Alliance"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "southall-gasworks": [
@@ -6862,6 +7430,46 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "Southall Gasworks",
+        "Green Quarter",
+        "Gasworks"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
+    },
+    {
+      "date": "2026-12-20T13:17:07+00:00",
+      "matched_aliases": [
+        "Gasworks"
+      ],
+      "path": "posts/2026/12/20/ealings-local-plan-one-day.md",
+      "title": "Ealing's Local Plan: one day left to have your say"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Southall Gasworks",
+        "The Green Quarter",
+        "Green Quarter",
+        "Gasworks"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "The Green Quarter",
+        "Green Quarter",
+        "old Gasworks",
+        "Gasworks"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
     }
   ],
   "southall-green": [
@@ -7130,6 +7738,30 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-16T19:12:07+00:00",
+      "matched_aliases": [
+        "Southall Green"
+      ],
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "title": "On The Buses"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Southall Green"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "Southall Green"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
     }
   ],
   "southall-market": [
@@ -7164,6 +7796,14 @@
       ],
       "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
       "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Southall Market"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
     }
   ],
   "southall-market-car-park": [
@@ -7198,6 +7838,14 @@
       ],
       "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
       "title": "Sex, Drugs and the Private Rented Sector"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "matched_aliases": [
+        "Southall Market Car Park"
+      ],
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out"
     }
   ],
   "southall-town-hall": [
@@ -7272,6 +7920,38 @@
       ],
       "path": "posts/2026/12/03/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 30 November"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "matched_aliases": [
+        "Southall Town Hall"
+      ],
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 21 December"
+    },
+    {
+      "date": "2026-12-23T07:30:00+00:00",
+      "matched_aliases": [
+        "Southall Town Hall"
+      ],
+      "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "title": "Ealing admits its RISE explanation 'could still be misleading'"
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "Southall Town Hall"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "matched_aliases": [
+        "Southall Town Hall"
+      ],
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "title": "Nothing To See Here. Move Along Please."
     }
   ],
   "southall-town-team": [
@@ -7584,6 +8264,22 @@
       ],
       "path": "posts/2026/12/14/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 14 December"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "matched_aliases": [
+        "The Green"
+      ],
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "title": "The Twelve Days of Christmas "
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "matched_aliases": [
+        "The Green"
+      ],
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "title": "This week in Southall: the Briefing, 28 December"
     }
   ],
   "tony-blair": [
@@ -7895,6 +8591,14 @@
       ],
       "path": "posts/2026/12/07/this-week-in-southall-the.md",
       "title": "This week in Southall: the Briefing, 7 December"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "matched_aliases": [
+        "West London"
+      ],
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "title": "Scary Monsters, part 3: Screened Out"
     }
   ],
   "western-road": [

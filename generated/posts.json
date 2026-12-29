@@ -1267,10 +1267,10 @@
   },
   {
     "path": "posts/2024/12/28/developers-if-you-really-want.md",
-    "sha256": "c605b5c2327e8dd03736f5797c90a86608407691b89d2c66a5c6aed52f3913f1",
+    "sha256": "4912658b9133980c90b1ad48a815e97f6be2d33ef2bb46bedf69b5e382ef2a8e",
     "post_id": 6058025,
     "title": "Developers, if you Really Want to Help",
-    "summary": null,
+    "summary": "A resident's response to developers proposing a massive data centre in Southall challenges them to address the community's real needs: thousands of trees, housing for the homeless, rehab facilities, youth clubs, and infrastructure that actually serves people rather than profit. Concerns are raised about the potential negative impacts of a proposed data centre in Southall, including environmental health, power capacity issues, and a lack of community support initiatives.",
     "date": "2024-12-28T15:48:00+00:00",
     "lastmod": null,
     "url": "/2024/12/28/developers-if-you-really-want/",
@@ -3524,10 +3524,10 @@
   },
   {
     "path": "posts/2026/09/15/holding-the-line.md",
-    "sha256": "cc3b1bab2f2b939de3feaf7bb58c092557fde533db53ac79c39fdaf9be762c1a",
+    "sha256": "a17ac86759d3213479a6d28b50d0e4e5abc6ccbc1e761817bad30770723ff575",
     "post_id": 6018460,
     "title": "Holding The Line",
-    "summary": null,
+    "summary": "Keeping cool during the heatwaves, and how to keep digging without burning out.",
     "date": "2026-09-15T21:42:12+00:00",
     "lastmod": null,
     "url": "/2026/09/15/holding-the-line/",
@@ -3588,10 +3588,10 @@
   },
   {
     "path": "posts/2026/09/16/the-gasworks-and-me-and.md",
-    "sha256": "0bebac43f59ebec8b7b2ff4214f4dcf1c8a81de1fb8c1f21a73dbdc6890d79a7",
+    "sha256": "499d0c0fc0ab2ef3becb3cd509267b00d2b476d200d3b6bc51a82eaeb9303c48",
     "post_id": 6018683,
     "title": "The Gasworks and Me (and You)",
-    "summary": null,
+    "summary": "What has Southall Gasworks got to do with what's happening to Southall today? And why do I keep banging on about it?",
     "date": "2026-09-16T13:47:09+00:00",
     "lastmod": null,
     "url": "/2026/09/16/the-gasworks-and-me-and/",
@@ -3618,10 +3618,10 @@
   },
   {
     "path": "posts/2026/09/21/we-can-remember-it-for.md",
-    "sha256": "f36b0a27760a3ca372ceec9271b205d7596abd63672c40107552dfe24489d6a9",
+    "sha256": "3d8c0bda923923376926d4c70dd165c7f9b168c0ab0e9b3e006fa5a639abd2c1",
     "post_id": 6028520,
     "title": "We Can Remember It for You Wholesale",
-    "summary": null,
+    "summary": "Or we could build a civic record that belongs to the people who made it.",
     "date": "2026-09-21T21:40:41+00:00",
     "lastmod": null,
     "url": "/2026/09/21/we-can-remember-it-for/",
@@ -3661,10 +3661,10 @@
   },
   {
     "path": "posts/2026/09/26/bingo-ealing-tells-the-truth.md",
-    "sha256": "fedc408215b4caa3552efbb10863e9eae0a78551d92887e0a29f2feb21ca1df0",
+    "sha256": "8bc495eee7394fe64dc0ccfe5d757aec82a4ce5ab3b35db405ff8a2f96aecd81",
     "post_id": 6033362,
     "title": "Bingo! Ealing Tells the Truth About Southall",
-    "summary": null,
+    "summary": "What happens to Southall when the Ealing Council's Head of Community Safety intervenes in planning applications?",
     "date": "2026-09-26T12:23:49+00:00",
     "lastmod": null,
     "url": "/2026/09/26/bingo-ealing-tells-the-truth/",
@@ -3707,10 +3707,10 @@
   },
   {
     "path": "posts/2026/10/16/rise-at-southall-town-hall.md",
-    "sha256": "3910aacf96d5e4fed6c7a853ae2b976522e45c46a6e49baff7a337f997a879ff",
+    "sha256": "bedbd5ab98215a569b3a51e3b9efc24e9be77e3000bd890c5801cb8154846506",
     "post_id": 6047968,
     "title": "RISE at Southall Town Hall: \"No Recorded Information Held\"",
-    "summary": null,
+    "summary": "Ealing Council claims to have consulted and assessed the equality impacts of relocating its drug and alcohol treatment service to Southall Town Hall, but has no records to substantiate these assertions.",
     "date": "2026-10-16T19:36:50+00:00",
     "lastmod": null,
     "url": "/2026/10/16/rise-at-southall-town-hall/",
@@ -3739,10 +3739,10 @@
   },
   {
     "path": "posts/2026/10/17/what-the-gasworks-air-monitoring.md",
-    "sha256": "152fa767c351dd1ccfc4274380cc7291e80086a47439103360854a374da1ee76",
+    "sha256": "d54a6bdc0d4a8596e5138f0fc3d0903d12819d583ad2d905e2d37ff0ad620cd3",
     "post_id": 6048996,
     "title": "What the gasworks air monitoring shows: preliminary findings",
-    "summary": null,
+    "summary": "Seven years after the data was released, I've turned the developer's own 2018-19 air monitoring around Southall Gasworks into the only independently checked dataset: the findings confirm what we always knew.",
     "date": "2026-10-17T18:00:43+00:00",
     "lastmod": null,
     "url": "/2026/10/17/what-the-gasworks-air-monitoring/",
@@ -3772,10 +3772,10 @@
   },
   {
     "path": "posts/2026/11/20/the-ten-thousand-people-ealing.md",
-    "sha256": "02a5e4cd991c865cd455f78b6941c8b57ee7aa64139882d67ed51e72fa6ed4d0",
+    "sha256": "0884d9180b65ad683512b2b80024958c3315fc73f209f9275889d501b0dfe633",
     "post_id": 6076631,
     "title": "The Ten Thousand People Ealing Forgot",
-    "summary": null,
+    "summary": "Introducing a new data page on the What Happened to Southall? report, and the official estimates that said Southall hadn't grown in a decade, just as the council 'reset' it.",
     "date": "2026-11-20T23:18:27+00:00",
     "lastmod": null,
     "url": "/2026/11/20/the-ten-thousand-people-ealing/",
@@ -3821,10 +3821,10 @@
   },
   {
     "path": "posts/2026/11/21/rise-in-southall-whats-the.md",
-    "sha256": "5284e184ca88e722fa3b243185a30be7105bedc07f75a2b847b583d6102c0ece",
+    "sha256": "e94ec6191762a1e341b88e07a66bd256d241471230c2899a875025a2f1b84a7a",
     "post_id": 6077733,
     "title": "RISE in Southall: What's the Evidence?",
-    "summary": null,
+    "summary": "Ealing says it considered the risks but has \"no evidence\" that it did so.",
     "date": "2026-11-21T23:29:48+00:00",
     "lastmod": null,
     "url": "/2026/11/21/rise-in-southall-whats-the/",
@@ -3849,6 +3849,7 @@
       "https://southallstories.uk/uploads/2026/pxl-20220409-094145220.mp2.jpg",
       "https://www.ealing.news/news/southall-residents-plan-protest-over-ealing-rise-relocation/",
       "https://www.nwlondoner.co.uk/news/23092026-southall-residents-organise-second-protest-outside-drug-rehab-facility",
+      "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden",
       "https://x.com/deirdrecostigan/status/2087911647406891014"
     ],
     "outbound_domains": [
@@ -3856,6 +3857,7 @@
       "ealing.news",
       "nwlondoner.co.uk",
       "southallstories.uk",
+      "whatdotheyknow.com",
       "x.com"
     ],
     "images": [],
@@ -3863,10 +3865,10 @@
   },
   {
     "path": "posts/2026/11/21/scary-monsters-part-they-wrote.md",
-    "sha256": "c395c72af2dd8c03f454df272497069ffb2b0bb31a5cda9362b725f54986887b",
+    "sha256": "358185a7b67c4b05c76f9b8d1f3829533b94fd756166ac869c8f8fefcae8e447",
     "post_id": 6077173,
     "title": "Scary Monsters, part 1: They Wrote It Down",
-    "summary": null,
+    "summary": "Southall’s data-centre approvals proceeded without health assessments, despite severe local health inequalities and concerns about diesel-generator pollution.",
     "date": "2026-11-21T10:27:30+00:00",
     "lastmod": null,
     "url": "/2026/11/21/scary-monsters-part-they-wrote/",
@@ -3910,10 +3912,10 @@
   },
   {
     "path": "posts/2026/11/22/lost-in-transcription.md",
-    "sha256": "0b4b90e85ae0c32a43e654b903e3402b51d6fff260e1318c39abf623c75e0bff",
+    "sha256": "75a78c756a22ccec6b65b55626274228e02b6c582ada50f1727d3ddadb696e77",
     "post_id": 6078442,
     "title": "Lost in Transcription",
-    "summary": null,
+    "summary": "Ealing admits £70m error in planning minutes, denies using YouTube transcript",
     "date": "2026-11-22T13:24:08+00:00",
     "lastmod": null,
     "url": "/2026/11/22/lost-in-transcription/",
@@ -3944,10 +3946,10 @@
   },
   {
     "path": "posts/2026/12/03/scary-monsters-part-who-was.md",
-    "sha256": "1c3b24faf5727f6752eb7887e578ac8d5f52d21253fe15df801f307dff470fd0",
+    "sha256": "db80dde1d33e3f9afc185547f2c73d1acffe2d754fa95045a7f62160641bb0ba",
     "post_id": 6083251,
     "title": "Scary Monsters, part 2: Who Was Asked",
-    "summary": null,
+    "summary": "The second of three pieces on Southall's two hyperscale data centres. Part 1 was about health. This one is about consultation. Part 3 is about how the schemes escaped assessment.",
     "date": "2026-12-03T20:12:43+00:00",
     "lastmod": null,
     "url": "/2026/12/03/scary-monsters-part-who-was/",
@@ -3994,10 +3996,10 @@
   },
   {
     "path": "posts/2026/12/03/this-week-in-southall-the.md",
-    "sha256": "b4b9b9a3ef684c10eb3791201bcccdde7ee39fba16ca777ed17b745bd48c81ee",
+    "sha256": "83d58512b9e3862074a9beef838571f331704b0c7fb0a565f3cad2f843d9ac83",
     "post_id": 6088730,
     "title": "This week in Southall: the Briefing, 30 November",
-    "summary": null,
+    "summary": "Southall’s latest news includes a landlord fined £175,000 for illegal housing, a zombie knife seizure, and ongoing questions about the relocation of a drug and alcohol service.",
     "date": "2026-12-03T15:49:08+00:00",
     "lastmod": null,
     "url": "/2026/12/03/this-week-in-southall-the/",
@@ -4032,10 +4034,10 @@
   },
   {
     "path": "posts/2026/12/04/sex-drugs-and-the-private.md",
-    "sha256": "6ec1a8ea1e9a2784b40a3dcd6afbbac86fdc322c266c76aef07900581dff9677",
+    "sha256": "80c597ff4a3f132835056acd89149c65e37f7cefb79c3bdf271ae164cb08a012",
     "post_id": 6090026,
     "title": "Sex, Drugs and the Private Rented Sector",
-    "summary": null,
+    "summary": "Ealing’s rebranded investor-led housing strategy has attracted development but failed to deliver affordable, secure homes, leaving Southall residents with rising rents, overcrowding and stalled projects.",
     "date": "2026-12-04T19:24:32+00:00",
     "lastmod": null,
     "url": "/2026/12/04/sex-drugs-and-the-private/",
@@ -4091,10 +4093,10 @@
   },
   {
     "path": "posts/2026/12/06/what-wasnt-asked-peter-masons.md",
-    "sha256": "27f1d88778cb4b6f8b2190e2f566ffcbcd321cfab1dba2c575e20a118d0d5539",
+    "sha256": "6c2a8418640bca2dd65b160c94f4a0736704bbbbef678bb92b309a4a293faaca",
     "post_id": 6096037,
     "title": "What wasn't asked: Peter Mason's easy hour",
-    "summary": null,
+    "summary": "The leader of Ealing Council spent an hour on the record with The View from W5. Here are his claims, what the record shows, and the questions nobody put to him.",
     "date": "2026-12-06T23:12:35+00:00",
     "lastmod": null,
     "url": "/2026/12/06/what-wasnt-asked-peter-masons/",
@@ -4106,8 +4108,6 @@
       "https://creativecommons.org/licenses/by/2.5/",
       "https://data.southallstories.uk/air-monitoring-2018-19/",
       "https://data.southallstories.uk/told-and-recorded/",
-      "https://southallstories.uk/uploads/2026/chart-affordable-homes-750.png",
-      "https://southallstories.uk/uploads/2026/graphic-southall-job-promises.png",
       "https://southallstories.uk/uploads/2026/mason-homes-numbers.png",
       "https://southallstories.uk/uploads/2026/mason-refusal-letters.png",
       "https://southallstories.uk/uploads/2026/perceval-house-bw.jpg",
@@ -4148,10 +4148,10 @@
   },
   {
     "path": "posts/2026/12/07/this-week-in-southall-the.md",
-    "sha256": "27f93a751b459e046a0ebb79fbd742a5ddca72c15fa4f9d2f397b464199fadf1",
+    "sha256": "a2e1e91d5d04a321f8e040f293c5526201fa9c716afe7eba584835d0483598fe",
     "post_id": 6096368,
     "title": "This week in Southall: the Briefing, 7 December",
-    "summary": null,
+    "summary": "Southall’s latest briefing covers approved data centres, Christmas tree disposal, housing and hospital updates, and other local news and opportunities.",
     "date": "2026-12-07T13:51:37+00:00",
     "lastmod": null,
     "url": "/2026/12/07/this-week-in-southall-the/",
@@ -4189,10 +4189,10 @@
   },
   {
     "path": "posts/2026/12/11/the-bridge-to-nowhere.md",
-    "sha256": "a57b30bddb2eab1c424d835a8b0032a4f41a0502cce1a7be5ce1a286bc15956b",
+    "sha256": "25cb90f696ac5fc582eb8d44a20d8299a362f3a18c31cc03578814eab93c2151",
     "post_id": 6101843,
     "title": "The Bridge to Nowhere",
-    "summary": null,
+    "summary": "Widening South Road bridge was a condition of building on the gasworks — in part to give it a bus lane. Instead it goes down to one lane each way, and from Sunday seven bus routes come off it and Southall Station loses its buses for three months.",
     "date": "2026-12-11T21:56:42+00:00",
     "lastmod": null,
     "url": "/2026/12/11/the-bridge-to-nowhere/",
@@ -4236,10 +4236,10 @@
   },
   {
     "path": "posts/2026/12/14/this-week-in-southall-the.md",
-    "sha256": "6d89a6dcf019a3f61404e4e6ec05ded542da3ec3402b013e7f09e54a5250c200",
+    "sha256": "5aeeaa5244a634048d1307f3f5b6772467a752302afc01b84993e5d089d1ef05",
     "post_id": 6108488,
     "title": "This week in Southall: the Briefing, 14 December",
-    "summary": null,
+    "summary": "Southall and Ealing updates cover infrastructure, housing, food safety, public health, local campaigns, and the writer’s recent reporting.",
     "date": "2026-12-14T09:29:58+00:00",
     "lastmod": null,
     "url": "/2026/12/14/this-week-in-southall-the/",
@@ -4277,6 +4277,368 @@
       "london.gov.uk",
       "southallstories.uk",
       "visitsouthall.co.uk"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/16/on-the-buses.md",
+    "sha256": "9485534959eca56a0184ccc0141b5773bac8392a5bd4efcc99c1582fa0e1e112",
+    "post_id": 6112447,
+    "title": "On The Buses",
+    "summary": "TfL says it was \"advised of a three month closure\" of South Road bridge. The bridge is open. The buses are not: seven routes have gone, Southall Station has none, and the E5's replacement comes once an hour and stops at 7.25pm.",
+    "date": "2026-12-16T19:12:07+00:00",
+    "lastmod": null,
+    "url": "/2026/12/16/on-the-buses/",
+    "guid": null,
+    "categories": [
+      "Investigations",
+      "Commentary",
+      "BREAKING NEWS"
+    ],
+    "outbound_links": [
+      "https://bustimes.org/services/e5s-southall-toplocks-estate-southall-the-green",
+      "https://southallstories.uk/2026/12/11/the-bridge-to-nowhere/",
+      "https://southallstories.uk/uploads/2026/pxl-20261214-1232436932.jpg",
+      "https://southallstories.uk/uploads/2026/pxl-20261214-123413418.mp2.jpg",
+      "https://www.ealing.news/news/southall-bus-diversions-spark-anger-and-demands-for-answers/"
+    ],
+    "outbound_domains": [
+      "bustimes.org",
+      "ealing.news",
+      "southallstories.uk"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+    "sha256": "c48aa31a84a1ba44f20f33fe83758c9350b399542414b37d5d0ef3cf2074fb42",
+    "post_id": 6113119,
+    "title": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+    "summary": "In the second half of his interview with The View from W5, Peter Mason called the Walpole Park theatre a speculative bid, said Victoria Hall was settled and said Gunnersbury Park had healthy reserves. The council's own papers say otherwise.",
+    "date": "2026-12-17T16:52:41+00:00",
+    "lastmod": null,
+    "url": "/2026/12/17/what-wasnt-asked-part-on/",
+    "guid": null,
+    "categories": [
+      "Local Democracy",
+      "Features",
+      "Accountability"
+    ],
+    "outbound_links": [
+      "https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf",
+      "https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf",
+      "https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf",
+      "https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf",
+      "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931",
+      "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5071201/full-print",
+      "https://southallstories.uk/2026/12/06/what-wasnt-asked-peter-masons/",
+      "https://southallstories.uk/uploads/2026/mason-part2-factcheck.png",
+      "https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two",
+      "https://www.ealing.gov.uk/download/downloads/id/19889/ealings_economy_after_6pm.pdf",
+      "https://www.ealing.gov.uk/download/downloads/id/21149/barriers_to_delivery_and_action_plan.pdf",
+      "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf",
+      "https://www.ealing.news/arts-culture/lib-dems-challenge-labour-run-ealing-council-over-walpole-park-theatre-consultation/"
+    ],
+    "outbound_domains": [
+      "ealing.gov.uk",
+      "ealing.moderngov.co.uk",
+      "ealing.news",
+      "questions-statements.parliament.uk",
+      "register-of-charities.charitycommission.gov.uk",
+      "southallstories.uk",
+      "theviewfromw5.substack.com"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+    "sha256": "d1277f0f84e7d4ef5159117f999b7eb1e1520d73ba0915e4d1506de8d13726f8",
+    "post_id": 6116130,
+    "title": "Scary Monsters, part 3: Screened Out",
+    "summary": "Ealing let CyrusOne's 86-generator data centre on the old Honey Monster site skip a full environmental assessment, and no one, in either borough, has added up the 478 standby generators approved or planned around Southall and Hayes.",
+    "date": "2026-12-18T20:42:12+00:00",
+    "lastmod": null,
+    "url": "/2026/12/18/scary-monsters-part-screened-out/",
+    "guid": null,
+    "categories": [
+      "Campaigns",
+      "Environment",
+      "Research"
+    ],
+    "outbound_links": [
+      "https://data.southallstories.uk/data-centres/",
+      "https://southallstories.uk/2026/11/21/scary-monsters-part-they-wrote/",
+      "https://southallstories.uk/2026/12/03/scary-monsters-part-who-was/",
+      "https://southallstories.uk/uploads/2026/scary-monsters-cyrusone-render-cinema-screen.jpg",
+      "https://southallstories.uk/uploads/2026/scary-monsters-ealing-objected-timeline.png",
+      "https://www.crowdjustice.com/case/datacentre-challenge/",
+      "https://www.globalactionplan.org.uk/latest/news/landmark-data-centre-case-sets-precedent-for-binding-environmental-protections"
+    ],
+    "outbound_domains": [
+      "crowdjustice.com",
+      "data.southallstories.uk",
+      "globalactionplan.org.uk",
+      "southallstories.uk"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+    "sha256": "7bc0fa581a3a89e0d249d4929d845d00e483ea2236a4350283d971932d629a5d",
+    "post_id": 6117119,
+    "title": "Data centres: three ways to have your say, and two close this week",
+    "summary": "Residents can submit first-hand views on Southall’s planned data centres to a Commons committee, the London Assembly, and a government consultation, each with its own deadline.",
+    "date": "2026-12-20T13:39:55+00:00",
+    "lastmod": null,
+    "url": "/2026/12/20/data-centres-three-ways-to/",
+    "guid": null,
+    "categories": [
+      "Environment",
+      "Community",
+      "Health",
+      "Pollution"
+    ],
+    "outbound_links": [
+      "https://committees.parliament.uk/work/10161/",
+      "https://data.southallstories.uk/data-centres/",
+      "https://southallstories.uk/2026/12/18/scary-monsters-part-screened-out/",
+      "https://southallstories.uk/uploads/2026/data-centres-have-your-say-deadlines.png",
+      "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
+      "https://www.london.gov.uk/sites/default/files/2026-11/call%20for%20evidence%20data%20centres%20final.pdf#page=2",
+      "https://www.writetothem.com/"
+    ],
+    "outbound_domains": [
+      "committees.parliament.uk",
+      "data.southallstories.uk",
+      "gov.uk",
+      "london.gov.uk",
+      "southallstories.uk",
+      "writetothem.com"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/20/ealings-local-plan-one-day.md",
+    "sha256": "5bbf8e8cefdd83e845d76799aaa0a9f878f820719f3e23ac0c24c588bb840ecf",
+    "post_id": 6117115,
+    "title": "Ealing's Local Plan: one day left to have your say",
+    "summary": "Residents have until 5pm on 21 December to comment on Ealing’s Local Plan changes, which could bring major housing growth to Southall without timely infrastructure improvements.",
+    "date": "2026-12-20T13:17:07+00:00",
+    "lastmod": null,
+    "url": "/2026/12/20/ealings-local-plan-one-day/",
+    "guid": null,
+    "categories": [
+      "Local Democracy",
+      "Community",
+      "Commentary",
+      "Housing"
+    ],
+    "outbound_links": [
+      "https://data.southallstories.uk/local-plan-modifications/",
+      "https://haveyoursay.ealing.gov.uk/en-GB/projects/local-plan-mm",
+      "https://southallstories.uk/uploads/2026/local-plan-deadline.png"
+    ],
+    "outbound_domains": [
+      "data.southallstories.uk",
+      "haveyoursay.ealing.gov.uk",
+      "southallstories.uk"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/21/this-week-in-southall-the.md",
+    "sha256": "9afead0ca81628baf2fc490157b93f67c411f94f844b467934afd0952bcd4862",
+    "post_id": 6117570,
+    "title": "This week in Southall: the Briefing, 21 December",
+    "summary": "Southall’s bridge disruption, local planning consultations, data-centre proposals and wider Ealing news dominate this week’s briefing.",
+    "date": "2026-12-21T13:18:38+00:00",
+    "lastmod": null,
+    "url": "/2026/12/21/this-week-in-southall-the/",
+    "guid": null,
+    "categories": [
+      "The Briefing"
+    ],
+    "outbound_links": [
+      "https://ealing.civiccommons.co.uk/",
+      "https://ealing.civiccommons.co.uk/briefing.html?town=Southall",
+      "https://haveyoursay.ealing.gov.uk/en-GB/projects/local-plan-mm",
+      "https://southallstories.uk/2026/11/20/the-ten-thousand-people-ealing/",
+      "https://southallstories.uk/2026/12/17/what-wasnt-asked-part-on/",
+      "https://southallstories.uk/2026/12/18/scary-monsters-part-screened-out/",
+      "https://southallstories.uk/2026/12/20/data-centres-three-ways-to/",
+      "https://southallstories.uk/2026/12/20/ealings-local-plan-one-day/",
+      "https://southallstories.uk/uploads/2026/pxl-20260824-0908035802.jpg",
+      "https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes",
+      "https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as",
+      "https://www.aroundealing.com/news/more-children-getting-the-best-start-in-life/",
+      "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period",
+      "https://www.ealing.news/news/ealing-council-announces-christmas-and-new-year-bin-collections/",
+      "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/",
+      "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres"
+    ],
+    "outbound_domains": [
+      "aroundealing.com",
+      "ealing.civiccommons.co.uk",
+      "ealing.gov.uk",
+      "ealing.news",
+      "gov.uk",
+      "haveyoursay.ealing.gov.uk",
+      "southallstories.uk",
+      "theviewfromw5.substack.com",
+      "thisisealing.substack.com"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+    "sha256": "accae1455d681f8b8b9ba6d6c6e1305fb04c27d51cb4be6db0e920fc31c584d7",
+    "post_id": 6119195,
+    "title": "Ealing admits its RISE explanation 'could still be misleading'",
+    "summary": "The council told residents it drew on 'more recent evidence and insights' when it chose Southall Town Hall for RISE. It now says it holds no record of them.",
+    "date": "2026-12-23T07:30:00+00:00",
+    "lastmod": null,
+    "url": "/2026/12/23/ealing-admits-its-rise-explanation/",
+    "guid": null,
+    "categories": [
+      "Local Democracy",
+      "Health",
+      "Accountability",
+      "BREAKING NEWS"
+    ],
+    "outbound_links": [
+      "https://southallstories.uk/2026/11/21/rise-in-southall-whats-the/",
+      "https://southallstories.uk/about/#contact",
+      "https://southallstories.uk/uploads/2026/06-could-still-be-misleading.png",
+      "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden"
+    ],
+    "outbound_domains": [
+      "southallstories.uk",
+      "whatdotheyknow.com"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+    "sha256": "8d3895828acd1bd233ca895bee0a284aa051e011b51a5ca750988f7e508bad43",
+    "post_id": 6120132,
+    "title": "The Twelve Days of Christmas ",
+    "summary": "Ealing Labour: the gift that keeps on giving. Seven bus routes gone, three missing until March, and four assurances that it wouldn't happen. A reimagined Christmas song.",
+    "date": "2026-12-24T12:27:18+00:00",
+    "lastmod": null,
+    "url": "/2026/12/24/the-twelve-days-of-christmas/",
+    "guid": null,
+    "categories": [
+      "Environment",
+      "Community",
+      "Commentary",
+      "Ealing Labour",
+      "Accountability",
+      "Updates"
+    ],
+    "outbound_links": [
+      "https://southallstories.uk/2026/04/24/first-they-came-for-the/",
+      "https://southallstories.uk/2026/12/11/the-bridge-to-nowhere/",
+      "https://southallstories.uk/2026/12/16/on-the-buses/",
+      "https://southallstories.uk/uploads/2026/pxl-20261214-1232436932.jpg",
+      "https://www.ealing.gov.uk/download/downloads/id/21286/ealing_lane_rental_network_schedule_of_roads.pdf#page=4",
+      "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/",
+      "https://www.facebook.com/share/p/1DzSYAwNF2/",
+      "https://www.gov.uk/government/publications/hope-for-britain",
+      "https://www.independent.co.uk/news/uk/home-news/andy-burnham-prime-minister-conservatives-government-b3105838.html",
+      "https://www.linkedin.com/in/jags-sanghera-04722153",
+      "https://x.com/DvdMrsdn/status/519780067925180416",
+      "https://x.com/deirdrecostigan/status/2134698440278028724/video/1?s=19"
+    ],
+    "outbound_domains": [
+      "ealing.gov.uk",
+      "ealing.news",
+      "facebook.com",
+      "gov.uk",
+      "independent.co.uk",
+      "linkedin.com",
+      "southallstories.uk",
+      "x.com"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/28/this-week-in-southall-the.md",
+    "sha256": "eac8e0530e824c5e9e164d66c6cffe3f33cdfb1e2bc59c47b34a918e8d934377",
+    "post_id": 6126778,
+    "title": "This week in Southall: the Briefing, 28 December",
+    "summary": "Southall’s roundup covers new affordable homes, prolonged bus disruptions, council transparency and housing rulings, alongside borough-wide updates on healthcare, parking and support services.",
+    "date": "2026-12-28T11:59:48+00:00",
+    "lastmod": null,
+    "url": "/2026/12/28/this-week-in-southall-the/",
+    "guid": null,
+    "categories": [
+      "The Briefing"
+    ],
+    "outbound_links": [
+      "https://ealing.civiccommons.co.uk/",
+      "https://ealing.civiccommons.co.uk/briefing.html?town=Southall",
+      "https://southallstories.uk/2026/12/23/ealing-admits-its-rise-explanation/",
+      "https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/",
+      "https://southallstories.uk/uploads/2026/153a5f73-image.jpg",
+      "https://tfl.gov.uk/bus/status/",
+      "https://www.aroundealing.com/news/at-least-for-today-theyre-all-right/",
+      "https://www.aroundealing.com/news/tribunal-backs-council-action/",
+      "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period",
+      "https://www.ealing.news/health-wellbeing/ealing-hospital-ae-patient-ratings-revealed-in-national-survey/",
+      "https://www.ealing.news/homes-property/andy-burnham-meets-residents-of-new-ealing-council-homes-in-southall/",
+      "https://www.ealing.news/news/acton-pupil-wins-ealing-council-christmas-card-competition/",
+      "https://www.ealing.news/news/ealing-council-introduces-new-vehicle-removal-service/"
+    ],
+    "outbound_domains": [
+      "aroundealing.com",
+      "ealing.civiccommons.co.uk",
+      "ealing.gov.uk",
+      "ealing.news",
+      "southallstories.uk",
+      "tfl.gov.uk"
+    ],
+    "images": [],
+    "videos": []
+  },
+  {
+    "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+    "sha256": "419b12c09423e1afc8ebcae2e8b65e71d9820d3ba3ca13b1fb2c187f21dbb708",
+    "post_id": 6114238,
+    "title": "Nothing To See Here. Move Along Please.",
+    "summary": "Ealing Council says it consulted the Metropolitan Police before moving RISE into Southall Town Hall. Neither can show any evidence that it did.",
+    "date": "2026-12-29T10:12:59+00:00",
+    "lastmod": null,
+    "url": "/2026/12/29/nothing-to-see-here-move/",
+    "guid": null,
+    "categories": [
+      "Investigations",
+      "Local Democracy",
+      "Community",
+      "Ealing Labour",
+      "Health",
+      "Accountability",
+      "Updates"
+    ],
+    "outbound_links": [
+      "https://data.southallstories.uk/rise-southall-town-hall/",
+      "https://data.southallstories.uk/what-happened-to-southall/#bingo",
+      "https://southallstories.uk/2026/09/26/bingo-ealing-tells-the-truth/",
+      "https://southallstories.uk/2026/11/21/rise-in-southall-whats-the/",
+      "https://southallstories.uk/2026/12/23/ealing-admits-its-rise-explanation/",
+      "https://southallstories.uk/uploads/2026/31f31584081b667b5f24a4b2.png"
+    ],
+    "outbound_domains": [
+      "data.southallstories.uk",
+      "southallstories.uk"
     ],
     "images": [],
     "videos": []

@@ -2,10 +2,10 @@
 
 Automated health checks for external links cited by the Southall Stories research corpus.
 
-- Checked/cached links: **649**
-- Actionable problems: **38**
-- Inconclusive automated checks: **84**
-- Newly degraded since the previous report: **8**
+- Checked/cached links: **684**
+- Actionable problems: **39**
+- Inconclusive automated checks: **96**
+- Newly degraded since the previous report: **1**
 - Resolved/de-escalated since the previous report: **0**
 - Ordinary redirects: **38**
 
@@ -129,6 +129,15 @@ For genuine link rot, Southall Stories can use Micro.blog’s archived-link feat
 - Appears in:
   - [Who Does Peter Mason Really Represent?](https://southallstories.uk/2026/05/07/who-does-peter-mason-really/) — anchor text: `personally voted to block Andy Burnham`
 
+### suspicious-redirect: Transport UK
+
+- Original: [https://bustimes.org/services/e5s-southall-toplocks-estate-southall-the-green](https://bustimes.org/services/e5s-southall-toplocks-estate-southall-the-green)
+- Current destination: [https://bustimes.org/operators/abellio-london](https://bustimes.org/operators/abellio-london)
+- HTTP: `200`
+- Action: Check the Micro.blog archived version; the live URL now appears to point at unrelated content.
+- Appears in:
+  - [On The Buses](https://southallstories.uk/2026/12/16/on-the-buses/) — anchor text: `Bus Times`
+
 ### suspicious-redirect: Lamp column electric vehicle charge points (EVCP) consultation | Lamp column electric vehicle charge points (EVCP) consultation | Ealing Council
 
 - Original: [https://www.ealing.gov.uk/info/201112/community_and_living/2916/ealing_race_equality_commission](https://www.ealing.gov.uk/info/201112/community_and_living/2916/ealing_race_equality_commission)
@@ -241,6 +250,7 @@ For genuine link rot, Southall Stories can use Micro.blog’s archived-link feat
   - [Bangarang! Pirate Pete and the Lost Bin Collections of Southall](https://southallstories.uk/2026/02/13/bangarang-pirate-pete-and-the/) — anchor text: `Jags Sanghera`
   - [Canvassing with Minni Dogra: A Councillor in All But Name](https://southallstories.uk/2026/04/23/canvassing-with-minni-dogra-a/) — anchor text: `Jags Sanghera`
   - [The Man in the Middle](https://southallstories.uk/2026/05/07/the-man-in-the-middle/) — anchor text: `Berkeley Group as Community Liaison Officer`
+  - [The Twelve Days of Christmas ](https://southallstories.uk/2026/12/24/the-twelve-days-of-christmas/) — anchor text: `his LinkedIn profile`
 
 ### unreachable: https://www.linkedin.com/in/peter-mason-5a377941
 
@@ -342,8 +352,10 @@ These links are retained for retry and do not trigger an alert or imply that the
 
 - **blocked** — [https://www.businesswire.com/news/home/20220324005891/en](https://www.businesswire.com/news/home/20220324005891/en) — HTTP 403; streak 2
 - **blocked** — [https://ccrjustice.org/Corporate-Capture](https://ccrjustice.org/Corporate-Capture) — HTTP 403; streak 14
+- **blocked** — [https://committees.parliament.uk/work/10161/](https://committees.parliament.uk/work/10161/) — HTTP 403; streak 1
 - **blocked** — [https://www.convertunits.com/molarmass/Benzene](https://www.convertunits.com/molarmass/Benzene) — HTTP 403; streak 1
 - **blocked** — [https://www.crowdjustice.com/case/cleanairforsouthallandhayes/](https://www.crowdjustice.com/case/cleanairforsouthallandhayes/) — HTTP 403; streak 1
+- **blocked** — [https://www.crowdjustice.com/case/datacentre-challenge/](https://www.crowdjustice.com/case/datacentre-challenge/) — HTTP 403; streak 1
 - **blocked** — [https://www.crowdjustice.com/case/save-ealings-childrens-centres/](https://www.crowdjustice.com/case/save-ealings-childrens-centres/) — HTTP 403; streak 1
 - **blocked** — [https://Ealing.moderngov.co.uk/ieDecisionDetails.aspx?Id=958&LLL=0](https://Ealing.moderngov.co.uk/ieDecisionDetails.aspx?Id=958&LLL=0) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/Data/Cabinet/201809111900/Agenda/South%20Road%20Bridge%20and%20Highway%20Widening%20Contract,%20Southall.pdf](https://ealing.moderngov.co.uk/Data/Cabinet/201809111900/Agenda/South%20Road%20Bridge%20and%20Highway%20Widening%20Contract,%20Southall.pdf) — HTTP 403; streak 1
@@ -351,6 +363,8 @@ These links are retained for retry and do not trigger an alert or imply that the
 - **blocked** — [https://ealing.moderngov.co.uk/Data/Southall%20Broadway%20Ward%20Forum/201607121900/Agenda/Southall%20Broadway%20ward%20forum%20notes%2012%20July%2016.pdf](https://ealing.moderngov.co.uk/Data/Southall%20Broadway%20Ward%20Forum/201607121900/Agenda/Southall%20Broadway%20ward%20forum%20notes%2012%20July%2016.pdf) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/documents/g6611/Public%20reports%20pack%20Tuesday%2015-Jul-2025%2019.00%20Council.pdf?T=10](https://ealing.moderngov.co.uk/documents/g6611/Public%20reports%20pack%20Tuesday%2015-Jul-2025%2019.00%20Council.pdf?T=10) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s11538/Drug%20alcohol%20services%20by%20entering%20into%20two%20new%20leases%20and%20refurbishments.pdf](https://ealing.moderngov.co.uk/documents/s11538/Drug%20alcohol%20services%20by%20entering%20into%20two%20new%20leases%20and%20refurbishments.pdf) — HTTP 403; streak 14
+- **blocked** — [https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf](https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf) — HTTP 403; streak 1
+- **blocked** — [https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf](https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf) — HTTP 403; streak 1
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s1725/Council%20Performance%20Year%20End%202021-22.pdf](https://ealing.moderngov.co.uk/documents/s1725/Council%20Performance%20Year%20End%202021-22.pdf) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s1726/Southall%20Reset.pdf](https://ealing.moderngov.co.uk/documents/s1726/Southall%20Reset.pdf) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s1728/Appendix%202%20Southall%20Planning%20Baseline%20Report.pdf](https://ealing.moderngov.co.uk/documents/s1728/Appendix%202%20Southall%20Planning%20Baseline%20Report.pdf) — HTTP 403; streak 14
@@ -363,6 +377,8 @@ These links are retained for retry and do not trigger an alert or imply that the
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s23017/Council%20Plan%20Performance%20Report%20Q2%20202526.pdf](https://ealing.moderngov.co.uk/documents/s23017/Council%20Plan%20Performance%20Report%20Q2%20202526.pdf) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s23226/4.2.%20Appendix%202%20-%20LBE%20Forvis%20Mazars%20ACR%202024-25.pdf](https://ealing.moderngov.co.uk/documents/s23226/4.2.%20Appendix%202%20-%20LBE%20Forvis%20Mazars%20ACR%202024-25.pdf) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/documents/s25605/Appendix%203%20-%20Consultation%20Results.pdf](https://ealing.moderngov.co.uk/documents/s25605/Appendix%203%20-%20Consultation%20Results.pdf) — HTTP 403; streak 12
+- **blocked** — [https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf](https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf) — HTTP 403; streak 1
+- **blocked** — [https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf](https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf) — HTTP 403; streak 1
 - **blocked** — [https://ealing.moderngov.co.uk/ieListDocuments.aspx?CId=186&MId=6893](https://ealing.moderngov.co.uk/ieListDocuments.aspx?CId=186&MId=6893) — HTTP 403; streak 4
 - **blocked** — [https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6661](https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6661) — HTTP 403; streak 14
 - **blocked** — [https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6839](https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6839) — HTTP 403; streak 4
@@ -402,17 +418,22 @@ These links are retained for retry and do not trigger an alert or imply that the
 - **blocked** — [https://www.police.uk/pu/your-area/metropolitan-police-service/southall-broadway/](https://www.police.uk/pu/your-area/metropolitan-police-service/southall-broadway/) — HTTP 403; streak 14
 - **blocked** — [https://www.police.uk/pu/your-area/metropolitan-police-service/southall-green/](https://www.police.uk/pu/your-area/metropolitan-police-service/southall-green/) — HTTP 403; streak 14
 - **blocked** — [https://www.police.uk/pu/your-area/metropolitan-police-service/walpole/](https://www.police.uk/pu/your-area/metropolitan-police-service/walpole/) — HTTP 403; streak 14
+- **blocked** — [https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931](https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931) — HTTP 403; streak 1
 - **blocked** — [https://www.reddit.com/r/Ealing/s/JD2n25UHIk](https://www.reddit.com/r/Ealing/s/JD2n25UHIk) — HTTP 403; streak 14
 - **blocked** — [https://www.researchgate.net/publication/308019398_The_first_one_wins_Distilling_the_primacy_effect](https://www.researchgate.net/publication/308019398_The_first_one_wins_Distilling_the_primacy_effect) — HTTP 403; streak 14
 - **blocked** — [https://researchinnovation.kingston.ac.uk/en/publications/the-poulson-affair-corruption-and-the-role-of-bankruptcy-law-publ-4/](https://researchinnovation.kingston.ac.uk/en/publications/the-poulson-affair-corruption-and-the-role-of-bankruptcy-law-publ-4/) — HTTP 403; streak 1
 - **blocked** — [https://resource.co/article/ealing-council-switch-co-mingled-collections-10222](https://resource.co/article/ealing-council-switch-co-mingled-collections-10222) — HTTP 403; streak 13
 - **blocked** — [https://www.royalalberthall.com/tickets/events/2025/ealing-together-harmony-in-diversity](https://www.royalalberthall.com/tickets/events/2025/ealing-together-harmony-in-diversity) — HTTP 403; streak 14
+- **blocked** — [https://tfl.gov.uk/bus/status/](https://tfl.gov.uk/bus/status/) — HTTP 403; streak 1
 - **blocked** — [https://www.theatlantic.com/international/archive/2019/12/british-jews-are-worried-jeremy-corbyn-and-labour-party/603259/](https://www.theatlantic.com/international/archive/2019/12/british-jews-are-worried-jeremy-corbyn-and-labour-party/603259/) — HTTP 403; streak 12
 - **blocked** — [https://theviewfromw5.substack.com/p/cyrusone-data-centre-southall-ealing](https://theviewfromw5.substack.com/p/cyrusone-data-centre-southall-ealing) — HTTP 403; streak 2
 - **blocked** — [https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target](https://theviewfromw5.substack.com/p/ealing-delivers-16-percent-of-its-affordable-homes-target) — HTTP 403; streak 4
+- **blocked** — [https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes](https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes) — HTTP 403; streak 1
 - **blocked** — [https://theviewfromw5.substack.com/p/ealing-major-increase-homelessness](https://theviewfromw5.substack.com/p/ealing-major-increase-homelessness) — HTTP 403; streak 4
 - **blocked** — [https://theviewfromw5.substack.com/p/how-ai-can-create-new-problems-for-ealing-residents](https://theviewfromw5.substack.com/p/how-ai-can-create-new-problems-for-ealing-residents) — HTTP 403; streak 2
+- **blocked** — [https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two](https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two) — HTTP 403; streak 1
 - **blocked** — [https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh](https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh) — HTTP 403; streak 2
+- **blocked** — [https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as](https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as) — HTTP 403; streak 1
 - **blocked** — [https://thisisealing.substack.com/p/southalls-data-centre-debate-energy](https://thisisealing.substack.com/p/southalls-data-centre-debate-energy) — HTTP 403; streak 2
 - **blocked** — [https://www.unwomen.org/en/news-stories/news/2025/05/un-women-estimates-over-28000-women-and-girls-killed-in-gaza-since-october-2023](https://www.unwomen.org/en/news-stories/news/2025/05/un-women-estimates-over-28000-women-and-girls-killed-in-gaza-since-october-2023) — HTTP 403; streak 14
 - **blocked** — [https://www.whatdotheyknow.com/body/ealing_borough_council](https://www.whatdotheyknow.com/body/ealing_borough_council) — HTTP 403; streak 2
@@ -421,6 +442,7 @@ These links are retained for retry and do not trigger an alert or imply that the
 - **blocked** — [https://www.whatdotheyknow.com/request/how_many_homes_have_been_complet/response/2002978/attach/5/FOI%20Internal%20Review%2022%200065%20FINAL.pdf](https://www.whatdotheyknow.com/request/how_many_homes_have_been_complet/response/2002978/attach/5/FOI%20Internal%20Review%2022%200065%20FINAL.pdf) — HTTP 403; streak 14
 - **blocked** — [https://www.whatdotheyknow.com/request/how_much_section_106_money_has_e/response/2061857/attach/5/EIR%20Internal%20Review%2022%200404%20FINAL.pdf?cookie_passthrough=1](https://www.whatdotheyknow.com/request/how_much_section_106_money_has_e/response/2061857/attach/5/EIR%20Internal%20Review%2022%200404%20FINAL.pdf?cookie_passthrough=1) — HTTP 403; streak 14
 - **blocked** — [https://www.whatdotheyknow.com/request/preparation_and_checking_of_the](https://www.whatdotheyknow.com/request/preparation_and_checking_of_the) — HTTP 403; streak 4
+- **blocked** — [https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden](https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden) — HTTP 403; streak 1
 - **blocked** — [https://www.whatdotheyknow.com/request/southall_rise_relocation_and_evi#incoming-3594559](https://www.whatdotheyknow.com/request/southall_rise_relocation_and_evi#incoming-3594559) — HTTP 403; streak 9
 - **blocked** — [https://www.whatdotheyknow.com/request_event/21000651](https://www.whatdotheyknow.com/request_event/21000651) — HTTP 403; streak 2
 - **unreachable** — [https://web.archive.org/web/20210505225051/http://www.ealing.gov.uk/news/article/1925/nearly_900_new_genuinely_affordable_homes_in_ealing_since_april_2018](https://web.archive.org/web/20210505225051/http://www.ealing.gov.uk/news/article/1925/nearly_900_new_genuinely_affordable_homes_in_ealing_since_april_2018) — no HTTP response; streak 1

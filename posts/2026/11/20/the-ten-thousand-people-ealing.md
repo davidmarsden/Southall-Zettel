@@ -14,6 +14,7 @@ categories:
 - Berkeley Group
 - Housing
 url: /2026/11/20/the-ten-thousand-people-ealing/
+summary: Introducing a new data page on the What Happened to Southall? report, and the official estimates that said Southall hadn't grown in a decade, just as the council 'reset' it.
 ---
 In July 2022 Ealing Council's Cabinet pressed the "reset" button on Southall.
 

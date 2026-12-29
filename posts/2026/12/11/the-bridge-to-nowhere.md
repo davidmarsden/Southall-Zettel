@@ -12,6 +12,7 @@ categories:
 - Ealing Labour
 - BREAKING NEWS
 url: /2026/12/11/the-bridge-to-nowhere/
+summary: Widening South Road bridge was a condition of building on the gasworks — in part to give it a bus lane. Instead it goes down to one lane each way, and from Sunday seven bus routes come off it and Southall Station loses its buses for three months.
 ---
 *In 2010, the widening of South Road bridge was a condition of building almost 4,000 new homes on the highly contaminated Southall gasworks site — in part to give it a bus lane to ease traffic congestion.*
 

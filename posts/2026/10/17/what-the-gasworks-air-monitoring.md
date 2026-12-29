@@ -14,6 +14,7 @@ categories:
 - Health
 - BREAKING NEWS
 url: /2026/10/17/what-the-gasworks-air-monitoring/
+summary: 'Seven years after the data was released, I''ve turned the developer''s own 2018-19 air monitoring around Southall Gasworks into the only independently checked dataset: the findings confirm what we always knew.'
 ---
 Between June 2018 and May 2019, the developer of Southall Waterside measured the air around the former gasworks every week. Its contractor's laboratory, Chemtest, tested tubes from up to 29 monitoring points for volatile chemicals while contaminated soil was dug up and treated in the on-site "soil hospital".
 

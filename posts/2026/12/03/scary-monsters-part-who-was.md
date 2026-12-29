@@ -13,6 +13,7 @@ categories:
 - 'Commentary '
 - Health
 url: /2026/12/03/scary-monsters-part-who-was/
+summary: The second of three pieces on Southall's two hyperscale data centres. Part 1 was about health. This one is about consultation. Part 3 is about how the schemes escaped assessment.
 ---
 *The second of three pieces on Southall's two hyperscale data centres. [Part 1](https://southallstories.uk/2026/11/21/scary-monsters-part-they-wrote/) was about health. This one is about consultation. Part 3 is about how the schemes escaped assessment.*
 

@@ -8,6 +8,7 @@ type: post
 categories:
 - The Briefing
 url: /2026/12/03/this-week-in-southall-the/
+summary: Southall’s latest news includes a landlord fined £175,000 for illegal housing, a zombie knife seizure, and ongoing questions about the relocation of a drug and alcohol service.
 ---
 *A new weekly summary of what's happening to Southall*
 

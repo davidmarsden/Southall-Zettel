@@ -7909,6 +7909,12 @@
       "type": "mentioned-in"
     },
     {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:public-health",
+      "target": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
+      "type": "mentioned-in"
+    },
+    {
       "provenance": "source-post-link",
       "source": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
       "target": "post:posts/2026/10/16/rise-at-southall-town-hall.md",
@@ -8223,6 +8229,12 @@
     {
       "provenance": "deterministic-alias-match",
       "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/03/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
       "target": "post:posts/2026/12/03/this-week-in-southall-the.md",
       "type": "mentioned-in"
     },
@@ -8821,6 +8833,12 @@
       "type": "mentioned-in"
     },
     {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:public-health",
+      "target": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
       "target": "post:posts/2026/12/03/scary-monsters-part-who-was.md",
@@ -8842,6 +8860,864 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
       "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:lady-margaret",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:norwood-green",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-broadway",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/16/on-the-buses.md",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:conal-urquhart",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:greater-london-authority",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:henry-construction",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-market",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-market-car-park",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "post:posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:fm-conway",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:west-london",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:air-pollution",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:waste-flytipping",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "target": "post:posts/2026/11/21/scary-monsters-part-they-wrote.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "target": "post:posts/2026/12/03/scary-monsters-part-who-was.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:london-assembly",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:air-pollution",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:waste-flytipping",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:around-ealing",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:bassam-mahfouz",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:berkeley-group",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-labour",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-news",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:greater-london-authority",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:london-assembly",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-town-hall",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:waste-flytipping",
+      "target": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "post:posts/2026/11/20/the-ten-thousand-people-ealing.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-town-hall",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:public-health",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "target": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:bassam-mahfouz",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:berkeley-group",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:conservative-party",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:david-marsden",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-labour",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-southall-constituency",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:greater-london-authority",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:jags-sanghera",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:john-martin",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:labour-party",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:london-assembly",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:norwood-green",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:peter-mason",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-green",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:the-green",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:governance",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "post:posts/2026/04/24/first-they-came-for-the.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "post:posts/2026/12/16/on-the-buses.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:around-ealing",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:berkeley-group",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:dormers-wells",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-gasworks",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-town-hall",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:the-green",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:dormers-wells",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:ealing-council",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:metropolitan-police",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:south-road",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-broadway",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-community-alliance",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "entity:southall-town-hall",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:council-accountability",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:housing",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:local-democracy",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:planning-development",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "deterministic-alias-match",
+      "source": "topic:public-health",
+      "target": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "mentioned-in"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "target": "post:posts/2026/09/26/bingo-ealing-tells-the-truth.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "target": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
+      "type": "links-to"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "target": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
       "type": "links-to"
     },
     {
@@ -9014,6 +9890,18 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:aroundealing.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "domain:aroundealing.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2018/08/03/health-risks-of-exposure-to.md",
       "target": "domain:assets.publishing.service.gov.uk",
       "type": "cites-domain"
@@ -9122,6 +10010,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/16/on-the-buses.md",
+      "target": "domain:bustimes.org",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/05/25/feeling-the-heat.md",
       "target": "domain:cadentgas.com",
       "type": "cites-domain"
@@ -9141,6 +10035,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/05/06/it-takes-two-to-tango.md",
+      "target": "domain:caselaw.nationalarchives.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
       "target": "domain:caselaw.nationalarchives.gov.uk",
       "type": "cites-domain"
     },
@@ -9250,6 +10150,12 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/09/21/we-can-remember-it-for.md",
       "target": "domain:civiccommons.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "target": "domain:committees.parliament.uk",
       "type": "cites-domain"
     },
     {
@@ -9404,6 +10310,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "target": "domain:crowdjustice.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/05/07/who-does-peter-mason-really.md",
       "target": "domain:d3n8a8pro7vhmx.cloudfront.net",
       "type": "cites-domain"
@@ -9495,6 +10407,30 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "target": "domain:data.southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "target": "domain:data.southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "target": "domain:data.southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "target": "domain:data.southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/29/nothing-to-see-here-move.md",
       "target": "domain:data.southallstories.uk",
       "type": "cites-domain"
     },
@@ -9716,6 +10652,18 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:ealing.civiccommons.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "domain:ealing.civiccommons.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2021/05/03/look-at-these-bricks.md",
       "target": "domain:ealing.cmis.uk.com",
       "type": "cites-domain"
@@ -9866,6 +10814,30 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "domain:ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "domain:ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2023/01/26/response-to-ealings-air-quality.md",
       "target": "domain:ealing.moderngov.co.uk",
       "type": "cites-domain"
@@ -10005,6 +10977,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "domain:ealing.moderngov.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
       "target": "domain:ealing.moderngov.co.uk",
       "type": "cites-domain"
     },
@@ -10179,6 +11157,36 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/16/on-the-buses.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:ealing.news",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
       "target": "domain:ealing.news",
       "type": "cites-domain"
     },
@@ -10544,6 +11552,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:facebook.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2019/06/01/pull-the-other-one-julian.md",
       "target": "domain:financeuncovered.org",
       "type": "cites-domain"
@@ -10576,6 +11590,12 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/03/scary-monsters-part-who-was.md",
       "target": "domain:global-infra.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "target": "domain:globalactionplan.org.uk",
       "type": "cites-domain"
     },
     {
@@ -10634,6 +11654,24 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "target": "domain:gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/04/05/on-the-bins-again.md",
       "target": "domain:governmentevents.co.uk",
       "type": "cites-domain"
@@ -10658,6 +11696,18 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "target": "domain:haveyoursay.ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:haveyoursay.ealing.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2018/08/03/health-risks-of-exposure-to.md",
       "target": "domain:hse.gov.uk",
       "type": "cites-domain"
@@ -10666,6 +11716,12 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/05/02/the-smell-of-success.md",
       "target": "domain:hwa.uk.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:independent.co.uk",
       "type": "cites-domain"
     },
     {
@@ -10862,6 +11918,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:linkedin.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/04/24/when-deport-six-million-becomes.md",
       "target": "domain:lithub.com",
       "type": "cites-domain"
@@ -10911,6 +11973,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/14/this-week-in-southall-the.md",
+      "target": "domain:london.gov.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
       "target": "domain:london.gov.uk",
       "type": "cites-domain"
     },
@@ -11384,6 +12452,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "domain:questions-statements.parliament.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/05/25/feeling-the-heat.md",
       "target": "domain:reading.ac.uk",
       "type": "cites-domain"
@@ -11392,6 +12466,12 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/02/13/bangarang-pirate-pete-and-the.md",
       "target": "domain:reddit.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "domain:register-of-charities.charitycommission.gov.uk",
       "type": "cites-domain"
     },
     {
@@ -11936,6 +13016,66 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/16/on-the-buses.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "target": "domain:southallstories.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/05/25/feeling-the-heat.md",
       "target": "domain:southalltransition.org",
       "type": "cites-domain"
@@ -12004,6 +13144,12 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/05/07/who-does-peter-mason-really.md",
       "target": "domain:telegraph.co.uk",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "target": "domain:tfl.gov.uk",
       "type": "cites-domain"
     },
     {
@@ -12086,7 +13232,25 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "target": "domain:theviewfromw5.substack.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "target": "domain:theviewfromw5.substack.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/12/07/this-week-in-southall-the.md",
+      "target": "domain:thisisealing.substack.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/21/this-week-in-southall-the.md",
       "target": "domain:thisisealing.substack.com",
       "type": "cites-domain"
     },
@@ -12374,6 +13538,12 @@
     },
     {
       "provenance": "source-post-link",
+      "source": "post:posts/2026/11/21/rise-in-southall-whats-the.md",
+      "target": "domain:whatdotheyknow.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
       "source": "post:posts/2026/11/22/lost-in-transcription.md",
       "target": "domain:whatdotheyknow.com",
       "type": "cites-domain"
@@ -12387,6 +13557,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/06/what-wasnt-asked-peter-masons.md",
+      "target": "domain:whatdotheyknow.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
       "target": "domain:whatdotheyknow.com",
       "type": "cites-domain"
     },
@@ -12412,6 +13588,12 @@
       "provenance": "source-post-link",
       "source": "post:posts/2026/05/09/liftoff-ealing-elections-special.md",
       "target": "domain:wp.me",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "target": "domain:writetothem.com",
       "type": "cites-domain"
     },
     {
@@ -12525,6 +13707,12 @@
     {
       "provenance": "source-post-link",
       "source": "post:posts/2026/12/11/the-bridge-to-nowhere.md",
+      "target": "domain:x.com",
+      "type": "cites-domain"
+    },
+    {
+      "provenance": "source-post-link",
+      "source": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
       "target": "domain:x.com",
       "type": "cites-domain"
     },
@@ -15245,6 +16433,76 @@
       "type": "post"
     },
     {
+      "date": "2026-12-16T19:12:07+00:00",
+      "id": "post:posts/2026/12/16/on-the-buses.md",
+      "label": "On The Buses",
+      "path": "posts/2026/12/16/on-the-buses.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-17T16:52:41+00:00",
+      "id": "post:posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "label": "What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out",
+      "path": "posts/2026/12/17/what-wasnt-asked-part-on.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-18T20:42:12+00:00",
+      "id": "post:posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "label": "Scary Monsters, part 3: Screened Out",
+      "path": "posts/2026/12/18/scary-monsters-part-screened-out.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-20T13:39:55+00:00",
+      "id": "post:posts/2026/12/20/data-centres-three-ways-to.md",
+      "label": "Data centres: three ways to have your say, and two close this week",
+      "path": "posts/2026/12/20/data-centres-three-ways-to.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-20T13:17:07+00:00",
+      "id": "post:posts/2026/12/20/ealings-local-plan-one-day.md",
+      "label": "Ealing's Local Plan: one day left to have your say",
+      "path": "posts/2026/12/20/ealings-local-plan-one-day.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-21T13:18:38+00:00",
+      "id": "post:posts/2026/12/21/this-week-in-southall-the.md",
+      "label": "This week in Southall: the Briefing, 21 December",
+      "path": "posts/2026/12/21/this-week-in-southall-the.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-23T07:30:00+00:00",
+      "id": "post:posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "label": "Ealing admits its RISE explanation 'could still be misleading'",
+      "path": "posts/2026/12/23/ealing-admits-its-rise-explanation.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-24T12:27:18+00:00",
+      "id": "post:posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "label": "The Twelve Days of Christmas ",
+      "path": "posts/2026/12/24/the-twelve-days-of-christmas.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-28T11:59:48+00:00",
+      "id": "post:posts/2026/12/28/this-week-in-southall-the.md",
+      "label": "This week in Southall: the Briefing, 28 December",
+      "path": "posts/2026/12/28/this-week-in-southall-the.md",
+      "type": "post"
+    },
+    {
+      "date": "2026-12-29T10:12:59+00:00",
+      "id": "post:posts/2026/12/29/nothing-to-see-here-move.md",
+      "label": "Nothing To See Here. Move Along Please.",
+      "path": "posts/2026/12/29/nothing-to-see-here-move.md",
+      "type": "post"
+    },
+    {
       "id": "entity:air-quality-scrutiny-panel",
       "label": "Air Quality Scrutiny Panel",
       "path": "entities/organisations/air-quality-scrutiny-panel.md",
@@ -16202,7 +17460,7 @@
     {
       "id": "domain:aroundealing.com",
       "label": "aroundealing.com",
-      "post_count": 14,
+      "post_count": 16,
       "type": "source-domain"
     },
     {
@@ -16254,6 +17512,12 @@
       "type": "source-domain"
     },
     {
+      "id": "domain:bustimes.org",
+      "label": "bustimes.org",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
       "id": "domain:cadentgas.com",
       "label": "cadentgas.com",
       "post_count": 1,
@@ -16262,7 +17526,7 @@
     {
       "id": "domain:caselaw.nationalarchives.gov.uk",
       "label": "caselaw.nationalarchives.gov.uk",
-      "post_count": 3,
+      "post_count": 4,
       "type": "source-domain"
     },
     {
@@ -16310,6 +17574,12 @@
     {
       "id": "domain:civiccommons.co.uk",
       "label": "civiccommons.co.uk",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
+      "id": "domain:committees.parliament.uk",
+      "label": "committees.parliament.uk",
       "post_count": 1,
       "type": "source-domain"
     },
@@ -16370,7 +17640,7 @@
     {
       "id": "domain:crowdjustice.com",
       "label": "crowdjustice.com",
-      "post_count": 5,
+      "post_count": 6,
       "type": "source-domain"
     },
     {
@@ -16412,7 +17682,7 @@
     {
       "id": "domain:data.southallstories.uk",
       "label": "data.southallstories.uk",
-      "post_count": 9,
+      "post_count": 13,
       "type": "source-domain"
     },
     {
@@ -16472,7 +17742,7 @@
     {
       "id": "domain:ealing.civiccommons.co.uk",
       "label": "ealing.civiccommons.co.uk",
-      "post_count": 5,
+      "post_count": 7,
       "type": "source-domain"
     },
     {
@@ -16484,13 +17754,13 @@
     {
       "id": "domain:ealing.gov.uk",
       "label": "ealing.gov.uk",
-      "post_count": 24,
+      "post_count": 28,
       "type": "source-domain"
     },
     {
       "id": "domain:ealing.moderngov.co.uk",
       "label": "ealing.moderngov.co.uk",
-      "post_count": 24,
+      "post_count": 25,
       "type": "source-domain"
     },
     {
@@ -16502,7 +17772,7 @@
     {
       "id": "domain:ealing.news",
       "label": "ealing.news",
-      "post_count": 27,
+      "post_count": 32,
       "type": "source-domain"
     },
     {
@@ -16628,7 +17898,7 @@
     {
       "id": "domain:facebook.com",
       "label": "facebook.com",
-      "post_count": 5,
+      "post_count": 6,
       "type": "source-domain"
     },
     {
@@ -16668,6 +17938,12 @@
       "type": "source-domain"
     },
     {
+      "id": "domain:globalactionplan.org.uk",
+      "label": "globalactionplan.org.uk",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
       "id": "domain:goodforealing.com",
       "label": "goodforealing.com",
       "post_count": 1,
@@ -16676,7 +17952,7 @@
     {
       "id": "domain:gov.uk",
       "label": "gov.uk",
-      "post_count": 8,
+      "post_count": 11,
       "type": "source-domain"
     },
     {
@@ -16700,7 +17976,7 @@
     {
       "id": "domain:haveyoursay.ealing.gov.uk",
       "label": "haveyoursay.ealing.gov.uk",
-      "post_count": 1,
+      "post_count": 3,
       "type": "source-domain"
     },
     {
@@ -16712,6 +17988,12 @@
     {
       "id": "domain:hwa.uk.com",
       "label": "hwa.uk.com",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
+      "id": "domain:independent.co.uk",
+      "label": "independent.co.uk",
       "post_count": 1,
       "type": "source-domain"
     },
@@ -16850,7 +18132,7 @@
     {
       "id": "domain:linkedin.com",
       "label": "linkedin.com",
-      "post_count": 5,
+      "post_count": 6,
       "type": "source-domain"
     },
     {
@@ -16874,7 +18156,7 @@
     {
       "id": "domain:london.gov.uk",
       "label": "london.gov.uk",
-      "post_count": 6,
+      "post_count": 7,
       "type": "source-domain"
     },
     {
@@ -17154,6 +18436,12 @@
       "type": "source-domain"
     },
     {
+      "id": "domain:questions-statements.parliament.uk",
+      "label": "questions-statements.parliament.uk",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
       "id": "domain:reading.ac.uk",
       "label": "reading.ac.uk",
       "post_count": 1,
@@ -17162,6 +18450,12 @@
     {
       "id": "domain:reddit.com",
       "label": "reddit.com",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
+      "id": "domain:register-of-charities.charitycommission.gov.uk",
+      "label": "register-of-charities.charitycommission.gov.uk",
       "post_count": 1,
       "type": "source-domain"
     },
@@ -17282,7 +18576,7 @@
     {
       "id": "domain:southallstories.uk",
       "label": "southallstories.uk",
-      "post_count": 66,
+      "post_count": 76,
       "type": "source-domain"
     },
     {
@@ -17322,6 +18616,12 @@
       "type": "source-domain"
     },
     {
+      "id": "domain:tfl.gov.uk",
+      "label": "tfl.gov.uk",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
       "id": "domain:theatlantic.com",
       "label": "theatlantic.com",
       "post_count": 1,
@@ -17354,13 +18654,13 @@
     {
       "id": "domain:theviewfromw5.substack.com",
       "label": "theviewfromw5.substack.com",
-      "post_count": 3,
+      "post_count": 5,
       "type": "source-domain"
     },
     {
       "id": "domain:thisisealing.substack.com",
       "label": "thisisealing.substack.com",
-      "post_count": 1,
+      "post_count": 2,
       "type": "source-domain"
     },
     {
@@ -17456,7 +18756,7 @@
     {
       "id": "domain:whatdotheyknow.com",
       "label": "whatdotheyknow.com",
-      "post_count": 8,
+      "post_count": 10,
       "type": "source-domain"
     },
     {
@@ -17478,9 +18778,15 @@
       "type": "source-domain"
     },
     {
+      "id": "domain:writetothem.com",
+      "label": "writetothem.com",
+      "post_count": 1,
+      "type": "source-domain"
+    },
+    {
       "id": "domain:x.com",
       "label": "x.com",
-      "post_count": 19,
+      "post_count": 20,
       "type": "source-domain"
     },
     {

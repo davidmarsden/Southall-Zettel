@@ -9,6 +9,7 @@ categories:
 - 'Local Democracy '
 - 'Commentary '
 url: /2026/11/22/lost-in-transcription/
+summary: Ealing admits £70m error in planning minutes, denies using YouTube transcript
 ---
 On 15 July, [Ealing's planning committee](https://ealing.moderngov.co.uk/ieListDocuments.aspx?MId=6839) voted to grant permission for a hyperscale data centre on the site of the former Honey Monster factory in Southall. It took 27 minutes.
 

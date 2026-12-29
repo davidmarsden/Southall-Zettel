@@ -6,6 +6,7 @@ Generated reverse links between posts plus entity/topic mention counts.
 
 - [The Property Lobby: the Hidden Reality behind the Housing Crisis in Ealing ](../posts/2022/12/17/the-property-lobby-the-hidden.md) — 6
 - [Bangarang! Pirate Pete and the Lost Bin Collections of Southall](../posts/2026/02/13/bangarang-pirate-pete-and-the.md) — 6
+- [First They Came for the Socialists](../posts/2026/04/24/first-they-came-for-the.md) — 6
 - [The Meeting that Ended Local Democracy in Southall](../posts/2026/05/06/the-meeting-that-ended-local.md) — 6
 - [Southall under Siege: the Neighbours from Hell](../posts/2019/08/25/southall-under-siege-the-neighbours.md) — 5
 - [Perceval House W5: Where Local Democracy in Ealing Goes to Die](../posts/2025/07/11/perceval-house-w-where-local.md) — 5
@@ -13,7 +14,6 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [The Council Investigation That Found Nothing ](../posts/2026/01/20/the-council-investigation-that-found.md) — 5
 - [Section 106 money: where did Southall’s “developer tax” go?](../posts/2026/02/14/section-money-where-did-southalls.md) — 5
 - [Canvassing with Minni Dogra: A Councillor in All But Name](../posts/2026/04/23/canvassing-with-minni-dogra-a.md) — 5
-- [First They Came for the Socialists](../posts/2026/04/24/first-they-came-for-the.md) — 5
 - [Toxic Town - Have You Been Affected?](../posts/2026/01/11/toxic-town-have-you-been.md) — 4
 - [A Fire We Were Warned About](../posts/2026/01/12/a-fire-we-were-warned.md) — 4
 - [What Happened to Southall?](../posts/2026/03/27/what-happened-to-southall.md) — 4
@@ -34,6 +34,10 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [It Takes Two to Tango](../posts/2026/05/06/it-takes-two-to-tango.md) — 3
 - [Sixty-Four Years On Your Side](../posts/2026/05/06/sixtyfour-years-on-your-side.md) — 3
 - [The Drugs Don't Work](../posts/2026/05/06/the-drugs-dont-work.md) — 3
+- [RISE in Southall: What's the Evidence?](../posts/2026/11/21/rise-in-southall-whats-the.md) — 3
+- [Scary Monsters, part 1: They Wrote It Down](../posts/2026/11/21/scary-monsters-part-they-wrote.md) — 3
+- [Scary Monsters, part 2: Who Was Asked](../posts/2026/12/03/scary-monsters-part-who-was.md) — 3
+- [The Bridge to Nowhere](../posts/2026/12/11/the-bridge-to-nowhere.md) — 3
 - [The Health and Other Impacts of Southall Waterside on Southall & Hayes Residents](../posts/2019/06/25/the-health-and-other-impacts.md) — 2
 - [PHE cover-up?](../posts/2019/07/09/phe-coverup.md) — 2
 - [PHE cover-up, continued](../posts/2019/07/21/phe-coverup-continued.md) — 2
@@ -48,9 +52,11 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [Lift-Off! Ealing Elections Special ](../posts/2026/05/09/liftoff-ealing-elections-special.md) — 2
 - [Feeling the Heat](../posts/2026/05/25/feeling-the-heat.md) — 2
 - [Individuality](../posts/2026/05/29/individuality.md) — 2
-- [Scary Monsters, part 1: They Wrote It Down](../posts/2026/11/21/scary-monsters-part-they-wrote.md) — 2
-- [Scary Monsters, part 2: Who Was Asked](../posts/2026/12/03/scary-monsters-part-who-was.md) — 2
+- [Bingo! Ealing Tells the Truth About Southall](../posts/2026/09/26/bingo-ealing-tells-the-truth.md) — 2
 - [Sex, Drugs and the Private Rented Sector](../posts/2026/12/04/sex-drugs-and-the-private.md) — 2
+- [What wasn't asked: Peter Mason's easy hour](../posts/2026/12/06/what-wasnt-asked-peter-masons.md) — 2
+- [Scary Monsters, part 3: Screened Out](../posts/2026/12/18/scary-monsters-part-screened-out.md) — 2
+- [Ealing admits its RISE explanation 'could still be misleading'](../posts/2026/12/23/ealing-admits-its-rise-explanation.md) — 2
 - [Health Risks of Exposure to Benzene](../posts/2018/08/03/health-risks-of-exposure-to.md) — 1
 - [Lies, Damned Lies, and Statistics?](../posts/2018/11/02/lies-damned-lies-and-statistics.md) — 1
 - [Naphthalene Poisoning Risk in People of African and Asian Heritage](../posts/2019/07/12/naphthalene-poisoning-risk-in-people.md) — 1
@@ -63,84 +69,87 @@ Generated reverse links between posts plus entity/topic mention counts.
 - [Developers, if you Really Want to Help](../posts/2024/12/28/developers-if-you-really-want.md) — 1
 - [So it Goes: AI on the Absurd Logic of Ealing Council](../posts/2025/07/12/so-it-goes-ai-on.md) — 1
 - [Cactuses Never Die](../posts/2026/05/03/cactuses-never-die.md) — 1
-- [Bingo! Ealing Tells the Truth About Southall](../posts/2026/09/26/bingo-ealing-tells-the-truth.md) — 1
 - [RISE at Southall Town Hall: "No Recorded Information Held"](../posts/2026/10/16/rise-at-southall-town-hall.md) — 1
-- [RISE in Southall: What's the Evidence?](../posts/2026/11/21/rise-in-southall-whats-the.md) — 1
-- [What wasn't asked: Peter Mason's easy hour](../posts/2026/12/06/what-wasnt-asked-peter-masons.md) — 1
-- [The Bridge to Nowhere](../posts/2026/12/11/the-bridge-to-nowhere.md) — 1
+- [The Ten Thousand People Ealing Forgot](../posts/2026/11/20/the-ten-thousand-people-ealing.md) — 1
+- [On The Buses](../posts/2026/12/16/on-the-buses.md) — 1
+- [What wasn't asked, part 2: On the record, off the mark – Mason's facts don't check out](../posts/2026/12/17/what-wasnt-asked-part-on.md) — 1
+- [Data centres: three ways to have your say, and two close this week](../posts/2026/12/20/data-centres-three-ways-to.md) — 1
+- [Ealing's Local Plan: one day left to have your say](../posts/2026/12/20/ealings-local-plan-one-day.md) — 1
+- [The Twelve Days of Christmas ](../posts/2026/12/24/the-twelve-days-of-christmas.md) — 1
 
 ## Most-mentioned entities
 
-- **Southall** — 81
-- **Ealing** — 78
-- **Ealing Council** — 63
-- **Southall Gasworks** — 51
-- **Berkeley Group** — 38
-- **Peter Mason** — 36
-- **Ealing Labour** — 32
-- **Southall Green** — 32
-- **Labour Party** — 17
+- **Southall** — 91
+- **Ealing** — 87
+- **Ealing Council** — 71
+- **Southall Gasworks** — 55
+- **Berkeley Group** — 41
+- **Peter Mason** — 40
+- **Southall Green** — 35
+- **Ealing Labour** — 34
+- **Labour Party** — 18
+- **The Green** — 17
 - **Julian Bell** — 16
+- **Southall Broadway** — 16
 - **Environment Agency** — 15
 - **Public Health England** — 15
-- **The Green** — 15
-- **Southall Broadway** — 14
+- **South Road** — 15
 - **Blair Peach** — 13
 - **Ealing Community Independents** — 13
+- **Southall Town Hall** — 13
 - **Clean Air for Southall and Hayes** — 12
+- **Greater London Authority** — 11
 - **Community Powered Reporting** — 10
-- **South Road** — 10
+- **Southall Community Alliance** — 10
 - **Blair Peach Primary School** — 9
 - **Liberal Democrats** — 9
-- **Southall Community Alliance** — 9
-- **Southall Town Hall** — 9
+- **Norwood Green** — 9
 - **Tony Pidgley** — 9
-- **Greater London Authority** — 8
+- **West London** — 9
+- **Conservative Party** — 8
 - **Virendra Sharma** — 8
-- **West London** — 8
 - **Your Voice, Your Town** — 8
 - **Air Quality Scrutiny Panel** — 7
-- **Conservative Party** — 7
+- **Around Ealing** — 7
 - **Dominion Centre** — 7
-- **Norwood Green** — 7
+- **David Marsden** — 6
+- **Dormers Wells** — 6
+- **Ealing Southall constituency** — 6
 - **Elizabeth Line** — 6
+- **FM Conway** — 6
 - **Jasbir Kaur Anand** — 6
+- **London Assembly** — 6
+- **Metropolitan Police** — 6
 - **Minni Dogra** — 6
 - **West Ealing** — 6
-- **Around Ealing** — 5
-- **David Marsden** — 5
+- **Bassam Mahfouz** — 5
+- **Conal Urquhart** — 5
 - **Defra** — 5
-- **Ealing Southall constituency** — 5
-- **FM Conway** — 5
+- **Ealing News** — 5
+- **Henry Construction** — 5
+- **Jags Sanghera** — 5
 - **Jeremy Corbyn** — 5
-- **Metropolitan Police** — 5
+- **John Martin** — 5
+- **Lady Margaret** — 5
 - **Perceval House** — 5
 - **Private Eye** — 5
+- **Southall Market** — 5
+- **Southall Market Car Park** — 5
 - **Swaran Singh Padda** — 5
 - **Beaconsfield Road** — 4
 - **Boris Johnson** — 4
-- **Conal Urquhart** — 4
-- **Dormers Wells** — 4
-- **Ealing News** — 4
 - **Green Party** — 4
-- **Henry Construction** — 4
 - **High Court** — 4
 - **Internet Archive** — 4
-- **Jags Sanghera** — 4
 - **Joe Bhangu** — 4
-- **John Martin** — 4
 - **Johnson Street** — 4
 - **King Street** — 4
-- **Lady Margaret** — 4
 - **Local Government Association** — 4
 - **National Front** — 4
 - **Scotts Road** — 4
-- **Southall Market** — 4
-- **Southall Market Car Park** — 4
 - **Southall West** — 4
 - **Western Road** — 4
 - **Angela Fonso** — 3
-- **Bassam Mahfouz** — 3
 - **Damian Leydon** — 3
 - **Dr John Freeman** — 3
 - **Ealing Independent Network** — 3
@@ -149,7 +158,6 @@ Generated reverse links between posts plus entity/topic mention counts.
 - **Housing Ombudsman** — 3
 - **Jatinder Rajput** — 3
 - **Kate Crawford** — 3
-- **London Assembly** — 3
 - **National Grid** — 3
 - **Norwood Road** — 3
 - **Parkside Yards** — 3
@@ -194,13 +202,13 @@ Generated reverse links between posts plus entity/topic mention counts.
 
 ## Most-mentioned topics
 
-- **Planning and development** — 58
-- **Local democracy** — 50
-- **Housing** — 48
-- **Council accountability** — 47
-- **Air pollution** — 44
-- **Governance** — 37
-- **Waste and fly-tipping** — 36
-- **Public health** — 31
+- **Planning and development** — 65
+- **Local democracy** — 57
+- **Housing** — 56
+- **Council accountability** — 53
+- **Air pollution** — 46
+- **Governance** — 41
+- **Waste and fly-tipping** — 39
+- **Public health** — 35
 - **Children's centres** — 16
 - **Pensions and divestment** — 5

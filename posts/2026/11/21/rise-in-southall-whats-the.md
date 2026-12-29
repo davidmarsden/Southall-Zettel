@@ -13,6 +13,7 @@ categories:
 - Features
 - Updates
 url: /2026/11/21/rise-in-southall-whats-the/
+summary: Ealing says it considered the risks but has "no evidence" that it did so.
 ---
 Ealing Council told Southall residents that it had consulted partners, considered local impacts and updated its equality assessment when it chose Southall Town Hall for its drug and alcohol treatment service, RISE. It also told them there was "no evidence" that the move was behind the problems they were reporting.
 
@@ -94,6 +95,14 @@ The council explains that "used and updated" was intended to mean the earlier as
 
 
 That is not a minor semantic distinction. "Updated" implied something was revisited, examined and recorded, and the council has now withdrawn it. But the new wording makes a claim the old one did not: "more recent evidence and insights". The council has not said what they were. And the page still says the council "reviewed" who uses the service locally, how people with protected characteristics would access the site, and whether measures were needed. The FOI response identified no record of that review.
+
+> **Update, 22 December 2026:** Asked what the "more recent evidence and insights" were, Ealing Council said in [FOI response 26-2270](https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden) that it holds no record of them. 
+> 
+> The wording "did not refer to a recorded update", it said, and it "accept[s] that this could still be misleading and we are reviewing that wording to ensure that this is clearer". 
+> 
+> It also holds no record, from before the April 2025 lease decision, showing that any such evidence was considered. 
+> 
+> The emails it released show the new wording was drafted by the council's public health team on 14 October and approved by the Director of Public Health the next day, a month before it appeared on the page on 18 November.
 
 
 Councils are not legally required to produce a document called an Equality Impact Assessment. But under the public sector equality duty they must have "due regard" to equality when they make decisions, and being able to show that they did is the usual way of demonstrating it. That is why the absence of records matters.

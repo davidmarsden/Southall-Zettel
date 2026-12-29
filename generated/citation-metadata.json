@@ -179,6 +179,18 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://bustimes.org/services/e5s-southall-toplocks-estate-southall-the-green": {
+    "checked_at": 1798559611,
+    "content_type": "text/html",
+    "destination_title": "Transport UK",
+    "failure_streak": 0,
+    "health": "redirected",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://bustimes.org/operators/abellio-london",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://cadentgas.com/getmedia/30308a35-63cf-40e6-9e10-55d83899ba50/PEA-C4W-Southall-Community-Alliance-Published-March-2023.pdf": {
     "checked_at": 1797287947,
     "content_type": "application/pdf",
@@ -262,6 +274,18 @@
     "resolved_url": "https://civiccommons.co.uk/charter/",
     "status": "resolved",
     "title_source": "og:title"
+  },
+  "https://committees.parliament.uk/work/10161/": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://committees.parliament.uk/work/10161/",
+    "status": "http-403",
+    "title_source": null
   },
   "https://commons.wikimedia.org/wiki/File:Ealing_civic_centre_front.jpg": {
     "checked_at": 1797287930,
@@ -995,6 +1019,30 @@
     "status": "http-403",
     "title_source": null
   },
+  "https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://ealing.moderngov.co.uk/documents/s14955/Council%20Plan%20Performance%20Report%20Year-End%202023-24.pdf",
+    "status": "http-403",
+    "title_source": null
+  },
+  "https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://ealing.moderngov.co.uk/documents/s16831/SMCP+and+Dean+Gardens+Report.pdf",
+    "status": "http-403",
+    "title_source": null
+  },
   "https://ealing.moderngov.co.uk/documents/s1725/Council%20Performance%20Year%20End%202021-22.pdf": {
     "checked_at": 1797287996,
     "content_type": null,
@@ -1136,6 +1184,30 @@
     "http_status": 403,
     "repeat_failure": false,
     "resolved_url": "https://ealing.moderngov.co.uk/documents/s25605/Appendix%203%20-%20Consultation%20Results.pdf",
+    "status": "http-403",
+    "title_source": null
+  },
+  "https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://ealing.moderngov.co.uk/documents/s26936/Temporary%20music%20venue%20report%20FINAL.pdf",
+    "status": "http-403",
+    "title_source": null
+  },
+  "https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://ealing.moderngov.co.uk/documents/s7863/New%20Lido%20Facility%20in%20the%20Borough%20Report.pdf",
     "status": "http-403",
     "title_source": null
   },
@@ -3407,6 +3479,30 @@
     "status": "fetched",
     "title_source": null
   },
+  "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931": {
+    "checked_at": 1798559610,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47931",
+    "status": "http-403",
+    "title_source": null
+  },
+  "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5071201/full-print": {
+    "checked_at": 1798559612,
+    "content_type": "text/html",
+    "destination_title": "THE GUNNERSBURY MUSEUM AND PARK DEVELOPMENT TRUST - Charity 1168709",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5071201/full-print",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://register.charitycommission.gov.uk/en/charity-details/?regId=1104671": {
     "checked_at": 1797287957,
     "content_type": null,
@@ -3647,6 +3743,18 @@
     "status": "fetch-failed",
     "title_source": null
   },
+  "https://tfl.gov.uk/bus/status/": {
+    "checked_at": 1798559607,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://tfl.gov.uk/bus/status/",
+    "status": "http-403",
+    "title_source": null
+  },
   "https://thegreenquartercommunity.co.uk/community-chest-programmes/": {
     "checked_at": 1797287961,
     "content_type": "text/html",
@@ -3707,6 +3815,18 @@
     "status": "http-403",
     "title_source": null
   },
+  "https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://theviewfromw5.substack.com/p/ealing-granted-54-million-to-provide-affordable-homes",
+    "status": "http-403",
+    "title_source": null
+  },
   "https://theviewfromw5.substack.com/p/ealing-major-increase-homelessness": {
     "checked_at": 1797287972,
     "content_type": null,
@@ -3731,6 +3851,18 @@
     "status": "http-403",
     "title_source": null
   },
+  "https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two": {
+    "checked_at": 1798559610,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://theviewfromw5.substack.com/p/the-podcast-from-w5-why-ealing-needs-troubadour-theatre-peter-mason-part-two",
+    "status": "http-403",
+    "title_source": null
+  },
   "https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh": {
     "checked_at": 1797287928,
     "content_type": null,
@@ -3740,6 +3872,18 @@
     "http_status": 403,
     "repeat_failure": false,
     "resolved_url": "https://thisisealing.substack.com/p/ealing-food-markets-need-a-fresh",
+    "status": "http-403",
+    "title_source": null
+  },
+  "https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://thisisealing.substack.com/p/ealing-house-prices-hold-firm-as",
     "status": "http-403",
     "title_source": null
   },
@@ -4379,6 +4523,18 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://www.aroundealing.com/news/at-least-for-today-theyre-all-right/": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "‘At least for today, they’re all right’ - Around Ealing",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.aroundealing.com/news/at-least-for-today-theyre-all-right/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.aroundealing.com/news/budget-for-a-safe-clean-and-fair-borough/": {
     "checked_at": 1797287985,
     "content_type": "text/html",
@@ -4475,6 +4631,18 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://www.aroundealing.com/news/more-children-getting-the-best-start-in-life/": {
+    "checked_at": 1798559610,
+    "content_type": "text/html",
+    "destination_title": "More children getting the best start in life - Around Ealing",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.aroundealing.com/news/more-children-getting-the-best-start-in-life/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.aroundealing.com/news/new-licensing-scheme/": {
     "checked_at": 1797287929,
     "content_type": "text/html",
@@ -4556,6 +4724,18 @@
     "http_status": 200,
     "repeat_failure": false,
     "resolved_url": "https://www.aroundealing.com/news/toy-appeal-wrapped-in-kindness/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.aroundealing.com/news/tribunal-backs-council-action/": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "Tribunal backs council action on unsafe shared housing - Around Ealing",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.aroundealing.com/news/tribunal-backs-council-action/",
     "status": "resolved",
     "title_source": "og:title"
   },
@@ -4871,6 +5051,18 @@
     "status": "http-403",
     "title_source": null
   },
+  "https://www.crowdjustice.com/case/datacentre-challenge/": {
+    "checked_at": 1798559609,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://www.crowdjustice.com/case/datacentre-challenge/",
+    "status": "http-403",
+    "title_source": null
+  },
   "https://www.crowdjustice.com/case/save-ealings-childrens-centres/": {
     "checked_at": 1797287998,
     "content_type": null,
@@ -5075,6 +5267,18 @@
     "status": "fetched",
     "title_source": null
   },
+  "https://www.ealing.gov.uk/download/downloads/id/19889/ealings_economy_after_6pm.pdf": {
+    "checked_at": 1798559612,
+    "content_type": "application/pdf",
+    "destination_title": null,
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/19889/ealings_economy_after_6pm.pdf",
+    "status": "fetched",
+    "title_source": null
+  },
   "https://www.ealing.gov.uk/download/downloads/id/20045/delivery_plan_2024-25.pdf": {
     "checked_at": 1797287972,
     "content_type": "application/pdf",
@@ -5135,6 +5339,18 @@
     "status": "fetched",
     "title_source": null
   },
+  "https://www.ealing.gov.uk/download/downloads/id/21286/ealing_lane_rental_network_schedule_of_roads.pdf#page=4": {
+    "checked_at": 1798559609,
+    "content_type": "application/pdf",
+    "destination_title": null,
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/21286/ealing_lane_rental_network_schedule_of_roads.pdf#page=4",
+    "status": "fetched",
+    "title_source": null
+  },
   "https://www.ealing.gov.uk/download/downloads/id/21288/local_area_profile.pdf": {
     "checked_at": 1797287940,
     "content_type": "application/pdf",
@@ -5146,6 +5362,18 @@
     "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/21288/local_area_profile.pdf",
     "status": "resolved",
     "title_source": "pdf-title"
+  },
+  "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf": {
+    "checked_at": 1798559612,
+    "content_type": "application/pdf",
+    "destination_title": null,
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf",
+    "status": "fetched",
+    "title_source": null
   },
   "https://www.ealing.gov.uk/download/downloads/id/21306/full_report_progress_with_unity_report_2022-2026.pdf#page=7": {
     "checked_at": 1797287931,
@@ -5531,6 +5759,30 @@
     "status": "resolved",
     "title_source": "html-title"
   },
+  "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period": {
+    "checked_at": 1798559609,
+    "content_type": "text/html",
+    "destination_title": "Changes to services over the 2026 to 2027 Christmas and new year period | Ealing Council",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.gov.uk/news/article/2216/changes_to_services_over_the_2026_to_2027_christmas_and_new_year_period",
+    "status": "resolved",
+    "title_source": "html-title"
+  },
+  "https://www.ealing.news/arts-culture/lib-dems-challenge-labour-run-ealing-council-over-walpole-park-theatre-consultation/": {
+    "checked_at": 1798559610,
+    "content_type": "text/html",
+    "destination_title": "Lib Dems challenge Labour-run Ealing Council over Walpole Park theatre consultation - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/arts-culture/lib-dems-challenge-labour-run-ealing-council-over-walpole-park-theatre-consultation/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.ealing.news/arts-culture/walpole-park-theatre-fallout-sparks-heated-ealing-council-debate/": {
     "checked_at": 1797287927,
     "content_type": "text/html",
@@ -5603,6 +5855,18 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://www.ealing.news/health-wellbeing/ealing-hospital-ae-patient-ratings-revealed-in-national-survey/": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "Ealing Hospital A&E patient ratings revealed in national survey - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/health-wellbeing/ealing-hospital-ae-patient-ratings-revealed-in-national-survey/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.ealing.news/health-wellbeing/ealing-hospital-to-increase-capacity-to-ease-winter-pressures/": {
     "checked_at": 1797287929,
     "content_type": "text/html",
@@ -5651,6 +5915,30 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://www.ealing.news/homes-property/andy-burnham-meets-residents-of-new-ealing-council-homes-in-southall/": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "Andy Burnham meets residents of new Ealing Council homes in Southall - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/homes-property/andy-burnham-meets-residents-of-new-ealing-council-homes-in-southall/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.ealing.news/news/acton-pupil-wins-ealing-council-christmas-card-competition/": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "Acton pupil wins Ealing Council Christmas card competition - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/news/acton-pupil-wins-ealing-council-christmas-card-competition/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.ealing.news/news/berkeley-cash-boost-for-southall-community-groups/": {
     "checked_at": 1797287959,
     "content_type": "text/html",
@@ -5663,6 +5951,18 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://www.ealing.news/news/ealing-council-announces-christmas-and-new-year-bin-collections/": {
+    "checked_at": 1798559609,
+    "content_type": "text/html",
+    "destination_title": "Ealing Council announces Christmas and New Year bin collections - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/news/ealing-council-announces-christmas-and-new-year-bin-collections/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.ealing.news/news/ealing-council-increases-councillor-allowances/": {
     "checked_at": 1797287965,
     "content_type": "text/html",
@@ -5672,6 +5972,18 @@
     "http_status": 200,
     "repeat_failure": false,
     "resolved_url": "https://www.ealing.news/news/ealing-council-increases-councillor-allowances/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.ealing.news/news/ealing-council-introduces-new-vehicle-removal-service/": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "Ealing Council introduces new vehicle removal service - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/news/ealing-council-introduces-new-vehicle-removal-service/",
     "status": "resolved",
     "title_source": "og:title"
   },
@@ -5840,6 +6152,30 @@
     "http_status": 200,
     "repeat_failure": false,
     "resolved_url": "https://www.ealing.news/news/southall-bridge-faces-years-of-lane-restrictions/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.ealing.news/news/southall-bus-diversions-spark-anger-and-demands-for-answers/": {
+    "checked_at": 1798559611,
+    "content_type": "text/html",
+    "destination_title": "Southall bus diversions spark anger and demands for answers - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/news/southall-bus-diversions-spark-anger-and-demands-for-answers/",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/": {
+    "checked_at": 1798559609,
+    "content_type": "text/html",
+    "destination_title": "Southall buses to return to South Road bridge - EALING.NEWS - The Voice of Ealing's 7 towns - Acton, Ealing, Greenford, Hanwell, Northolt, Perivale, Southall.",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.ealing.news/news/southall-buses-to-return-to-south-road-bridge/",
     "status": "resolved",
     "title_source": "og:title"
   },
@@ -6251,6 +6587,18 @@
     "status": "resolved",
     "title_source": "og:title"
   },
+  "https://www.globalactionplan.org.uk/latest/news/landmark-data-centre-case-sets-precedent-for-binding-environmental-protections": {
+    "checked_at": 1798559610,
+    "content_type": "text/html",
+    "destination_title": "Landmark data centre case sets precedent for binding environmental protections",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.globalactionplan.org.uk/latest/news/landmark-data-centre-case-sets-precedent-for-binding-environmental-protections",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
   "https://www.goodforealing.com/wp-content/uploads/2023/09/Pledge-3yr.pdf": {
     "checked_at": 1797287932,
     "content_type": "application/pdf",
@@ -6262,6 +6610,18 @@
     "resolved_url": "https://www.goodforealing.com/wp-content/uploads/2023/09/Pledge-3yr.pdf",
     "status": "fetched",
     "title_source": null
+  },
+  "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres": {
+    "checked_at": 1798559609,
+    "content_type": "text/html",
+    "destination_title": "Draft National Policy Statement for Data Centres",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres",
+    "status": "resolved",
+    "title_source": "og:title"
   },
   "https://www.gov.uk/government/news/ofsted-confirms-changes-to-education-inspection-and-unveils-new-look-report-cards": {
     "checked_at": 1797287930,
@@ -6284,6 +6644,18 @@
     "http_status": 200,
     "repeat_failure": false,
     "resolved_url": "https://www.gov.uk/government/publications/definition-of-trees-and-woodland/definition-of-trees-and-woodland#what-is-a-tree",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.gov.uk/government/publications/hope-for-britain": {
+    "checked_at": 1798559609,
+    "content_type": "text/html",
+    "destination_title": "Hope for Britain",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.gov.uk/government/publications/hope-for-britain",
     "status": "resolved",
     "title_source": "og:title"
   },
@@ -6382,6 +6754,18 @@
     "resolved_url": "https://www.hwa.uk.com/site/wp-content/uploads/2022/08/M-Dogra.pdf",
     "status": "fetched",
     "title_source": null
+  },
+  "https://www.independent.co.uk/news/uk/home-news/andy-burnham-prime-minister-conservatives-government-b3105838.html": {
+    "checked_at": 1798559608,
+    "content_type": "text/html",
+    "destination_title": "Burnham says country may need ‘millions more’ council houses",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-prime-minister-conservatives-government-b3105838.html",
+    "status": "resolved",
+    "title_source": "og:title"
   },
   "https://www.instituteforgovernment.org.uk/comment/reform-uk-migration-policy-legally-feasible": {
     "checked_at": 1797287949,
@@ -6658,6 +7042,18 @@
     "resolved_url": "https://www.london.gov.uk/sites/default/files/2020_cllr_julian_bell_roi_.pdf",
     "status": "resolved",
     "title_source": "pdf-title"
+  },
+  "https://www.london.gov.uk/sites/default/files/2026-11/call%20for%20evidence%20data%20centres%20final.pdf#page=2": {
+    "checked_at": 1798559609,
+    "content_type": "application/pdf",
+    "destination_title": null,
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.london.gov.uk/sites/default/files/2026-11/call%20for%20evidence%20data%20centres%20final.pdf#page=2",
+    "status": "fetched",
+    "title_source": null
   },
   "https://www.london.gov.uk/sites/default/files/opdc_2020.21_audited_annual_report_and_accounts.pdf": {
     "checked_at": 1797288001,
@@ -7739,6 +8135,18 @@
     "status": "http-403",
     "title_source": null
   },
+  "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden": {
+    "checked_at": 1798559608,
+    "content_type": null,
+    "destination_title": null,
+    "failure_streak": 1,
+    "health": "blocked",
+    "http_status": 403,
+    "repeat_failure": false,
+    "resolved_url": "https://www.whatdotheyknow.com/request/rise_webpages_more_recent_eviden",
+    "status": "http-403",
+    "title_source": null
+  },
   "https://www.whatdotheyknow.com/request/southall_rise_relocation_and_evi#incoming-3594559": {
     "checked_at": 1797287937,
     "content_type": null,
@@ -7772,6 +8180,18 @@
     "http_status": 200,
     "repeat_failure": false,
     "resolved_url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2026",
+    "status": "resolved",
+    "title_source": "og:title"
+  },
+  "https://www.writetothem.com/": {
+    "checked_at": 1798559610,
+    "content_type": "text/html",
+    "destination_title": "WriteToThem",
+    "failure_streak": 0,
+    "health": "healthy",
+    "http_status": 200,
+    "repeat_failure": false,
+    "resolved_url": "https://www.writetothem.com/",
     "status": "resolved",
     "title_source": "og:title"
   },

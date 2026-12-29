@@ -11,6 +11,7 @@ categories:
 - 'Community '
 - BREAKING NEWS
 url: /2026/10/16/rise-at-southall-town-hall/
+summary: Ealing Council claims to have consulted and assessed the equality impacts of relocating its drug and alcohol treatment service to Southall Town Hall, but has no records to substantiate these assertions.
 ---
 *Updated 23 October 2026 with a response from Ealing Council. See the end of this article.* 
 

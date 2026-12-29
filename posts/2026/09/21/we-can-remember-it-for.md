@@ -12,6 +12,7 @@ categories:
 - Ethics
 - Civic Commons
 url: /2026/09/21/we-can-remember-it-for/
+summary: Or we could build a civic record that belongs to the people who made it.
 ---
 I grew up in rural Lincolnshire and moved down South permanently in 1999. Ever since, I've been trekking back up to the East Midlands and the North Sea coast to visit family and enjoy holidays from my childhood with my own kids at Butlins and caravan parks.
 

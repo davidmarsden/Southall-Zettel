@@ -10,6 +10,7 @@ categories:
 - Personal
 - Updates
 url: /2026/09/15/holding-the-line/
+summary: Keeping cool during the heatwaves, and how to keep digging without burning out.
 ---
 <img src="https://southallstories.uk/uploads/2026/pxl-20260906-1444202003.jpg" alt="" hidden aria-hidden="true" data-microblog-preview="true">
 
